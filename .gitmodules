@@ -1,0 +1,3 @@
+[submodule "data/raw/fmea-knowledge-reuse-dataset"]
+	path = data/raw/fmea-knowledge-reuse-dataset
+	url = https://github.com/ranjith-24-prog/fmea-knowledge-reuse-dataset

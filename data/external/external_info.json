@@ -1,0 +1,268 @@
+{
+ "snapshot_checked_at": "2026-11-24T18:38:51+00:00",
+ "dbpedia_details_checked_at": "2026-11-24T19:16:33+00:00",
+ "note": "Built offline from mappings/external_links.csv and data/external/kg_coverage_raw.json by scripts/build_external_info.py.",
+ "items": [
+  {
+   "kind": "material",
+   "local_label": "Aluminium",
+   "links": [
+    {
+     "match": "exactMatch",
+     "qid": "Q663",
+     "uri": "http://www.wikidata.org/entity/Q663",
+     "label": "aluminium",
+     "description": "metallic chemical element of silvery appearance with symbol Al and atomic number 13",
+     "aliases": [
+      "aluminum",
+      "element 13",
+      "13Al"
+     ]
+    }
+   ],
+   "dbpedia": {
+    "from_qid": "Q663",
+    "resource": "http://dbpedia.org/resource/Aluminium",
+    "label": "Aluminium",
+    "description": "metallic chemical element of silvery appearance with symbol Al and atomic number 13",
+    "categories": [
+     "Chemical_elements",
+     "Pyrotechnic_fuels",
+     "Airship_technology",
+     "Aluminium",
+     "Electrical_conductors",
+     "Rocket_fuels",
+     "Native_element_minerals",
+     "Reducing_agents",
+     "Post-transition_metals",
+     "E-number_additives",
+     "Chemical_elements_with_face-centered_cubic_structure"
+    ]
+   }
+  },
+  {
+   "kind": "material",
+   "local_label": "Copper",
+   "links": [
+    {
+     "match": "exactMatch",
+     "qid": "Q753",
+     "uri": "http://www.wikidata.org/entity/Q753",
+     "label": "copper",
+     "description": "chemical element with symbol Cu and atomic number 29",
+     "aliases": [
+      "29Cu",
+      "CU-7",
+      "Tatum-T",
+      "element 29",
+      "Paragard T 380A",
+      "Cu"
+     ]
+    }
+   ],
+   "dbpedia": {
+    "from_qid": "Q753",
+    "resource": "http://dbpedia.org/resource/Copper",
+    "label": "Copper",
+    "description": "chemical element with symbol Cu and atomic number 29",
+    "categories": [
+     "Chemical_elements",
+     "Electrical_conductors",
+     "Coinage_metals_and_alloys",
+     "Dietary_minerals",
+     "Copper",
+     "Cubic_minerals",
+     "Native_element_minerals",
+     "Transition_metals",
+     "Crystals_in_space_group_225",
+     "Symbols_of_Arizona",
+     "Chemical_elements_with_face-centered_cubic_structure"
+    ]
+   }
+  },
+  {
+   "kind": "material",
+   "local_label": "Steel",
+   "links": [
+    {
+     "match": "exactMatch",
+     "qid": "Q11427",
+     "uri": "http://www.wikidata.org/entity/Q11427",
+     "label": "steel",
+     "description": "alloy made by combining iron and other elements",
+     "aliases": []
+    }
+   ],
+   "dbpedia": {
+    "from_qid": "Q11427",
+    "resource": "http://dbpedia.org/resource/Steel",
+    "label": "Steel",
+    "description": "alloy made by combining iron and other elements",
+    "categories": [
+     "Steel",
+     "Roofing_materials",
+     "Building_materials",
+     "2nd-millennium_BC_introductions"
+    ]
+   }
+  },
+  {
+   "kind": "process",
+   "local_label": "High-Frequency Electric Resistance Welding",
+   "links": [
+    {
+     "match": "broadMatch",
+     "qid": "Q968702",
+     "uri": "http://www.wikidata.org/entity/Q968702",
+     "label": "electric resistance welding",
+     "description": "welding using electric current to melt together metal parts at the joint",
+     "aliases": [
+      "electrical resistance welding"
+     ]
+    }
+   ],
+   "dbpedia": {
+    "from_qid": "Q968702",
+    "resource": "http://dbpedia.org/resource/Electric_resistance_welding",
+    "label": "Electric resistance welding",
+    "description": "welding using electric current to melt together metal parts at the joint",
+    "categories": [
+     "Welding"
+    ]
+   }
+  },
+  {
+   "kind": "process",
+   "local_label": "Laser Beam Welding",
+   "links": [
+    {
+     "match": "exactMatch",
+     "qid": "Q937468",
+     "uri": "http://www.wikidata.org/entity/Q937468",
+     "label": "laser beam welding",
+     "description": "welding technique",
+     "aliases": []
+    }
+   ],
+   "dbpedia": {
+    "from_qid": "Q937468",
+    "resource": "http://dbpedia.org/resource/Laser_beam_welding",
+    "label": "Laser beam welding",
+    "description": "welding technique",
+    "categories": [
+     "Laser_applications",
+     "Articles_containing_video_clips",
+     "Laser_machining",
+     "Welding"
+    ]
+   }
+  },
+  {
+   "kind": "process",
+   "local_label": "Linear Friction Welding",
+   "links": [
+    {
+     "match": "exactMatch",
+     "qid": "Q104841585",
+     "uri": "http://www.wikidata.org/entity/Q104841585",
+     "label": "Linear friction welding",
+     "description": "",
+     "aliases": []
+    }
+   ],
+   "dbpedia": {
+    "from_qid": "Q104841585",
+    "resource": "http://dbpedia.org/resource/Linear_friction_welding",
+    "label": "Linear friction welding",
+    "description": null,
+    "categories": []
+   }
+  },
+  {
+   "kind": "process",
+   "local_label": "MIG Welding",
+   "links": [
+    {
+     "match": "exactMatch",
+     "qid": "Q1765723",
+     "uri": "http://www.wikidata.org/entity/Q1765723",
+     "label": "gas metal arc welding",
+     "description": "welding process in which an electric arc forms between a consumable wire electrode and the workpieces, which heat up, melt and join; a gas feeds through the welding gun, shielding the process from contaminants in air",
+     "aliases": [
+      "metal active gas welding",
+      "GMAW",
+      "metal inert gas welding",
+      "MIG welding",
+      "MIG",
+      "MAG welding"
+     ]
+    }
+   ],
+   "dbpedia": {
+    "from_qid": "Q1765723",
+    "resource": "http://dbpedia.org/resource/Gas_metal_arc_welding",
+    "label": "Gas metal arc welding",
+    "description": "welding process in which an electric arc forms between a consumable wire electrode and the workpieces, which heat up, melt and join; a gas feeds through the welding gun, shielding the process from contaminants in air",
+    "categories": [
+     "Arc_welding",
+     "Gas_technologies",
+     "Industrial_gases"
+    ]
+   }
+  },
+  {
+   "kind": "process",
+   "local_label": "Resistance Spot Welding",
+   "links": [
+    {
+     "match": "exactMatch",
+     "qid": "Q2327972",
+     "uri": "http://www.wikidata.org/entity/Q2327972",
+     "label": "spot welding",
+     "description": "electrical resistance welding process that applies current across two points on a sheet metal surface",
+     "aliases": [
+      "resistance spot welding",
+      "spot-welded"
+     ]
+    }
+   ],
+   "dbpedia": {
+    "from_qid": "Q2327972",
+    "resource": "http://dbpedia.org/resource/Spot_welding",
+    "label": "Spot welding",
+    "description": "electrical resistance welding process that applies current across two points on a sheet metal surface",
+    "categories": [
+     "Welding"
+    ]
+   }
+  },
+  {
+   "kind": "process",
+   "local_label": "TIG Welding",
+   "links": [
+    {
+     "match": "exactMatch",
+     "qid": "Q1627310",
+     "uri": "http://www.wikidata.org/entity/Q1627310",
+     "label": "gas tungsten arc welding",
+     "description": "welding process that uses a non-consumable tungsten electrode",
+     "aliases": [
+      "tungsten inert gas welding",
+      "GTAW",
+      "TIG welding"
+     ]
+    }
+   ],
+   "dbpedia": {
+    "from_qid": "Q1627310",
+    "resource": "http://dbpedia.org/resource/Gas_tungsten_arc_welding",
+    "label": "Gas tungsten arc welding",
+    "description": "welding process that uses a non-consumable tungsten electrode",
+    "categories": [
+     "Arc_welding",
+     "Tungsten"
+    ]
+   }
+  }
+ ]
+}

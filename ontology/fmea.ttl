@@ -1,0 +1,487 @@
+# =====================================================================================
+# FMEA knowledge graph for welding: schema (ontology/fmea.ttl)
+#
+# Schema only. Instance data (cases, materials, processes, canonical failure modes and
+# resources, entries) is generated from the CSV tables by scripts/convert_to_rdf.py.
+# Checked by scripts/check_ontology.py.
+# =====================================================================================
+
+@prefix fmea:    <http://example.org/fmea#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<http://example.org/fmea> a owl:Ontology ;
+    dcterms:title "FMEA knowledge graph for welding: schema"@en ;
+    dcterms:description "Schema for failure mode and effects analysis (FMEA) entries of welding processes, with provenance to the source worksheet rows. Reuses PROV-O and SKOS."@en ;
+    dcterms:creator "Amruth Amruth", "Aya El Majjouti" ;
+    dcterms:created "2026-11-24"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1" .
+
+
+# ------------------------------------------------------------------------------------
+# Core classes
+# ------------------------------------------------------------------------------------
+
+fmea:FMEAEntry a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "FMEA entry"@en ;
+    rdfs:comment "One row of the source FMEA worksheet: a failure mode with one of its causes in one case, with its controls and its severity, occurrence, detection and RPN values. Central class of the graph; derived from a SourceRow."@en .
+
+fmea:Case a owl:Class ;
+    rdfs:label "Case"@en ;
+    rdfs:comment "One welding case of the knowledge base (one source workbook) with its material, welding process and produced product."@en .
+
+fmea:Cause a owl:Class ;
+    rdfs:label "Cause"@en ;
+    rdfs:comment "A cause of a failure mode as written in the source, attributed to a cause origin."@en .
+
+fmea:Effect a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Effect"@en ;
+    rdfs:comment "A potential effect of a failure mode as written in the source, with the severity the source gives it. Derived from a SourceRow."@en .
+
+fmea:ProcessStep a owl:Class ;
+    rdfs:label "Process step"@en ;
+    rdfs:comment "A process step of a case (the 'System element' of the FMEA worksheet), as written in the source."@en .
+
+fmea:SourceRow a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Source row"@en ;
+    rdfs:comment "A row of a source worksheet (file, sheet and row number) from which an FMEA entry was derived."@en .
+
+
+# ------------------------------------------------------------------------------------
+# Canonical terms and failure modes
+# ------------------------------------------------------------------------------------
+
+fmea:CanonicalTerm a owl:Class ;
+    rdfs:label "Canonical term"@en ;
+    rdfs:comment "A term of our controlled vocabulary created by the hand-made mapping tables (canonical failure modes and canonical cause origins). The source wordings are kept as skos:altLabel."@en .
+
+fmea:FailureMode a owl:Class ;
+    rdfs:subClassOf fmea:CanonicalTerm ;
+    rdfs:label "Failure mode"@en ;
+    rdfs:comment "A canonical failure mode. Individuals are typed with one leaf class below, so subclass reasoning adds the parent classes. The failure categories are its subclasses."@en .
+
+fmea:WeldImperfection a owl:Class ;
+    rdfs:subClassOf fmea:FailureMode ;
+    owl:disjointWith fmea:ProcessOrInspectionFailure ;
+    rdfs:label "Weld imperfection"@en ;
+    rdfs:comment "A failure mode that is itself an imperfection of the weld, classified by an ISO 6520-1 group. Disjoint from ProcessOrInspectionFailure."@en .
+
+fmea:Group_100_Cracks a owl:Class ;
+    rdfs:subClassOf fmea:WeldImperfection ;
+    rdfs:label "Group 100: cracks"@en ;
+    rdfs:comment "ISO 6520-1 imperfection group 100 (cracks). Name to be verified against the standard."@en .
+
+fmea:Group_200_Cavities a owl:Class ;
+    rdfs:subClassOf fmea:WeldImperfection ;
+    rdfs:label "Group 200: cavities"@en ;
+    rdfs:comment "ISO 6520-1 imperfection group 200 (cavities, for example porosity). Name to be verified against the standard."@en .
+
+fmea:Group_300_SolidInclusions a owl:Class ;
+    rdfs:subClassOf fmea:WeldImperfection ;
+    rdfs:label "Group 300: solid inclusions"@en ;
+    rdfs:comment "ISO 6520-1 imperfection group 300 (solid inclusions). Name to be verified against the standard."@en .
+
+fmea:Group_400_LackOfFusion a owl:Class ;
+    rdfs:subClassOf fmea:WeldImperfection ;
+    rdfs:label "Group 400: lack of fusion"@en ;
+    rdfs:comment "ISO 6520-1 imperfection group 400 (lack of fusion and penetration). Name to be verified against the standard."@en .
+
+fmea:Group_500_ImperfectShape a owl:Class ;
+    rdfs:subClassOf fmea:WeldImperfection ;
+    rdfs:label "Group 500: imperfect shape"@en ;
+    rdfs:comment "ISO 6520-1 imperfection group 500 (imperfect shape and dimension). Name to be verified against the standard."@en .
+
+fmea:Group_600_Miscellaneous a owl:Class ;
+    rdfs:subClassOf fmea:WeldImperfection ;
+    rdfs:label "Group 600: miscellaneous imperfections"@en ;
+    rdfs:comment "ISO 6520-1 imperfection group 600 (miscellaneous imperfections). Name to be verified against the standard."@en .
+
+fmea:ProcessOrInspectionFailure a owl:Class ;
+    rdfs:subClassOf fmea:FailureMode ;
+    rdfs:label "Process or inspection failure"@en ;
+    rdfs:comment "A failure mode that is a deviation of the process, setup, equipment, material or inspection and not an imperfection of the weld itself, for example a missed detection or a wrong setup."@en .
+
+fmea:InspectionOrMonitoringFailure a owl:Class ;
+    rdfs:subClassOf fmea:ProcessOrInspectionFailure ;
+    rdfs:label "Inspection or monitoring failure"@en ;
+    rdfs:comment "A process or inspection failure in detecting, inspecting or monitoring, for example undetected weld defects."@en .
+
+fmea:ProcessSetupOrEquipmentFailure a owl:Class ;
+    rdfs:subClassOf fmea:ProcessOrInspectionFailure ;
+    rdfs:label "Process setup or equipment failure"@en ;
+    rdfs:comment "A process or inspection failure in preparation, setup, parameters, material or equipment condition."@en .
+
+
+# ------------------------------------------------------------------------------------
+# Controls
+# ------------------------------------------------------------------------------------
+
+fmea:Control a owl:Class ;
+    rdfs:label "Control"@en ;
+    rdfs:comment "A current control listed for a cause in the source."@en .
+
+fmea:PreventionControl a owl:Class ;
+    rdfs:subClassOf fmea:Control ;
+    rdfs:label "Prevention control"@en ;
+    rdfs:comment "A control that prevents the cause from occurring."@en .
+
+fmea:DetectionControl a owl:Class ;
+    rdfs:subClassOf fmea:Control ;
+    rdfs:label "Detection control"@en ;
+    rdfs:comment "A control that detects the cause or the failure before it has an effect."@en .
+
+
+# ------------------------------------------------------------------------------------
+# Cause origins: resources and input products
+# ------------------------------------------------------------------------------------
+
+fmea:CauseOrigin a owl:Class ;
+    rdfs:subClassOf fmea:CanonicalTerm ;
+    rdfs:label "Cause origin"@en ;
+    rdfs:comment "What a cause is attributed to: a Resource or an InputProduct. This common superclass is used instead of a union range."@en .
+
+fmea:Resource a owl:Class ;
+    rdfs:subClassOf fmea:CauseOrigin ;
+    owl:disjointWith fmea:InputProduct ;
+    rdfs:label "Resource"@en ;
+    rdfs:comment "A resource of the process in the sense of Product-Process-Resource: a human actor, equipment or tooling. Disjoint from InputProduct."@en .
+
+fmea:HumanActor a owl:Class ;
+    rdfs:subClassOf fmea:Resource ;
+    rdfs:label "Human actor"@en ;
+    rdfs:comment "A person with a role in the process, for example operator, supervisor or inspector."@en .
+
+fmea:Equipment a owl:Class ;
+    rdfs:subClassOf fmea:Resource ;
+    rdfs:label "Equipment"@en ;
+    rdfs:comment "Machines and devices, including manual and semi-automatic welding equipment, robots, cobots, NDT equipment and forming or shearing machines. Not necessarily automated."@en .
+
+fmea:Tooling a owl:Class ;
+    rdfs:subClassOf fmea:Resource ;
+    rdfs:label "Tooling"@en ;
+    rdfs:comment "Fixtures, jigs, electrodes and cutting or trimming tools."@en .
+
+fmea:InputProduct a owl:Class ;
+    rdfs:subClassOf fmea:CauseOrigin ;
+    rdfs:label "Input product"@en ;
+    rdfs:comment "A product that goes into the process, in the sense of the PPR description: the work piece, filler material or shielding gas. Disjoint from Resource."@en .
+
+
+# ------------------------------------------------------------------------------------
+# Case: material, welding process, product
+# ------------------------------------------------------------------------------------
+
+fmea:Material a owl:Class ;
+    rdfs:label "Material"@en ;
+    rdfs:comment "Base material of a case, for example aluminium, steel or copper. Individuals link to Wikidata with skos:exactMatch (same concept) or skos:broadMatch (Wikidata only has a broader concept)."@en .
+
+fmea:Product a owl:Class ;
+    rdfs:label "Product"@en ;
+    rdfs:comment "The welded product of a case (the 'Output product' of the PPR description)."@en .
+
+fmea:WeldingProcess a owl:Class ;
+    rdfs:label "Welding process"@en ;
+    rdfs:comment "A welding process of a case. Individuals are typed with a process family and link to Wikidata with skos:exactMatch (same concept) or skos:broadMatch (Wikidata only has a broader concept)."@en .
+
+fmea:ArcWelding a owl:Class ;
+    rdfs:subClassOf fmea:WeldingProcess ;
+    rdfs:label "Arc welding"@en ;
+    rdfs:comment "Process family: arc welding, for example TIG and MIG welding."@en .
+
+fmea:ResistanceWelding a owl:Class ;
+    rdfs:subClassOf fmea:WeldingProcess ;
+    rdfs:label "Resistance welding"@en ;
+    rdfs:comment "Process family: resistance welding, for example resistance spot welding and high-frequency electric resistance welding."@en .
+
+fmea:FrictionWelding a owl:Class ;
+    rdfs:subClassOf fmea:WeldingProcess ;
+    rdfs:label "Friction welding"@en ;
+    rdfs:comment "Process family: friction welding, for example linear friction welding."@en .
+
+fmea:BeamWelding a owl:Class ;
+    rdfs:subClassOf fmea:WeldingProcess ;
+    rdfs:label "Beam welding"@en ;
+    rdfs:comment "Process family: beam welding, for example laser beam welding."@en .
+
+
+# ------------------------------------------------------------------------------------
+# Annotation basis (where a case annotation comes from)
+# ------------------------------------------------------------------------------------
+
+fmea:AnnotationBasis a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "Annotation basis"@en ;
+    rdfs:comment "Where a value of a case annotation (module, joint type, material, process) comes from. Keeps our own annotations apart from source data."@en .
+
+fmea:basis_docx a fmea:AnnotationBasis ;
+    skos:prefLabel "docx"@en ;
+    skos:definition "Stated in the PPR case description document."@en .
+
+fmea:basis_inferred a fmea:AnnotationBasis ;
+    skos:prefLabel "inferred"@en ;
+    skos:definition "Inferred by us from other source text; the evidence is recorded."@en .
+
+fmea:basis_unverified a fmea:AnnotationBasis ;
+    skos:prefLabel "unverified"@en ;
+    skos:definition "Carried over from earlier work without evidence found in the sources."@en .
+
+fmea:basis_not_stated a fmea:AnnotationBasis ;
+    skos:prefLabel "not stated"@en ;
+    skos:definition "Not stated in any source."@en .
+
+fmea:basis_annotation a fmea:AnnotationBasis ;
+    skos:prefLabel "annotation"@en ;
+    skos:definition "Our own annotation, for example a module name."@en .
+
+
+# ------------------------------------------------------------------------------------
+# Object properties: the FMEA entry
+# ------------------------------------------------------------------------------------
+
+fmea:forCase a owl:ObjectProperty ;
+    owl:inverseOf fmea:hasEntry ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range fmea:Case ;
+    rdfs:label "for case"@en ;
+    rdfs:comment "The case an FMEA entry belongs to."@en .
+
+fmea:hasEntry a owl:ObjectProperty ;
+    rdfs:domain fmea:Case ;
+    rdfs:range fmea:FMEAEntry ;
+    rdfs:label "has entry"@en ;
+    rdfs:comment "Inverse of forCase: an FMEA entry of the case."@en .
+
+fmea:inProcessStep a owl:ObjectProperty ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range fmea:ProcessStep ;
+    rdfs:label "in process step"@en ;
+    rdfs:comment "The process step an entry belongs to."@en .
+
+fmea:hasFailureMode a owl:ObjectProperty ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range fmea:FailureMode ;
+    rdfs:label "has failure mode"@en ;
+    rdfs:comment "The canonical failure mode of an entry. The original wording is kept in failureModeText."@en .
+
+fmea:hasCause a owl:ObjectProperty ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range fmea:Cause ;
+    rdfs:label "has cause"@en ;
+    rdfs:comment "The cause of an entry."@en .
+
+fmea:hasEffect a owl:ObjectProperty ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range fmea:Effect ;
+    rdfs:label "has effect"@en ;
+    rdfs:comment "A potential effect of the failure mode of an entry."@en .
+
+fmea:hasControl a owl:ObjectProperty ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range fmea:Control ;
+    rdfs:label "has control"@en ;
+    rdfs:comment "Any control (prevention or detection) of an entry. Not asserted directly; inferred from its two subproperties."@en .
+
+fmea:hasPreventionControl a owl:ObjectProperty ;
+    rdfs:subPropertyOf fmea:hasControl ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range fmea:PreventionControl ;
+    rdfs:label "has prevention control"@en ;
+    rdfs:comment "A control of the entry that prevents the cause."@en .
+
+fmea:hasDetectionControl a owl:ObjectProperty ;
+    rdfs:subPropertyOf fmea:hasControl ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range fmea:DetectionControl ;
+    rdfs:label "has detection control"@en ;
+    rdfs:comment "A control of the entry that detects the cause or failure."@en .
+
+fmea:attributedTo a owl:ObjectProperty ;
+    rdfs:domain fmea:Cause ;
+    rdfs:range fmea:CauseOrigin ;
+    rdfs:label "attributed to"@en ;
+    rdfs:comment "The cause origin (a resource or an input product) a cause is attributed to."@en .
+
+
+# ------------------------------------------------------------------------------------
+# Object properties: the case
+# ------------------------------------------------------------------------------------
+
+fmea:usesMaterial a owl:ObjectProperty ;
+    rdfs:domain fmea:Case ;
+    rdfs:range fmea:Material ;
+    rdfs:label "uses material"@en ;
+    rdfs:comment "The base material welded in the case."@en .
+
+fmea:usesProcess a owl:ObjectProperty ;
+    rdfs:domain fmea:Case ;
+    rdfs:range fmea:WeldingProcess ;
+    rdfs:label "uses process"@en ;
+    rdfs:comment "The welding process of the case."@en .
+
+fmea:producesProduct a owl:ObjectProperty ;
+    rdfs:domain fmea:Case ;
+    rdfs:range fmea:Product ;
+    rdfs:label "produces product"@en ;
+    rdfs:comment "The welded product of the case."@en .
+
+fmea:moduleNameBasis a owl:ObjectProperty ;
+    rdfs:domain fmea:Case ;
+    rdfs:range fmea:AnnotationBasis ;
+    rdfs:label "module name basis"@en ;
+    rdfs:comment "Where the module name of the case comes from."@en .
+
+fmea:jointTypeBasis a owl:ObjectProperty ;
+    rdfs:domain fmea:Case ;
+    rdfs:range fmea:AnnotationBasis ;
+    rdfs:label "joint type basis"@en ;
+    rdfs:comment "Where the joint type of the case comes from."@en .
+
+fmea:materialBasis a owl:ObjectProperty ;
+    rdfs:domain fmea:Case ;
+    rdfs:range fmea:AnnotationBasis ;
+    rdfs:label "material basis"@en ;
+    rdfs:comment "Where the material of the case comes from."@en .
+
+fmea:processBasis a owl:ObjectProperty ;
+    rdfs:domain fmea:Case ;
+    rdfs:range fmea:AnnotationBasis ;
+    rdfs:label "process basis"@en ;
+    rdfs:comment "Where the welding process of the case comes from."@en .
+
+
+# ------------------------------------------------------------------------------------
+# Datatype properties: the FMEA entry
+# ------------------------------------------------------------------------------------
+
+fmea:severity a owl:DatatypeProperty ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range xsd:integer ;
+    rdfs:label "severity"@en ;
+    rdfs:comment "Severity (S) of the entry: the highest severity of the effects of its failure mode. Valid range 1 to 10."@en .
+
+fmea:occurrence a owl:DatatypeProperty ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range xsd:integer ;
+    rdfs:label "occurrence"@en ;
+    rdfs:comment "Occurrence (O) rating of the cause. Valid range 1 to 10."@en .
+
+fmea:detection a owl:DatatypeProperty ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range xsd:integer ;
+    rdfs:label "detection"@en ;
+    rdfs:comment "Detection (D) rating. Valid range 1 to 10."@en .
+
+fmea:rpn a owl:DatatypeProperty ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range xsd:integer ;
+    rdfs:label "RPN"@en ;
+    rdfs:comment "Risk priority number as given in the source; it equals severity x occurrence x detection."@en .
+
+fmea:failureModeText a owl:DatatypeProperty ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range xsd:string ;
+    rdfs:label "failure mode text"@en ;
+    rdfs:comment "The original failure mode wording of the source, kept next to the canonical failure mode."@en .
+
+fmea:processFunction a owl:DatatypeProperty ;
+    rdfs:domain fmea:FMEAEntry ;
+    rdfs:range xsd:string ;
+    rdfs:label "process function"@en ;
+    rdfs:comment "The function text of the source row that the entry belongs to."@en .
+
+
+# ------------------------------------------------------------------------------------
+# Datatype properties: cause, effect, control
+# ------------------------------------------------------------------------------------
+
+fmea:causeText a owl:DatatypeProperty ;
+    rdfs:domain fmea:Cause ;
+    rdfs:range xsd:string ;
+    rdfs:label "cause text"@en ;
+    rdfs:comment "The cause wording of the source without its bracket prefix."@en .
+
+fmea:causeElementText a owl:DatatypeProperty ;
+    rdfs:domain fmea:Cause ;
+    rdfs:range xsd:string ;
+    rdfs:label "cause element text"@en ;
+    rdfs:comment "The original bracket prefix of the cause in the source (for example 'Operator'), kept next to the canonical cause origin."@en .
+
+fmea:effectText a owl:DatatypeProperty ;
+    rdfs:domain fmea:Effect ;
+    rdfs:range xsd:string ;
+    rdfs:label "effect text"@en ;
+    rdfs:comment "The effect wording of the source."@en .
+
+fmea:effectSeverity a owl:DatatypeProperty ;
+    rdfs:domain fmea:Effect ;
+    rdfs:range xsd:integer ;
+    rdfs:label "effect severity"@en ;
+    rdfs:comment "Severity rating given to this effect in the source."@en .
+
+fmea:controlText a owl:DatatypeProperty ;
+    rdfs:domain fmea:Control ;
+    rdfs:range xsd:string ;
+    rdfs:label "control text"@en ;
+    rdfs:comment "The control wording of the source."@en .
+
+
+# ------------------------------------------------------------------------------------
+# Datatype properties: case annotations and provenance
+# ------------------------------------------------------------------------------------
+
+fmea:moduleName a owl:DatatypeProperty ;
+    rdfs:domain fmea:Case ;
+    rdfs:range xsd:string ;
+    rdfs:label "module name"@en ;
+    rdfs:comment "Our own name for the welded module of the case (an annotation)."@en .
+
+fmea:jointType a owl:DatatypeProperty ;
+    rdfs:domain fmea:Case ;
+    rdfs:range xsd:string ;
+    rdfs:label "joint type"@en ;
+    rdfs:comment "Joint type of the case. An annotation, not source data."@en .
+
+fmea:processEvidence a owl:DatatypeProperty ;
+    rdfs:domain fmea:Case ;
+    rdfs:range xsd:string ;
+    rdfs:label "process evidence"@en ;
+    rdfs:comment "Source cells that an inferred welding process rests on, for example 'A14; J14; M15'."@en .
+
+fmea:lowConfidenceMapping a owl:DatatypeProperty ;
+    rdfs:domain fmea:CanonicalTerm ;
+    rdfs:range xsd:boolean ;
+    rdfs:label "low confidence mapping"@en ;
+    rdfs:comment "True when the hand-made mapping of source wordings to this canonical term is marked low confidence."@en .
+
+fmea:sourceFile a owl:DatatypeProperty ;
+    rdfs:domain fmea:SourceRow ;
+    rdfs:range xsd:string ;
+    rdfs:label "source file"@en ;
+    rdfs:comment "File name of the source workbook."@en .
+
+fmea:sourceSheet a owl:DatatypeProperty ;
+    rdfs:domain fmea:SourceRow ;
+    rdfs:range xsd:string ;
+    rdfs:label "source sheet"@en ;
+    rdfs:comment "Sheet name in the source workbook."@en .
+
+fmea:sourceRowNumber a owl:DatatypeProperty ;
+    rdfs:domain fmea:SourceRow ;
+    rdfs:range xsd:integer ;
+    rdfs:label "source row number"@en ;
+    rdfs:comment "Excel row of the cause cell the entry was derived from."@en .
+
+fmea:failureModeRowNumber a owl:DatatypeProperty ;
+    rdfs:domain fmea:SourceRow ;
+    rdfs:range xsd:integer ;
+    rdfs:label "failure mode row number"@en ;
+    rdfs:comment "Excel row where the failure mode block of the entry starts."@en .

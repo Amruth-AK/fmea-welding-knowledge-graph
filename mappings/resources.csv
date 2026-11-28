@@ -1,0 +1,23 @@
+cause_element_source,canonical_resource,resource_class,low_confidence,evidence
+Operator,Operator,HumanActor,false,In the docx Resources of all 7 cases.
+Quality Inspector,Quality Inspector,HumanActor,false,Docx Resources of case 2.
+Weld Inspector,Quality Inspector,HumanActor,false,Docx case 6 name; same role as Quality Inspector (merge).
+Supervisor,Supervisor,HumanActor,false,"Docx Resources of cases 3, 4, 5."
+Cobot Interface,Cobot Interface,Equipment,false,Control interface of the cobot.
+Cooling  Bed,Cooling Bed,Equipment,false,"MIG file only; cooling station, not in docx."
+Forming Mill,Forming Mill,Equipment,false,Docx Resources of case 5.
+Handheld teaching tool,Handheld Teaching Tool,Equipment,true,"Teaching device for the cobot path, not in contact with the weld: Equipment or Tooling."
+NDT Equipment,NDT Equipment,Equipment,false,Docx Resources of cases 1-5.
+Robot,Robot,Equipment,false,Docx Resources of case 4.
+Shearing machine,Shearing Machine,Equipment,false,Docx Resources of case 5.
+Welding Cobot,Welding Cobot,Equipment,false,Docx Resources of case 3.
+Equipment,Welding Equipment,Equipment,false,Hairpin file: 'optics in the equipment'; docx lists only Welding Equipment.
+Welding Equipment,Welding Equipment,Equipment,false,"Docx Resources; includes manual TIG and semi-automatic MIG, hence not 'automated'."
+High frequency Electrodes,High-frequency Electrodes,Tooling,false,Docx Resources of case 5; wearing part.
+Fixtures,Jigs and Fixtures,Tooling,false,Merged with 'Jigs and Fixtures' (docx case 3).
+Jigs and Fixtures,Jigs and Fixtures,Tooling,false,Docx Resources of case 3.
+Trimming tool,Trimming Tool,Tooling,false,Docx Resources of case 5.
+Tungsten Electrode,Tungsten Electrode,Tooling,false,Docx case 1: part of the TIG equipment (non-consumable electrode); wearing part.
+Filler Material,Filler Material,InputProduct,false,"Docx Input product, not a Resource."
+Shielding Gas,Shielding Gas,InputProduct,false,"Docx Input product, not a Resource."
+Work Piece,Work Piece,InputProduct,false,The welded part itself (docx Input product).

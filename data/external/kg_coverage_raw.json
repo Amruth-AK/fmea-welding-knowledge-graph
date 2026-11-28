@@ -1,0 +1,7412 @@
+{
+ "checked_at": "2026-11-24T18:38:51+00:00",
+ "endpoints": [
+  "https://www.wikidata.org/w/api.php",
+  "https://query.wikidata.org/sparql",
+  "https://dbpedia.org/sparql"
+ ],
+ "searches": {
+  "material|Aluminium": {
+   "aluminium": [
+    {
+     "id": "Q663",
+     "label": "aluminium",
+     "description": "metallic chemical element of silvery appearance with symbol Al and atomic number 13",
+     "match": "aluminium"
+    },
+    {
+     "id": "Q105978800",
+     "label": "Aluminium",
+     "description": "2021 song by SCH",
+     "match": "Aluminium"
+    },
+    {
+     "id": "Q124098987",
+     "label": "Aluminium",
+     "description": "",
+     "match": "Aluminium"
+    },
+    {
+     "id": "Q135020075",
+     "label": "Aluminium",
+     "description": "video game developed by Roman Shuvalov",
+     "match": "Aluminium"
+    },
+    {
+     "id": "Q447725",
+     "label": "aluminium alloy",
+     "description": "alloy in which aluminium is the predominant metal",
+     "match": "aluminium alloy"
+    }
+   ],
+   "aluminum": [
+    {
+     "id": "Q663",
+     "label": "aluminium",
+     "description": "metallic chemical element of silvery appearance with symbol Al and atomic number 13",
+     "match": "aluminum"
+    },
+    {
+     "id": "Q26366935",
+     "label": "Aluminum",
+     "description": "publication (IH) published in 1983",
+     "match": "Aluminum"
+    },
+    {
+     "id": "Q447725",
+     "label": "aluminium alloy",
+     "description": "alloy in which aluminium is the predominant metal",
+     "match": "aluminum alloy"
+    },
+    {
+     "id": "Q177342",
+     "label": "aluminium oxide",
+     "description": "chemical compound",
+     "match": "Aluminum trioxide"
+    },
+    {
+     "id": "Q4737408",
+     "label": "Aluminum",
+     "description": "album by Gods Child",
+     "match": "Aluminum"
+    }
+   ]
+  },
+  "material|Steel": {
+   "steel": [
+    {
+     "id": "Q11427",
+     "label": "steel",
+     "description": "alloy made by combining iron and other elements",
+     "match": "steel"
+    },
+    {
+     "id": "Q16883818",
+     "label": "Steel",
+     "description": "family name",
+     "match": "Steel"
+    },
+    {
+     "id": "Q48790108",
+     "label": "Steel",
+     "description": "1989 video game",
+     "match": "Steel"
+    },
+    {
+     "id": "Q21484688",
+     "label": "Steele",
+     "description": "family name",
+     "match": "Steele"
+    },
+    {
+     "id": "Q1342",
+     "label": "Pittsburgh",
+     "description": "city and county seat in Allegheny County, Pennsylvania, United States",
+     "match": "Steel City"
+    }
+   ]
+  },
+  "material|Copper": {
+   "copper": [
+    {
+     "id": "Q753",
+     "label": "copper",
+     "description": "chemical element with symbol Cu and atomic number 29",
+     "match": "copper"
+    },
+    {
+     "id": "Q26736230",
+     "label": "Copper",
+     "description": "family name",
+     "match": "Copper"
+    },
+    {
+     "id": "Q258719",
+     "label": "Lycaena",
+     "description": "genus of insects",
+     "match": "Copper"
+    },
+    {
+     "id": "Q355406",
+     "label": "Paulus Potter",
+     "description": "Dutch painter (1625-1654)",
+     "match": "Copper"
+    },
+    {
+     "id": "Q39782",
+     "label": "brass",
+     "description": "alloy of copper and zinc",
+     "match": "copper-zinc alloy"
+    }
+   ]
+  },
+  "process|TIG Welding": {
+   "gas tungsten arc welding": [
+    {
+     "id": "Q1627310",
+     "label": "gas tungsten arc welding",
+     "description": "welding process that uses a non-consumable tungsten electrode",
+     "match": "gas tungsten arc welding"
+    },
+    {
+     "id": "Q122271137",
+     "label": "Gas tungsten arc welding training systems",
+     "description": "US patent 11288978",
+     "match": "Gas tungsten arc welding training systems"
+    },
+    {
+     "id": "Q140113924",
+     "label": "Gas-tungsten arc welding of AZ91 magnesium alloy",
+     "description": "",
+     "match": "Gas-tungsten arc welding of AZ91 magnesium alloy"
+    },
+    {
+     "id": "Q140113949",
+     "label": "Gas tungsten arc welding of magnesium alloy using activated flux-coated wire",
+     "description": "",
+     "match": "Gas tungsten arc welding of magnesium alloy using activated flux-coated wire"
+    },
+    {
+     "id": "Q126348214",
+     "label": "Gas tungsten arc welding of as-rolled CrMnFeCoNi high entropy alloy",
+     "description": "scholarly article",
+     "match": "Gas tungsten arc welding of as-rolled CrMnFeCoNi high entropy alloy"
+    }
+   ],
+   "TIG welding": [
+    {
+     "id": "Q1627310",
+     "label": "gas tungsten arc welding",
+     "description": "welding process that uses a non-consumable tungsten electrode",
+     "match": "TIG welding"
+    },
+    {
+     "id": "Q124460687",
+     "label": "TIG welding torch body, TIG welding torch handle, and TIG welding torch having such a TIG welding torch body and TIG welding torch handle",
+     "description": "US patent 11338383",
+     "match": "TIG welding torch body, TIG welding torch handle, and TIG welding torch having such a TIG welding torch body and TIG welding torch handle"
+    },
+    {
+     "id": "Q127710162",
+     "label": "TIG Welding of Defective Leaded Bronze Castings",
+     "description": "scholarly article",
+     "match": "TIG Welding of Defective Leaded Bronze Castings"
+    },
+    {
+     "id": "Q130112119",
+     "label": "TIG welding process with dynamic feeding: a characterization approach",
+     "description": "scholarly article published on 26 March 2018",
+     "match": "TIG welding process with dynamic feeding: a characterization approach"
+    }
+   ]
+  },
+  "process|MIG Welding": {
+   "gas metal arc welding": [
+    {
+     "id": "Q1765723",
+     "label": "gas metal arc welding",
+     "description": "welding process in which an electric arc forms between a consumable wire electrode and the workpieces, which heat up, melt and join; a gas feeds through the welding gun, shielding the process from contaminants in air",
+     "match": "gas metal arc welding"
+    },
+    {
+     "id": "Q58346379",
+     "label": "Gas Metal Arc Welding Using Novel CaO-Added Mg Alloy Filler Wire",
+     "description": "",
+     "match": "Gas Metal Arc Welding Using Novel CaO-Added Mg Alloy Filler Wire"
+    },
+    {
+     "id": "Q126459422",
+     "label": "Gas metal arc welding control: Part I",
+     "description": "scholarly article",
+     "match": "Gas metal arc welding control: Part I"
+    },
+    {
+     "id": "Q128066022",
+     "label": "Gas metal arc welding control – II. Control strategy",
+     "description": "scholarly article",
+     "match": "Gas metal arc welding control – II. Control strategy"
+    }
+   ],
+   "MIG welding": [
+    {
+     "id": "Q1765723",
+     "label": "gas metal arc welding",
+     "description": "welding process in which an electric arc forms between a consumable wire electrode and the workpieces, which heat up, melt and join; a gas feeds through the welding gun, shielding the process from contaminants in air",
+     "match": "MIG welding"
+    },
+    {
+     "id": "Q127664494",
+     "label": "MIG Welding Guide",
+     "description": "scholarly article",
+     "match": "MIG Welding Guide"
+    },
+    {
+     "id": "Q99465146",
+     "label": "MIG Welding Quality Diagnose Based on Arc Light Spectrum",
+     "description": "article published in 2009",
+     "match": "MIG Welding Quality Diagnose Based on Arc Light Spectrum"
+    }
+   ]
+  },
+  "process|Resistance Spot Welding": {
+   "resistance spot welding": [
+    {
+     "id": "Q2327972",
+     "label": "spot welding",
+     "description": "electrical resistance welding process that applies current across two points on a sheet metal surface",
+     "match": "resistance spot welding"
+    },
+    {
+     "id": "Q122884143",
+     "label": "Resistance spot welding method",
+     "description": "US patent 11298773",
+     "match": "Resistance spot welding method"
+    },
+    {
+     "id": "Q118372410",
+     "label": "Resistance spot welding method",
+     "description": "US patent 11135671",
+     "match": "Resistance spot welding method"
+    },
+    {
+     "id": "Q76632969",
+     "label": "Resistance Spot Welding of Advanced High Strength Steels",
+     "description": "doctoral thesis",
+     "match": "Resistance Spot Welding of Advanced High Strength Steels"
+    },
+    {
+     "id": "Q122700226",
+     "label": "Resistance spot welding method",
+     "description": "US patent 11504796",
+     "match": "Resistance spot welding method"
+    }
+   ],
+   "spot welding": [
+    {
+     "id": "Q2327972",
+     "label": "spot welding",
+     "description": "electrical resistance welding process that applies current across two points on a sheet metal surface",
+     "match": "spot welding"
+    },
+    {
+     "id": "Q121890435",
+     "label": "Spot-welding system",
+     "description": "US patent 11351626",
+     "match": "Spot-welding system"
+    },
+    {
+     "id": "Q121897999",
+     "label": "Spot welding apparatus that judges welding state",
+     "description": "US patent 11292074",
+     "match": "Spot welding apparatus that judges welding state"
+    },
+    {
+     "id": "Q55037709",
+     "label": "Spot-welding solid targets for high current cyclotron irradiation.",
+     "description": "scientific article",
+     "match": "Spot-welding solid targets for high current cyclotron irradiation."
+    },
+    {
+     "id": "Q58552888",
+     "label": "Spot-Welding Technology and the Development of Robotics at Fiat, 1972-87: A Case of Managerial Discontinuity?",
+     "description": "article",
+     "match": "Spot-Welding Technology and the Development of Robotics at Fiat, 1972-87: A Case of Managerial Discontinuity?"
+    }
+   ]
+  },
+  "process|High-Frequency Electric Resistance Welding": {
+   "high-frequency welding": [
+    {
+     "id": "Q55641532",
+     "label": "radio-frequency welding",
+     "description": "plastic welding process",
+     "match": "high-frequency welding"
+    },
+    {
+     "id": "Q126994353",
+     "label": "High-frequency welding of an industrial thermoplastic polyurethane elastomer-coated fabric",
+     "description": "scholarly article",
+     "match": "High-frequency welding of an industrial thermoplastic polyurethane elastomer-coated fabric"
+    },
+    {
+     "id": "Q33206206",
+     "label": "High-frequency welding trials.",
+     "description": "scientific article published in September 2000",
+     "match": "High-frequency welding trials."
+    }
+   ],
+   "electric resistance welding": [
+    {
+     "id": "Q968702",
+     "label": "electric resistance welding",
+     "description": "welding using electric current to melt together metal parts at the joint",
+     "match": "electric resistance welding"
+    }
+   ],
+   "ERW": [
+    {
+     "id": "Q16747215",
+     "label": "Erwin",
+     "description": "male given name",
+     "match": "Erwin"
+    },
+    {
+     "id": "Q866091",
+     "label": "Erwinia amylovora",
+     "description": "species of bacterium",
+     "match": "Erwinia amylovora"
+    },
+    {
+     "id": "Q62896164",
+     "label": "Erwinia carotovora",
+     "description": "species of bacterium",
+     "match": "Erwinia carotovora"
+    },
+    {
+     "id": "Q5396133",
+     "label": "Erwin Gabathuler",
+     "description": "Nuclear physicist (1933–2016)",
+     "match": "Erwin Gabathuler"
+    },
+    {
+     "id": "Q77126",
+     "label": "Erwin Neher",
+     "description": "German biophysicist",
+     "match": "Erwin Neher"
+    }
+   ]
+  },
+  "process|Linear Friction Welding": {
+   "linear friction welding": [
+    {
+     "id": "Q104841585",
+     "label": "Linear friction welding",
+     "description": "",
+     "match": "Linear friction welding"
+    },
+    {
+     "id": "Q124513545",
+     "label": "Linear friction welding method",
+     "description": "US patent 11273518",
+     "match": "Linear friction welding method"
+    },
+    {
+     "id": "Q128963589",
+     "label": "Linear friction welding of Ti-6Al-4V parts produced by electron beam melting",
+     "description": "scholarly article",
+     "match": "Linear friction welding of Ti-6Al-4V parts produced by electron beam melting"
+    },
+    {
+     "id": "Q129379789",
+     "label": "Linear friction welding process simulation of Ti-6Al-4V alloy: a heat transfer analysis of the conditioning phase",
+     "description": "scholarly article",
+     "match": "Linear friction welding process simulation of Ti-6Al-4V alloy: a heat transfer analysis of the conditioning phase"
+    },
+    {
+     "id": "Q129609748",
+     "label": "Linear friction welding of a solid-solution strengthened Ni-based superalloy: Microstructure evolution and mechanical properties studies",
+     "description": "scholarly article published in August 2018",
+     "match": "Linear friction welding of a solid-solution strengthened Ni-based superalloy: Microstructure evolution and mechanical properties studies"
+    }
+   ],
+   "friction welding": [
+    {
+     "id": "Q588936",
+     "label": "friction welding",
+     "description": "Solid-state welding process",
+     "match": "friction welding"
+    },
+    {
+     "id": "Q131056880",
+     "label": "Friction welding method and machine tool",
+     "description": "US patent 11338386",
+     "match": "Friction welding method and machine tool"
+    },
+    {
+     "id": "Q137643734",
+     "label": "Friction welding method and friction welding apparatus",
+     "description": "US patent 11298776",
+     "match": "Friction welding method and friction welding apparatus"
+    },
+    {
+     "id": "Q59047645",
+     "label": "Friction Welding of Aluminium and Aluminium Alloys with Steel",
+     "description": "scholarly article by Andrzej Ambroziak et al published 2014 in Advances in Materials Science and Engineering",
+     "match": "Friction Welding of Aluminium and Aluminium Alloys with Steel"
+    },
+    {
+     "id": "Q56955387",
+     "label": "Friction welding of FeAl40 Grade 3 ODS alloy",
+     "description": "",
+     "match": "Friction welding of FeAl40 Grade 3 ODS alloy"
+    }
+   ]
+  },
+  "process|Laser Beam Welding": {
+   "laser beam welding": [
+    {
+     "id": "Q937468",
+     "label": "laser beam welding",
+     "description": "welding technique",
+     "match": "laser beam welding"
+    },
+    {
+     "id": "Q58647060",
+     "label": "Laser Beam Welding of AA5052, AA5083, and AA6061 Aluminum Alloys",
+     "description": "scholarly article by A. El-Batahgy & M. Kutsuna published 2009 in Advances in Materials Science and Engineering",
+     "match": "Laser Beam Welding of AA5052, AA5083, and AA6061 Aluminum Alloys"
+    },
+    {
+     "id": "Q126670197",
+     "label": "Laser beam welding of DP980 dual phase steel at high temperatures",
+     "description": "scholarly article",
+     "match": "Laser beam welding of DP980 dual phase steel at high temperatures"
+    },
+    {
+     "id": "Q129595567",
+     "label": "Laser Beam Welding under Vacuum of Hot-Dip Galvanized Constructional Steel",
+     "description": "scholarly article",
+     "match": "Laser Beam Welding under Vacuum of Hot-Dip Galvanized Constructional Steel"
+    },
+    {
+     "id": "Q129400101",
+     "label": "Laser beam welding of 316L stainless steel to Kovar alloy (UNS K94610) lap joint for a space X-ray counterpart collection device",
+     "description": "scholarly article",
+     "match": "Laser beam welding of 316L stainless steel to Kovar alloy (UNS K94610) lap joint for a space X-ray counterpart collection device"
+    }
+   ],
+   "laser welding": [
+    {
+     "id": "Q55616589",
+     "label": "laser welding of polymers",
+     "description": "",
+     "match": "laser welding of polymers"
+    },
+    {
+     "id": "Q119849797",
+     "label": "Laser welding method for stator",
+     "description": "US patent 11183906",
+     "match": "Laser welding method for stator"
+    },
+    {
+     "id": "Q121085082",
+     "label": "Laser welding jig and laser welding device comprising same",
+     "description": "US patent 11413712",
+     "match": "Laser welding jig and laser welding device comprising same"
+    },
+    {
+     "id": "Q120096953",
+     "label": "Laser welding of component",
+     "description": "US patent 11135677",
+     "match": "Laser welding of component"
+    },
+    {
+     "id": "Q125731454",
+     "label": "Laser welding apparatus and manufacturing method of component",
+     "description": "US patent 11235420",
+     "match": "Laser welding apparatus and manufacturing method of component"
+    }
+   ]
+  },
+  "family|ArcWelding": {
+   "arc welding": [
+    {
+     "id": "Q422937",
+     "label": "arc welding",
+     "description": "welding process that is used to join metal to metal by using electricity to create enough heat to melt metal, and the melted metals when cool result in a binding of the metals",
+     "match": "arc welding"
+    },
+    {
+     "id": "Q132856492",
+     "label": "Arc welding",
+     "description": "US patent 11213918",
+     "match": "Arc welding"
+    },
+    {
+     "id": "Q124213346",
+     "label": "Arc welding control method",
+     "description": "US patent 11305370",
+     "match": "Arc welding control method"
+    },
+    {
+     "id": "Q124213282",
+     "label": "Arc welding control method",
+     "description": "US patent 11446753",
+     "match": "Arc welding control method"
+    },
+    {
+     "id": "Q124213311",
+     "label": "Arc welding system and wire feeding device",
+     "description": "US patent 11370052",
+     "match": "Arc welding system and wire feeding device"
+    }
+   ]
+  },
+  "family|ResistanceWelding": {
+   "resistance welding": [
+    {
+     "id": "Q119523032",
+     "label": "Resistance welding apparatus",
+     "description": "US patent 11286966",
+     "match": "Resistance welding apparatus"
+    },
+    {
+     "id": "Q119522416",
+     "label": "Resistance welding apparatus",
+     "description": "US patent 11325201",
+     "match": "Resistance welding apparatus"
+    },
+    {
+     "id": "Q124666238",
+     "label": "Resistance welding fastener, apparatus and methods",
+     "description": "US patent 11196185",
+     "match": "Resistance welding fastener, apparatus and methods"
+    },
+    {
+     "id": "Q123923792",
+     "label": "Resistance welding a porous metal layer to a metal substrate",
+     "description": "US patent 11440118",
+     "match": "Resistance welding a porous metal layer to a metal substrate"
+    },
+    {
+     "id": "Q122949837",
+     "label": "Resistance welding manual",
+     "description": "",
+     "match": "Resistance welding manual"
+    }
+   ]
+  },
+  "family|FrictionWelding": {
+   "friction welding": [
+    {
+     "id": "Q588936",
+     "label": "friction welding",
+     "description": "Solid-state welding process",
+     "match": "friction welding"
+    },
+    {
+     "id": "Q131056880",
+     "label": "Friction welding method and machine tool",
+     "description": "US patent 11338386",
+     "match": "Friction welding method and machine tool"
+    },
+    {
+     "id": "Q137643734",
+     "label": "Friction welding method and friction welding apparatus",
+     "description": "US patent 11298776",
+     "match": "Friction welding method and friction welding apparatus"
+    },
+    {
+     "id": "Q59047645",
+     "label": "Friction Welding of Aluminium and Aluminium Alloys with Steel",
+     "description": "scholarly article by Andrzej Ambroziak et al published 2014 in Advances in Materials Science and Engineering",
+     "match": "Friction Welding of Aluminium and Aluminium Alloys with Steel"
+    },
+    {
+     "id": "Q56955387",
+     "label": "Friction welding of FeAl40 Grade 3 ODS alloy",
+     "description": "",
+     "match": "Friction welding of FeAl40 Grade 3 ODS alloy"
+    }
+   ]
+  },
+  "family|BeamWelding": {
+   "beam welding": [],
+   "electron beam welding": [
+    {
+     "id": "Q3431241",
+     "label": "electron beam welding",
+     "description": "use of electrons to join metal parts via melting",
+     "match": "electron beam welding"
+    },
+    {
+     "id": "Q76947543",
+     "label": "ELECTRON BEAM WELDING",
+     "description": "scientific article published on 01 September 1964",
+     "match": "ELECTRON BEAM WELDING"
+    },
+    {
+     "id": "Q41675905",
+     "label": "Electron Beam Welding of IN792 DS: Effects of Pass Speed and PWHT on Microstructure and Hardness",
+     "description": "scientific article published on 5 September 2017",
+     "match": "Electron Beam Welding of IN792 DS: Effects of Pass Speed and PWHT on Microstructure and Hardness"
+    },
+    {
+     "id": "Q129079521",
+     "label": "Electron Beam Welding and Characterization of Dissimilar Joints with TWIP Matrix Composites",
+     "description": "scholarly article",
+     "match": "Electron Beam Welding and Characterization of Dissimilar Joints with TWIP Matrix Composites"
+    },
+    {
+     "id": "Q129270153",
+     "label": "Electron beam welding of copper using plasma spraying for filler metal deposition",
+     "description": "scholarly article",
+     "match": "Electron beam welding of copper using plasma spraying for filler metal deposition"
+    }
+   ]
+  },
+  "root|Welding": {
+   "welding": [
+    {
+     "id": "Q131172",
+     "label": "welding",
+     "description": "any fabrication process for joining workpieces without adding a dissimilar filler or adhesive material",
+     "match": "welding"
+    },
+    {
+     "id": "Q37030223",
+     "label": "Welding",
+     "description": "family name",
+     "match": "Welding"
+    },
+    {
+     "id": "Q20963681",
+     "label": "welding fumes",
+     "description": "fumes caused by welding",
+     "match": "welding fumes"
+    },
+    {
+     "id": "Q15761453",
+     "label": "Welding in the World",
+     "description": "journal",
+     "match": "Welding in the World"
+    },
+    {
+     "id": "Q119411153",
+     "label": "Welding",
+     "description": "painting by R. Thornton, Touchstones Rochdale",
+     "match": "Welding"
+    }
+   ]
+  }
+ },
+ "entities": {
+  "Q104841585": {
+   "label": "Linear friction welding",
+   "description": "",
+   "aliases": [],
+   "instance_of": [],
+   "subclass_of": []
+  },
+  "Q105978800": {
+   "label": "Aluminium",
+   "description": "2021 song by SCH",
+   "aliases": [],
+   "instance_of": [
+    "Q55850593"
+   ],
+   "subclass_of": []
+  },
+  "Q11427": {
+   "label": "steel",
+   "description": "alloy made by combining iron and other elements",
+   "aliases": [],
+   "instance_of": [],
+   "subclass_of": [
+    "Q907347"
+   ]
+  },
+  "Q118372410": {
+   "label": "Resistance spot welding method",
+   "description": "US patent 11135671",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q119411153": {
+   "label": "Welding",
+   "description": "painting by R. Thornton, Touchstones Rochdale",
+   "aliases": [],
+   "instance_of": [
+    "Q3305213"
+   ],
+   "subclass_of": []
+  },
+  "Q119522416": {
+   "label": "Resistance welding apparatus",
+   "description": "US patent 11325201",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q119523032": {
+   "label": "Resistance welding apparatus",
+   "description": "US patent 11286966",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q119849797": {
+   "label": "Laser welding method for stator",
+   "description": "US patent 11183906",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q120096953": {
+   "label": "Laser welding of component",
+   "description": "US patent 11135677",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q121085082": {
+   "label": "Laser welding jig and laser welding device comprising same",
+   "description": "US patent 11413712",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q121890435": {
+   "label": "Spot-welding system",
+   "description": "US patent 11351626",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q121897999": {
+   "label": "Spot welding apparatus that judges welding state",
+   "description": "US patent 11292074",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q122271137": {
+   "label": "Gas tungsten arc welding training systems",
+   "description": "US patent 11288978",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q122700226": {
+   "label": "Resistance spot welding method",
+   "description": "US patent 11504796",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q122884143": {
+   "label": "Resistance spot welding method",
+   "description": "US patent 11298773",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q122949837": {
+   "label": "Resistance welding manual",
+   "description": "",
+   "aliases": [],
+   "instance_of": [
+    "Q3331189"
+   ],
+   "subclass_of": []
+  },
+  "Q123923792": {
+   "label": "Resistance welding a porous metal layer to a metal substrate",
+   "description": "US patent 11440118",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q124098987": {
+   "label": "Aluminium",
+   "description": "",
+   "aliases": [],
+   "instance_of": [
+    "Q105543609"
+   ],
+   "subclass_of": []
+  },
+  "Q124213282": {
+   "label": "Arc welding control method",
+   "description": "US patent 11446753",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q124213311": {
+   "label": "Arc welding system and wire feeding device",
+   "description": "US patent 11370052",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q124213346": {
+   "label": "Arc welding control method",
+   "description": "US patent 11305370",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q124460687": {
+   "label": "TIG welding torch body, TIG welding torch handle, and TIG welding torch having such a TIG welding torch body and TIG welding torch handle",
+   "description": "US patent 11338383",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q124513545": {
+   "label": "Linear friction welding method",
+   "description": "US patent 11273518",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q124666238": {
+   "label": "Resistance welding fastener, apparatus and methods",
+   "description": "US patent 11196185",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q125731454": {
+   "label": "Laser welding apparatus and manufacturing method of component",
+   "description": "US patent 11235420",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q126348214": {
+   "label": "Gas tungsten arc welding of as-rolled CrMnFeCoNi high entropy alloy",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q126459422": {
+   "label": "Gas metal arc welding control: Part I",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q126670197": {
+   "label": "Laser beam welding of DP980 dual phase steel at high temperatures",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q126994353": {
+   "label": "High-frequency welding of an industrial thermoplastic polyurethane elastomer-coated fabric",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q127664494": {
+   "label": "MIG Welding Guide",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q127710162": {
+   "label": "TIG Welding of Defective Leaded Bronze Castings",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q128066022": {
+   "label": "Gas metal arc welding control – II. Control strategy",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q128963589": {
+   "label": "Linear friction welding of Ti-6Al-4V parts produced by electron beam melting",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q129079521": {
+   "label": "Electron Beam Welding and Characterization of Dissimilar Joints with TWIP Matrix Composites",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q129270153": {
+   "label": "Electron beam welding of copper using plasma spraying for filler metal deposition",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q129379789": {
+   "label": "Linear friction welding process simulation of Ti-6Al-4V alloy: a heat transfer analysis of the conditioning phase",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q129400101": {
+   "label": "Laser beam welding of 316L stainless steel to Kovar alloy (UNS K94610) lap joint for a space X-ray counterpart collection device",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q129595567": {
+   "label": "Laser Beam Welding under Vacuum of Hot-Dip Galvanized Constructional Steel",
+   "description": "scholarly article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q129609748": {
+   "label": "Linear friction welding of a solid-solution strengthened Ni-based superalloy: Microstructure evolution and mechanical properties studies",
+   "description": "scholarly article published in August 2018",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q130112119": {
+   "label": "TIG welding process with dynamic feeding: a characterization approach",
+   "description": "scholarly article published on 26 March 2018",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q131056880": {
+   "label": "Friction welding method and machine tool",
+   "description": "US patent 11338386",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q131172": {
+   "label": "welding",
+   "description": "any fabrication process for joining workpieces without adding a dissimilar filler or adhesive material",
+   "aliases": [
+    "welding industry"
+   ],
+   "instance_of": [],
+   "subclass_of": [
+    "Q10843872",
+    "Q1480529"
+   ]
+  },
+  "Q132856492": {
+   "label": "Arc welding",
+   "description": "US patent 11213918",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q1342": {
+   "label": "Pittsburgh",
+   "description": "city and county seat in Allegheny County, Pennsylvania, United States",
+   "aliases": [
+    "Pittsburgh, Pennsylvania",
+    "City of Bridges",
+    "Steel City",
+    "Pgh",
+    "Pittsburg, Pennsylvania",
+    "Pittsburg",
+    "Iron City",
+    "Smoky City",
+    "Pittsburgh, PA",
+    "City of Pittsburgh",
+    "Dayaogeh"
+   ],
+   "instance_of": [
+    "Q21010817",
+    "Q62049",
+    "Q1549591",
+    "Q5888666"
+   ],
+   "subclass_of": []
+  },
+  "Q135020075": {
+   "label": "Aluminium",
+   "description": "video game developed by Roman Shuvalov",
+   "aliases": [],
+   "instance_of": [
+    "Q7889"
+   ],
+   "subclass_of": []
+  },
+  "Q137643734": {
+   "label": "Friction welding method and friction welding apparatus",
+   "description": "US patent 11298776",
+   "aliases": [],
+   "instance_of": [
+    "Q43305660"
+   ],
+   "subclass_of": []
+  },
+  "Q140113924": {
+   "label": "Gas-tungsten arc welding of AZ91 magnesium alloy",
+   "description": "",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q140113949": {
+   "label": "Gas tungsten arc welding of magnesium alloy using activated flux-coated wire",
+   "description": "",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q15761453": {
+   "label": "Welding in the World",
+   "description": "journal",
+   "aliases": [],
+   "instance_of": [
+    "Q5633421",
+    "Q737498"
+   ],
+   "subclass_of": []
+  },
+  "Q1627310": {
+   "label": "gas tungsten arc welding",
+   "description": "welding process that uses a non-consumable tungsten electrode",
+   "aliases": [
+    "tungsten inert gas welding",
+    "GTAW",
+    "TIG welding"
+   ],
+   "instance_of": [
+    "Q125576630"
+   ],
+   "subclass_of": [
+    "Q422937"
+   ]
+  },
+  "Q16747215": {
+   "label": "Erwin",
+   "description": "male given name",
+   "aliases": [
+    "Erwin (given name)",
+    "Erwin (first name)"
+   ],
+   "instance_of": [
+    "Q12308941"
+   ],
+   "subclass_of": []
+  },
+  "Q16883818": {
+   "label": "Steel",
+   "description": "family name",
+   "aliases": [],
+   "instance_of": [
+    "Q101352"
+   ],
+   "subclass_of": []
+  },
+  "Q1765723": {
+   "label": "gas metal arc welding",
+   "description": "welding process in which an electric arc forms between a consumable wire electrode and the workpieces, which heat up, melt and join; a gas feeds through the welding gun, shielding the process from contaminants in air",
+   "aliases": [
+    "metal active gas welding",
+    "GMAW",
+    "metal inert gas welding",
+    "MIG welding",
+    "MIG",
+    "MAG welding"
+   ],
+   "instance_of": [
+    "Q125576630"
+   ],
+   "subclass_of": [
+    "Q10843872",
+    "Q131172"
+   ]
+  },
+  "Q177342": {
+   "label": "aluminium oxide",
+   "description": "chemical compound",
+   "aliases": [
+    "Abramant",
+    "Abramax",
+    "Abrarex",
+    "Abrasit",
+    "Alcoa F 1",
+    "Almite",
+    "Alon C",
+    "Catapal S",
+    "Compalox",
+    "Conopal",
+    "Diadur",
+    "Dispal M",
+    "Dural",
+    "Dotment 324",
+    "Dotment 358",
+    "Exolon XW 60",
+    "Hypalox II",
+    "Jubenon R",
+    "Ketjen B",
+    "Lucalox",
+    "Poraminar",
+    "alpha-Alumina",
+    "Alumina",
+    "Aluminum trioxide",
+    "alpha-Aluminum oxide",
+    "Aloxite",
+    "Cab-O-grip",
+    "Dialuminum trioxide",
+    "Dispal alumina",
+    "Martoxin",
+    "Aluminium oxide",
+    "Aluminum oxide"
+   ],
+   "instance_of": [
+    "Q113145171"
+   ],
+   "subclass_of": [
+    "Q110910515",
+    "Q632350"
+   ]
+  },
+  "Q20963681": {
+   "label": "welding fumes",
+   "description": "fumes caused by welding",
+   "aliases": [
+    "metal fumes"
+   ],
+   "instance_of": [],
+   "subclass_of": [
+    "Q255722"
+   ]
+  },
+  "Q21484688": {
+   "label": "Steele",
+   "description": "family name",
+   "aliases": [],
+   "instance_of": [
+    "Q101352"
+   ],
+   "subclass_of": []
+  },
+  "Q2327972": {
+   "label": "spot welding",
+   "description": "electrical resistance welding process that applies current across two points on a sheet metal surface",
+   "aliases": [
+    "resistance spot welding",
+    "spot-welded"
+   ],
+   "instance_of": [
+    "Q125576630"
+   ],
+   "subclass_of": [
+    "Q131172",
+    "Q968702"
+   ]
+  },
+  "Q258719": {
+   "label": "Lycaena",
+   "description": "genus of insects",
+   "aliases": [
+    "Copper"
+   ],
+   "instance_of": [
+    "Q16521"
+   ],
+   "subclass_of": []
+  },
+  "Q26366935": {
+   "label": "Aluminum",
+   "description": "publication (IH) published in 1983",
+   "aliases": [],
+   "instance_of": [
+    "Q591041"
+   ],
+   "subclass_of": []
+  },
+  "Q26736230": {
+   "label": "Copper",
+   "description": "family name",
+   "aliases": [],
+   "instance_of": [
+    "Q101352"
+   ],
+   "subclass_of": []
+  },
+  "Q33206206": {
+   "label": "High-frequency welding trials.",
+   "description": "scientific article published in September 2000",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q3431241": {
+   "label": "electron beam welding",
+   "description": "use of electrons to join metal parts via melting",
+   "aliases": [],
+   "instance_of": [
+    "Q12103748",
+    "Q125576630"
+   ],
+   "subclass_of": [
+    "Q131172"
+   ]
+  },
+  "Q355406": {
+   "label": "Paulus Potter",
+   "description": "Dutch painter (1625-1654)",
+   "aliases": [
+    "Pl. Potter",
+    "Paul Poters",
+    "R. Potter",
+    "Paol Potter",
+    "Paulus Porter",
+    "Paulus Pottert",
+    "Paul Potter",
+    "Paulus Pietersz. Potter",
+    "Paulus Potter de Jong",
+    "Paulus Poetter",
+    "Pouwels Potter",
+    "Paul Peter",
+    "Paulus Potters",
+    "Paul Potters",
+    "Poter",
+    "P. Porter",
+    "p. potter",
+    "Paolo Potter",
+    "P. Poetter",
+    "P. Potter",
+    "potter paulus",
+    "Paulus de Potter",
+    "Paul Poter",
+    "paul potter",
+    "Paul-Potter",
+    "Copper",
+    "J.P. Potter",
+    "Potter",
+    "P. Poter",
+    "Paul de Potter",
+    "Paulus Pûtter",
+    "potter paul"
+   ],
+   "instance_of": [
+    "Q5"
+   ],
+   "subclass_of": []
+  },
+  "Q37030223": {
+   "label": "Welding",
+   "description": "family name",
+   "aliases": [],
+   "instance_of": [
+    "Q101352"
+   ],
+   "subclass_of": []
+  },
+  "Q39782": {
+   "label": "brass",
+   "description": "alloy of copper and zinc",
+   "aliases": [
+    "copper-zinc alloy",
+    "zinc-copper alloy",
+    "CuZn",
+    "ZnCu"
+   ],
+   "instance_of": [],
+   "subclass_of": [
+    "Q518350",
+    "Q21685333"
+   ]
+  },
+  "Q41675905": {
+   "label": "Electron Beam Welding of IN792 DS: Effects of Pass Speed and PWHT on Microstructure and Hardness",
+   "description": "scientific article published on 5 September 2017",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q422937": {
+   "label": "arc welding",
+   "description": "welding process that is used to join metal to metal by using electricity to create enough heat to melt metal, and the melted metals when cool result in a binding of the metals",
+   "aliases": [],
+   "instance_of": [],
+   "subclass_of": [
+    "Q125576630"
+   ]
+  },
+  "Q447725": {
+   "label": "aluminium alloy",
+   "description": "alloy in which aluminium is the predominant metal",
+   "aliases": [
+    "aluminum alloy",
+    "Aluminium Alloy"
+   ],
+   "instance_of": [],
+   "subclass_of": [
+    "Q37756"
+   ]
+  },
+  "Q4737408": {
+   "label": "Aluminum",
+   "description": "album by Gods Child",
+   "aliases": [],
+   "instance_of": [
+    "Q482994"
+   ],
+   "subclass_of": []
+  },
+  "Q48790108": {
+   "label": "Steel",
+   "description": "1989 video game",
+   "aliases": [],
+   "instance_of": [
+    "Q7889"
+   ],
+   "subclass_of": []
+  },
+  "Q5396133": {
+   "label": "Erwin Gabathuler",
+   "description": "Nuclear physicist (1933–2016)",
+   "aliases": [],
+   "instance_of": [
+    "Q5"
+   ],
+   "subclass_of": []
+  },
+  "Q55037709": {
+   "label": "Spot-welding solid targets for high current cyclotron irradiation.",
+   "description": "scientific article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q55616589": {
+   "label": "laser welding of polymers",
+   "description": "",
+   "aliases": [],
+   "instance_of": [],
+   "subclass_of": [
+    "Q131172"
+   ]
+  },
+  "Q55641532": {
+   "label": "radio-frequency welding",
+   "description": "plastic welding process",
+   "aliases": [
+    "dielectric welding",
+    "high-frequency welding"
+   ],
+   "instance_of": [
+    "Q125576630"
+   ],
+   "subclass_of": []
+  },
+  "Q56955387": {
+   "label": "Friction welding of FeAl40 Grade 3 ODS alloy",
+   "description": "",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q58346379": {
+   "label": "Gas Metal Arc Welding Using Novel CaO-Added Mg Alloy Filler Wire",
+   "description": "",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q58552888": {
+   "label": "Spot-Welding Technology and the Development of Robotics at Fiat, 1972-87: A Case of Managerial Discontinuity?",
+   "description": "article",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q58647060": {
+   "label": "Laser Beam Welding of AA5052, AA5083, and AA6061 Aluminum Alloys",
+   "description": "scholarly article by A. El-Batahgy & M. Kutsuna published 2009 in Advances in Materials Science and Engineering",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q588936": {
+   "label": "friction welding",
+   "description": "Solid-state welding process",
+   "aliases": [],
+   "instance_of": [
+    "Q125576630"
+   ],
+   "subclass_of": [
+    "Q131172"
+   ]
+  },
+  "Q59047645": {
+   "label": "Friction Welding of Aluminium and Aluminium Alloys with Steel",
+   "description": "scholarly article by Andrzej Ambroziak et al published 2014 in Advances in Materials Science and Engineering",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q62896164": {
+   "label": "Erwinia carotovora",
+   "description": "species of bacterium",
+   "aliases": [],
+   "instance_of": [
+    "Q16521"
+   ],
+   "subclass_of": []
+  },
+  "Q663": {
+   "label": "aluminium",
+   "description": "metallic chemical element of silvery appearance with symbol Al and atomic number 13",
+   "aliases": [
+    "aluminum",
+    "element 13",
+    "13Al"
+   ],
+   "instance_of": [
+    "Q11344",
+    "Q1130479"
+   ],
+   "subclass_of": [
+    "Q206615",
+    "Q12140",
+    "Q21073023",
+    "Q2512777",
+    "Q11426",
+    "Q428766",
+    "Q214483"
+   ]
+  },
+  "Q753": {
+   "label": "copper",
+   "description": "chemical element with symbol Cu and atomic number 29",
+   "aliases": [
+    "29Cu",
+    "CU-7",
+    "Tatum-T",
+    "element 29",
+    "Paragard T 380A",
+    "Cu"
+   ],
+   "instance_of": [
+    "Q11344",
+    "Q2512777",
+    "Q1929547"
+   ],
+   "subclass_of": [
+    "Q12140",
+    "Q11426",
+    "Q214503"
+   ]
+  },
+  "Q76632969": {
+   "label": "Resistance Spot Welding of Advanced High Strength Steels",
+   "description": "doctoral thesis",
+   "aliases": [],
+   "instance_of": [
+    "Q187685"
+   ],
+   "subclass_of": []
+  },
+  "Q76947543": {
+   "label": "ELECTRON BEAM WELDING",
+   "description": "scientific article published on 01 September 1964",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  },
+  "Q77126": {
+   "label": "Erwin Neher",
+   "description": "German biophysicist",
+   "aliases": [
+    "E. Neher",
+    "E Neher",
+    "Neher",
+    "Neher E.",
+    "Neher E"
+   ],
+   "instance_of": [
+    "Q5"
+   ],
+   "subclass_of": []
+  },
+  "Q866091": {
+   "label": "Erwinia amylovora",
+   "description": "species of bacterium",
+   "aliases": [],
+   "instance_of": [
+    "Q16521"
+   ],
+   "subclass_of": [
+    "Q10876"
+   ]
+  },
+  "Q937468": {
+   "label": "laser beam welding",
+   "description": "welding technique",
+   "aliases": [],
+   "instance_of": [
+    "Q125576630"
+   ],
+   "subclass_of": [
+    "Q131172"
+   ]
+  },
+  "Q968702": {
+   "label": "electric resistance welding",
+   "description": "welding using electric current to melt together metal parts at the joint",
+   "aliases": [
+    "electrical resistance welding"
+   ],
+   "instance_of": [
+    "Q125576630"
+   ],
+   "subclass_of": [
+    "Q131172",
+    "Q9078673"
+   ]
+  },
+  "Q99465146": {
+   "label": "MIG Welding Quality Diagnose Based on Arc Light Spectrum",
+   "description": "article published in 2009",
+   "aliases": [],
+   "instance_of": [
+    "Q13442814"
+   ],
+   "subclass_of": []
+  }
+ },
+ "superclasses": {
+  "Q663": [
+   {
+    "id": "Q11426",
+    "label": "metal"
+   },
+   {
+    "id": "Q12140",
+    "label": "medication"
+   },
+   {
+    "id": "Q206615",
+    "label": "building material"
+   },
+   {
+    "id": "Q214483",
+    "label": "p-block"
+   },
+   {
+    "id": "Q428766",
+    "label": "light metal"
+   },
+   {
+    "id": "Q2512777",
+    "label": "simple substance"
+   },
+   {
+    "id": "Q21073023",
+    "label": "combustible powder"
+   },
+   {
+    "id": "Q1924900",
+    "label": "metallic material"
+   },
+   {
+    "id": "Q34669510",
+    "label": "malleable material"
+   },
+   {
+    "id": "Q141759579",
+    "label": "extraction resource"
+   },
+   {
+    "id": "Q8386",
+    "label": "drug"
+   },
+   {
+    "id": "Q12034612",
+    "label": "medicinal product"
+   },
+   {
+    "id": "Q214609",
+    "label": "material"
+   },
+   {
+    "id": "Q16110223",
+    "label": "construction product"
+   },
+   {
+    "id": "Q578779",
+    "label": "pure substance"
+   },
+   {
+    "id": "Q2908004",
+    "label": "powder"
+   },
+   {
+    "id": "Q21073024",
+    "label": "flammable solid"
+   },
+   {
+    "id": "Q409205",
+    "label": "xenobiotic"
+   },
+   {
+    "id": "Q2424752",
+    "label": "product"
+   },
+   {
+    "id": "Q141158787",
+    "label": "amount of matter"
+   },
+   {
+    "id": "Q79529",
+    "label": "chemical substance"
+   },
+   {
+    "id": "Q1155083",
+    "label": "granular material"
+   },
+   {
+    "id": "Q117134033",
+    "label": "therapeutic good"
+   },
+   {
+    "id": "Q11438",
+    "label": "solid"
+   },
+   {
+    "id": "Q1115533",
+    "label": "flammable object"
+   },
+   {
+    "id": "Q141759574",
+    "label": "negotiable commodity"
+   },
+   {
+    "id": "Q35758",
+    "label": "matter"
+   },
+   {
+    "id": "Q1704572",
+    "label": "continuum"
+   },
+   {
+    "id": "Q10683158",
+    "label": "substance"
+   },
+   {
+    "id": "Q43460564",
+    "label": "chemical entity"
+   },
+   {
+    "id": "Q56256178",
+    "label": "class of chemical entities with similar source or occurrence"
+   },
+   {
+    "id": "Q223557",
+    "label": "physical object"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q115633690",
+    "label": "medical product"
+   },
+   {
+    "id": "Q141438977",
+    "label": "continuous"
+   },
+   {
+    "id": "Q141445732",
+    "label": "non-integral entity"
+   },
+   {
+    "id": "Q142212661",
+    "label": "physical part or substance"
+   },
+   {
+    "id": "Q317088",
+    "label": "commodity"
+   },
+   {
+    "id": "Q28732711",
+    "label": "physical substance"
+   },
+   {
+    "id": "Q4406616",
+    "label": "concrete object"
+   },
+   {
+    "id": "Q12352399",
+    "label": "material object"
+   },
+   {
+    "id": "Q53617407",
+    "label": "material entity"
+   },
+   {
+    "id": "Q28877",
+    "label": "good/s"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q141445716",
+    "label": "unitary integral entity"
+   },
+   {
+    "id": "Q28555911",
+    "label": "ordinary matter"
+   },
+   {
+    "id": "Q72070508",
+    "label": "group or class of chemical entities"
+   },
+   {
+    "id": "Q115922057",
+    "label": "health care or beauty item"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141159298",
+    "label": "physical endurant"
+   },
+   {
+    "id": "Q13196193",
+    "label": "part"
+   },
+   {
+    "id": "Q142212618",
+    "label": "physical object, part, or substance"
+   },
+   {
+    "id": "Q141905832",
+    "label": "situatable entity"
+   },
+   {
+    "id": "Q141681465",
+    "label": "concrete endurant"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q141222889",
+    "label": "material endurant"
+   },
+   {
+    "id": "Q141438998",
+    "label": "discrete presential"
+   },
+   {
+    "id": "Q142235866",
+    "label": "non-event particular"
+   },
+   {
+    "id": "Q6005984",
+    "label": "baryonic matter"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q53617489",
+    "label": "independent continuant"
+   },
+   {
+    "id": "Q141159271",
+    "label": "non-quality concrete endurant"
+   },
+   {
+    "id": "Q98119401",
+    "label": "group or class of physical objects"
+   },
+   {
+    "id": "Q99527517",
+    "label": "collective entity"
+   },
+   {
+    "id": "Q7242",
+    "label": "beauty"
+   },
+   {
+    "id": "Q31207",
+    "label": "health care"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141445704",
+    "label": "integral entity"
+   },
+   {
+    "id": "Q141865851",
+    "label": "ordinary object"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141501601",
+    "label": "physical endurant phenomenon"
+   },
+   {
+    "id": "Q142208885",
+    "label": "totally tangible entity"
+   },
+   {
+    "id": "Q194112",
+    "label": "value"
+   },
+   {
+    "id": "Q367293",
+    "label": "convention"
+   },
+   {
+    "id": "Q2421951",
+    "label": "care"
+   },
+   {
+    "id": "Q7406919",
+    "label": "service"
+   },
+   {
+    "id": "Q10547012",
+    "label": "common matter"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q5127848",
+    "label": "class"
+   },
+   {
+    "id": "Q3480159",
+    "label": "endurantism"
+   },
+   {
+    "id": "Q141817791",
+    "label": "weak object"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141214836",
+    "label": "presential"
+   },
+   {
+    "id": "Q141438987",
+    "label": "discrete"
+   },
+   {
+    "id": "Q25404640",
+    "label": "spatial object"
+   },
+   {
+    "id": "Q142124367",
+    "label": "physical thing or symbolic object"
+   },
+   {
+    "id": "Q142184163",
+    "label": "concrete entity or spatial feature"
+   },
+   {
+    "id": "Q142208511",
+    "label": "object or property"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q211364",
+    "label": "principle"
+   },
+   {
+    "id": "Q878143",
+    "label": "value"
+   },
+   {
+    "id": "Q141514550",
+    "label": "information entity"
+   },
+   {
+    "id": "Q10477377",
+    "label": "love for fellow humans"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q141905953",
+    "label": "divisible entity with discrete parts"
+   },
+   {
+    "id": "Q141906049",
+    "label": "non-spatial entity"
+   },
+   {
+    "id": "Q2897903",
+    "label": "goods and services"
+   },
+   {
+    "id": "Q8187769",
+    "label": "economic activity"
+   },
+   {
+    "id": "Q142174267",
+    "label": "partially tangible entity"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q1151067",
+    "label": "rule"
+   },
+   {
+    "id": "Q6671777",
+    "label": "structure"
+   },
+   {
+    "id": "Q141453665",
+    "label": "evaluative quality"
+   },
+   {
+    "id": "Q451967",
+    "label": "intentional human activity"
+   },
+   {
+    "id": "Q125506646",
+    "label": "transfer"
+   },
+   {
+    "id": "Q316",
+    "label": "love"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q141905891",
+    "label": "divisible entity"
+   },
+   {
+    "id": "Q7048977",
+    "label": "intangible entity"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q60539479",
+    "label": "positive emotion"
+   },
+   {
+    "id": "Q141803924",
+    "label": "complex emotion"
+   },
+   {
+    "id": "Q24902509",
+    "label": "human activity"
+   },
+   {
+    "id": "Q628523",
+    "label": "message"
+   },
+   {
+    "id": "Q16686448",
+    "label": "artificial object"
+   },
+   {
+    "id": "Q140961552",
+    "label": "structural quality"
+   },
+   {
+    "id": "Q142208834",
+    "label": "partially intangible entity"
+   },
+   {
+    "id": "Q52948",
+    "label": "interaction"
+   },
+   {
+    "id": "Q1150070",
+    "label": "change"
+   },
+   {
+    "id": "Q141453634",
+    "label": "scalable stative quality"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q3249551",
+    "label": "process"
+   },
+   {
+    "id": "Q141641947",
+    "label": "affecting"
+   },
+   {
+    "id": "Q37866906",
+    "label": "information resource"
+   },
+   {
+    "id": "Q141152439",
+    "label": "information content entity"
+   },
+   {
+    "id": "Q141159005",
+    "label": "information object"
+   },
+   {
+    "id": "Q29017603",
+    "label": "control"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141756664",
+    "label": "human-made thing"
+   },
+   {
+    "id": "Q1914636",
+    "label": "activity"
+   },
+   {
+    "id": "Q9415",
+    "label": "emotion"
+   },
+   {
+    "id": "Q101079448",
+    "label": "morphology"
+   },
+   {
+    "id": "Q141451932",
+    "label": "stative quality"
+   },
+   {
+    "id": "Q141453371",
+    "label": "scalable quality"
+   },
+   {
+    "id": "Q141792207",
+    "label": "emotion eventuality"
+   },
+   {
+    "id": "Q9332",
+    "label": "behavior"
+   },
+   {
+    "id": "Q4531715",
+    "label": "emotional process"
+   },
+   {
+    "id": "Q141187917",
+    "label": "stative"
+   },
+   {
+    "id": "Q142238051",
+    "label": "non-link entity"
+   },
+   {
+    "id": "Q1190554",
+    "label": "occurrence"
+   },
+   {
+    "id": "Q67518978",
+    "label": "occurrent"
+   },
+   {
+    "id": "Q141182775",
+    "label": "temporalized entity"
+   },
+   {
+    "id": "Q141257229",
+    "label": "perdurant"
+   },
+   {
+    "id": "Q141164229",
+    "label": "accomplishment"
+   },
+   {
+    "id": "Q1554231",
+    "label": "resource"
+   },
+   {
+    "id": "Q141085495",
+    "label": "physical object characteristic"
+   },
+   {
+    "id": "Q141537802",
+    "label": "information content or representation form"
+   },
+   {
+    "id": "Q7551287",
+    "label": "social object"
+   },
+   {
+    "id": "Q142239726",
+    "label": "schematic entity"
+   },
+   {
+    "id": "Q142196805",
+    "label": "dynamic or stative quality"
+   },
+   {
+    "id": "Q141453352",
+    "label": "polar quality"
+   },
+   {
+    "id": "Q142196817",
+    "label": "scalable or non-scalable quality"
+   },
+   {
+    "id": "Q141453101",
+    "label": "doing and happening"
+   },
+   {
+    "id": "Q141750035",
+    "label": "eventuality"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   },
+   {
+    "id": "Q2083958",
+    "label": "pattern"
+   },
+   {
+    "id": "Q141222791",
+    "label": "temporal feature"
+   },
+   {
+    "id": "Q12774177",
+    "label": "means"
+   },
+   {
+    "id": "Q5489108",
+    "label": "experience"
+   },
+   {
+    "id": "Q12047513",
+    "label": "mental process"
+   },
+   {
+    "id": "Q141250146",
+    "label": "persistent entity"
+   },
+   {
+    "id": "Q112225193",
+    "label": "material property"
+   },
+   {
+    "id": "Q140961237",
+    "label": "object quality"
+   },
+   {
+    "id": "Q140451665",
+    "label": "event"
+   },
+   {
+    "id": "Q142200248",
+    "label": "situation or perdurant playing some role"
+   },
+   {
+    "id": "Q141204674",
+    "label": "physical occurrent"
+   },
+   {
+    "id": "Q141817795",
+    "label": "weak process"
+   },
+   {
+    "id": "Q142215937",
+    "label": "configuration figure"
+   },
+   {
+    "id": "Q142196831",
+    "label": "polar or taxonomic quality"
+   },
+   {
+    "id": "Q141533852",
+    "label": "semi-abstract entity or generically dependent continuant"
+   },
+   {
+    "id": "Q4184950",
+    "label": "regularity"
+   },
+   {
+    "id": "Q1355373",
+    "label": "experience"
+   },
+   {
+    "id": "Q12047512",
+    "label": "psychological phenomenon"
+   },
+   {
+    "id": "Q14912053",
+    "label": "nervous system process"
+   },
+   {
+    "id": "Q141453106",
+    "label": "saying and sensing"
+   },
+   {
+    "id": "Q141794412",
+    "label": "bodily process"
+   },
+   {
+    "id": "Q141238145",
+    "label": "generic quality"
+   },
+   {
+    "id": "Q124711455",
+    "label": "quality"
+   },
+   {
+    "id": "Q141222783",
+    "label": "perdurant feature"
+   },
+   {
+    "id": "Q142167538",
+    "label": "situation or perdurant"
+   },
+   {
+    "id": "Q142174221",
+    "label": "thing playing some role"
+   },
+   {
+    "id": "Q142215789",
+    "label": "configuration figure or relation"
+   },
+   {
+    "id": "Q483247",
+    "label": "phenomenon"
+   },
+   {
+    "id": "Q22299483",
+    "label": "system process"
+   },
+   {
+    "id": "Q1207505",
+    "label": "quality"
+   },
+   {
+    "id": "Q123240632",
+    "label": "specifically dependent continuant"
+   },
+   {
+    "id": "Q141642058",
+    "label": "quality or process profile"
+   },
+   {
+    "id": "Q141222735",
+    "label": "feature"
+   },
+   {
+    "id": "Q141447513",
+    "label": "element"
+   },
+   {
+    "id": "Q22299433",
+    "label": "multicellular organismal process"
+   },
+   {
+    "id": "Q141637443",
+    "label": "relational entity"
+   },
+   {
+    "id": "Q30241068",
+    "label": "observable entity"
+   },
+   {
+    "id": "Q758243",
+    "label": "attribute"
+   },
+   {
+    "id": "Q141214410",
+    "label": "specifically dependent entity"
+   },
+   {
+    "id": "Q141222582",
+    "label": "inherant"
+   },
+   {
+    "id": "Q141469600",
+    "label": "intrinsic aspect"
+   },
+   {
+    "id": "Q141750218",
+    "label": "characteristic"
+   },
+   {
+    "id": "Q142252828",
+    "label": "attributive"
+   },
+   {
+    "id": "Q2996394",
+    "label": "biological process"
+   },
+   {
+    "id": "Q141195507",
+    "label": "dependent continuant"
+   },
+   {
+    "id": "Q142168108",
+    "label": "abstract entity without spatial feature"
+   },
+   {
+    "id": "Q142197856",
+    "label": "attribute or quality or measure"
+   },
+   {
+    "id": "Q13878858",
+    "label": "natural process"
+   },
+   {
+    "id": "Q17320256",
+    "label": "physical process"
+   },
+   {
+    "id": "Q64732777",
+    "label": "biological phenomenon"
+   },
+   {
+    "id": "Q141435481",
+    "label": "completely executed planned process"
+   },
+   {
+    "id": "Q141205897",
+    "label": "dependent entity"
+   },
+   {
+    "id": "Q141485080",
+    "label": "non-physical endurant"
+   },
+   {
+    "id": "Q141444912",
+    "label": "aspect"
+   },
+   {
+    "id": "Q1322005",
+    "label": "natural phenomenon"
+   },
+   {
+    "id": "Q141712614",
+    "label": "natural event or process"
+   },
+   {
+    "id": "Q1293220",
+    "label": "physical phenomenon"
+   },
+   {
+    "id": "Q111752858",
+    "label": "physicochemical process"
+   },
+   {
+    "id": "Q141435619",
+    "label": "executed planned process"
+   },
+   {
+    "id": "Q142118900",
+    "label": "quality or information entity"
+   },
+   {
+    "id": "Q142197947",
+    "label": "thing that can be seen as a relation"
+   },
+   {
+    "id": "Q104637332",
+    "label": "planned process"
+   },
+   {
+    "id": "Q142187141",
+    "label": "physical situation or perdurant"
+   },
+   {
+    "id": "Q142187247",
+    "label": "process or process description"
+   },
+   {
+    "id": "Q142187227",
+    "label": "processing thing"
+   }
+  ],
+  "Q753": [
+   {
+    "id": "Q11426",
+    "label": "metal"
+   },
+   {
+    "id": "Q12140",
+    "label": "medication"
+   },
+   {
+    "id": "Q214503",
+    "label": "d-block"
+   },
+   {
+    "id": "Q1924900",
+    "label": "metallic material"
+   },
+   {
+    "id": "Q34669510",
+    "label": "malleable material"
+   },
+   {
+    "id": "Q141759579",
+    "label": "extraction resource"
+   },
+   {
+    "id": "Q8386",
+    "label": "drug"
+   },
+   {
+    "id": "Q12034612",
+    "label": "medicinal product"
+   },
+   {
+    "id": "Q409205",
+    "label": "xenobiotic"
+   },
+   {
+    "id": "Q214609",
+    "label": "material"
+   },
+   {
+    "id": "Q2424752",
+    "label": "product"
+   },
+   {
+    "id": "Q117134033",
+    "label": "therapeutic good"
+   },
+   {
+    "id": "Q141759574",
+    "label": "negotiable commodity"
+   },
+   {
+    "id": "Q141158787",
+    "label": "amount of matter"
+   },
+   {
+    "id": "Q56256178",
+    "label": "class of chemical entities with similar source or occurrence"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q115633690",
+    "label": "medical product"
+   },
+   {
+    "id": "Q317088",
+    "label": "commodity"
+   },
+   {
+    "id": "Q28877",
+    "label": "good/s"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q72070508",
+    "label": "group or class of chemical entities"
+   },
+   {
+    "id": "Q115922057",
+    "label": "health care or beauty item"
+   },
+   {
+    "id": "Q223557",
+    "label": "physical object"
+   },
+   {
+    "id": "Q141438977",
+    "label": "continuous"
+   },
+   {
+    "id": "Q141445732",
+    "label": "non-integral entity"
+   },
+   {
+    "id": "Q142212661",
+    "label": "physical part or substance"
+   },
+   {
+    "id": "Q141905832",
+    "label": "situatable entity"
+   },
+   {
+    "id": "Q4406616",
+    "label": "concrete object"
+   },
+   {
+    "id": "Q12352399",
+    "label": "material object"
+   },
+   {
+    "id": "Q53617407",
+    "label": "material entity"
+   },
+   {
+    "id": "Q98119401",
+    "label": "group or class of physical objects"
+   },
+   {
+    "id": "Q99527517",
+    "label": "collective entity"
+   },
+   {
+    "id": "Q7242",
+    "label": "beauty"
+   },
+   {
+    "id": "Q31207",
+    "label": "health care"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141159298",
+    "label": "physical endurant"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q13196193",
+    "label": "part"
+   },
+   {
+    "id": "Q142212618",
+    "label": "physical object, part, or substance"
+   },
+   {
+    "id": "Q194112",
+    "label": "value"
+   },
+   {
+    "id": "Q367293",
+    "label": "convention"
+   },
+   {
+    "id": "Q2421951",
+    "label": "care"
+   },
+   {
+    "id": "Q7406919",
+    "label": "service"
+   },
+   {
+    "id": "Q141681465",
+    "label": "concrete endurant"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q141222889",
+    "label": "material endurant"
+   },
+   {
+    "id": "Q141438998",
+    "label": "discrete presential"
+   },
+   {
+    "id": "Q142235866",
+    "label": "non-event particular"
+   },
+   {
+    "id": "Q53617489",
+    "label": "independent continuant"
+   },
+   {
+    "id": "Q141159271",
+    "label": "non-quality concrete endurant"
+   },
+   {
+    "id": "Q5127848",
+    "label": "class"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q142208511",
+    "label": "object or property"
+   },
+   {
+    "id": "Q141501601",
+    "label": "physical endurant phenomenon"
+   },
+   {
+    "id": "Q142208885",
+    "label": "totally tangible entity"
+   },
+   {
+    "id": "Q211364",
+    "label": "principle"
+   },
+   {
+    "id": "Q878143",
+    "label": "value"
+   },
+   {
+    "id": "Q141514550",
+    "label": "information entity"
+   },
+   {
+    "id": "Q10477377",
+    "label": "love for fellow humans"
+   },
+   {
+    "id": "Q141905953",
+    "label": "divisible entity with discrete parts"
+   },
+   {
+    "id": "Q141906049",
+    "label": "non-spatial entity"
+   },
+   {
+    "id": "Q2897903",
+    "label": "goods and services"
+   },
+   {
+    "id": "Q8187769",
+    "label": "economic activity"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q3480159",
+    "label": "endurantism"
+   },
+   {
+    "id": "Q141817791",
+    "label": "weak object"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141214836",
+    "label": "presential"
+   },
+   {
+    "id": "Q141438987",
+    "label": "discrete"
+   },
+   {
+    "id": "Q25404640",
+    "label": "spatial object"
+   },
+   {
+    "id": "Q142124367",
+    "label": "physical thing or symbolic object"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q1151067",
+    "label": "rule"
+   },
+   {
+    "id": "Q6671777",
+    "label": "structure"
+   },
+   {
+    "id": "Q141453665",
+    "label": "evaluative quality"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q451967",
+    "label": "intentional human activity"
+   },
+   {
+    "id": "Q125506646",
+    "label": "transfer"
+   },
+   {
+    "id": "Q316",
+    "label": "love"
+   },
+   {
+    "id": "Q141865851",
+    "label": "ordinary object"
+   },
+   {
+    "id": "Q142174267",
+    "label": "partially tangible entity"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q141905891",
+    "label": "divisible entity"
+   },
+   {
+    "id": "Q7048977",
+    "label": "intangible entity"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q60539479",
+    "label": "positive emotion"
+   },
+   {
+    "id": "Q141803924",
+    "label": "complex emotion"
+   },
+   {
+    "id": "Q24902509",
+    "label": "human activity"
+   },
+   {
+    "id": "Q628523",
+    "label": "message"
+   },
+   {
+    "id": "Q16686448",
+    "label": "artificial object"
+   },
+   {
+    "id": "Q140961552",
+    "label": "structural quality"
+   },
+   {
+    "id": "Q142208834",
+    "label": "partially intangible entity"
+   },
+   {
+    "id": "Q52948",
+    "label": "interaction"
+   },
+   {
+    "id": "Q1150070",
+    "label": "change"
+   },
+   {
+    "id": "Q141453634",
+    "label": "scalable stative quality"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q142184163",
+    "label": "concrete entity or spatial feature"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q3249551",
+    "label": "process"
+   },
+   {
+    "id": "Q141641947",
+    "label": "affecting"
+   },
+   {
+    "id": "Q37866906",
+    "label": "information resource"
+   },
+   {
+    "id": "Q141152439",
+    "label": "information content entity"
+   },
+   {
+    "id": "Q141159005",
+    "label": "information object"
+   },
+   {
+    "id": "Q29017603",
+    "label": "control"
+   },
+   {
+    "id": "Q141756664",
+    "label": "human-made thing"
+   },
+   {
+    "id": "Q1914636",
+    "label": "activity"
+   },
+   {
+    "id": "Q9415",
+    "label": "emotion"
+   },
+   {
+    "id": "Q101079448",
+    "label": "morphology"
+   },
+   {
+    "id": "Q141451932",
+    "label": "stative quality"
+   },
+   {
+    "id": "Q141453371",
+    "label": "scalable quality"
+   },
+   {
+    "id": "Q141792207",
+    "label": "emotion eventuality"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q9332",
+    "label": "behavior"
+   },
+   {
+    "id": "Q4531715",
+    "label": "emotional process"
+   },
+   {
+    "id": "Q141187917",
+    "label": "stative"
+   },
+   {
+    "id": "Q142238051",
+    "label": "non-link entity"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q1190554",
+    "label": "occurrence"
+   },
+   {
+    "id": "Q67518978",
+    "label": "occurrent"
+   },
+   {
+    "id": "Q141182775",
+    "label": "temporalized entity"
+   },
+   {
+    "id": "Q141257229",
+    "label": "perdurant"
+   },
+   {
+    "id": "Q141164229",
+    "label": "accomplishment"
+   },
+   {
+    "id": "Q1554231",
+    "label": "resource"
+   },
+   {
+    "id": "Q141085495",
+    "label": "physical object characteristic"
+   },
+   {
+    "id": "Q141537802",
+    "label": "information content or representation form"
+   },
+   {
+    "id": "Q7551287",
+    "label": "social object"
+   },
+   {
+    "id": "Q142239726",
+    "label": "schematic entity"
+   },
+   {
+    "id": "Q142196805",
+    "label": "dynamic or stative quality"
+   },
+   {
+    "id": "Q141453352",
+    "label": "polar quality"
+   },
+   {
+    "id": "Q142196817",
+    "label": "scalable or non-scalable quality"
+   },
+   {
+    "id": "Q141453101",
+    "label": "doing and happening"
+   },
+   {
+    "id": "Q141750035",
+    "label": "eventuality"
+   },
+   {
+    "id": "Q2083958",
+    "label": "pattern"
+   },
+   {
+    "id": "Q141222791",
+    "label": "temporal feature"
+   },
+   {
+    "id": "Q12774177",
+    "label": "means"
+   },
+   {
+    "id": "Q5489108",
+    "label": "experience"
+   },
+   {
+    "id": "Q12047513",
+    "label": "mental process"
+   },
+   {
+    "id": "Q141250146",
+    "label": "persistent entity"
+   },
+   {
+    "id": "Q112225193",
+    "label": "material property"
+   },
+   {
+    "id": "Q140961237",
+    "label": "object quality"
+   },
+   {
+    "id": "Q140451665",
+    "label": "event"
+   },
+   {
+    "id": "Q142200248",
+    "label": "situation or perdurant playing some role"
+   },
+   {
+    "id": "Q141204674",
+    "label": "physical occurrent"
+   },
+   {
+    "id": "Q141817795",
+    "label": "weak process"
+   },
+   {
+    "id": "Q142215937",
+    "label": "configuration figure"
+   },
+   {
+    "id": "Q142196831",
+    "label": "polar or taxonomic quality"
+   },
+   {
+    "id": "Q141533852",
+    "label": "semi-abstract entity or generically dependent continuant"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   },
+   {
+    "id": "Q4184950",
+    "label": "regularity"
+   },
+   {
+    "id": "Q1355373",
+    "label": "experience"
+   },
+   {
+    "id": "Q12047512",
+    "label": "psychological phenomenon"
+   },
+   {
+    "id": "Q14912053",
+    "label": "nervous system process"
+   },
+   {
+    "id": "Q141453106",
+    "label": "saying and sensing"
+   },
+   {
+    "id": "Q141794412",
+    "label": "bodily process"
+   },
+   {
+    "id": "Q141238145",
+    "label": "generic quality"
+   },
+   {
+    "id": "Q124711455",
+    "label": "quality"
+   },
+   {
+    "id": "Q141222783",
+    "label": "perdurant feature"
+   },
+   {
+    "id": "Q142167538",
+    "label": "situation or perdurant"
+   },
+   {
+    "id": "Q142174221",
+    "label": "thing playing some role"
+   },
+   {
+    "id": "Q142215789",
+    "label": "configuration figure or relation"
+   },
+   {
+    "id": "Q483247",
+    "label": "phenomenon"
+   },
+   {
+    "id": "Q22299483",
+    "label": "system process"
+   },
+   {
+    "id": "Q1207505",
+    "label": "quality"
+   },
+   {
+    "id": "Q123240632",
+    "label": "specifically dependent continuant"
+   },
+   {
+    "id": "Q141642058",
+    "label": "quality or process profile"
+   },
+   {
+    "id": "Q141222735",
+    "label": "feature"
+   },
+   {
+    "id": "Q141447513",
+    "label": "element"
+   },
+   {
+    "id": "Q22299433",
+    "label": "multicellular organismal process"
+   },
+   {
+    "id": "Q141637443",
+    "label": "relational entity"
+   },
+   {
+    "id": "Q30241068",
+    "label": "observable entity"
+   },
+   {
+    "id": "Q758243",
+    "label": "attribute"
+   },
+   {
+    "id": "Q141214410",
+    "label": "specifically dependent entity"
+   },
+   {
+    "id": "Q141222582",
+    "label": "inherant"
+   },
+   {
+    "id": "Q141469600",
+    "label": "intrinsic aspect"
+   },
+   {
+    "id": "Q141750218",
+    "label": "characteristic"
+   },
+   {
+    "id": "Q142252828",
+    "label": "attributive"
+   },
+   {
+    "id": "Q2996394",
+    "label": "biological process"
+   },
+   {
+    "id": "Q141195507",
+    "label": "dependent continuant"
+   },
+   {
+    "id": "Q142168108",
+    "label": "abstract entity without spatial feature"
+   },
+   {
+    "id": "Q142197856",
+    "label": "attribute or quality or measure"
+   },
+   {
+    "id": "Q13878858",
+    "label": "natural process"
+   },
+   {
+    "id": "Q17320256",
+    "label": "physical process"
+   },
+   {
+    "id": "Q64732777",
+    "label": "biological phenomenon"
+   },
+   {
+    "id": "Q141435481",
+    "label": "completely executed planned process"
+   },
+   {
+    "id": "Q141205897",
+    "label": "dependent entity"
+   },
+   {
+    "id": "Q141485080",
+    "label": "non-physical endurant"
+   },
+   {
+    "id": "Q141444912",
+    "label": "aspect"
+   },
+   {
+    "id": "Q1322005",
+    "label": "natural phenomenon"
+   },
+   {
+    "id": "Q141712614",
+    "label": "natural event or process"
+   },
+   {
+    "id": "Q1293220",
+    "label": "physical phenomenon"
+   },
+   {
+    "id": "Q111752858",
+    "label": "physicochemical process"
+   },
+   {
+    "id": "Q141435619",
+    "label": "executed planned process"
+   },
+   {
+    "id": "Q142118900",
+    "label": "quality or information entity"
+   },
+   {
+    "id": "Q142197947",
+    "label": "thing that can be seen as a relation"
+   },
+   {
+    "id": "Q104637332",
+    "label": "planned process"
+   },
+   {
+    "id": "Q142187141",
+    "label": "physical situation or perdurant"
+   },
+   {
+    "id": "Q142187247",
+    "label": "process or process description"
+   },
+   {
+    "id": "Q142187227",
+    "label": "processing thing"
+   }
+  ],
+  "Q131172": [
+   {
+    "id": "Q1480529",
+    "label": "joining"
+   },
+   {
+    "id": "Q10843872",
+    "label": "process"
+   },
+   {
+    "id": "Q266328",
+    "label": "joining technology"
+   },
+   {
+    "id": "Q12819913",
+    "label": "connection"
+   },
+   {
+    "id": "Q1914636",
+    "label": "activity"
+   },
+   {
+    "id": "Q3249551",
+    "label": "process"
+   },
+   {
+    "id": "Q2695280",
+    "label": "technique"
+   },
+   {
+    "id": "Q141187917",
+    "label": "stative"
+   },
+   {
+    "id": "Q142238051",
+    "label": "non-link entity"
+   },
+   {
+    "id": "Q1190554",
+    "label": "occurrence"
+   },
+   {
+    "id": "Q67518978",
+    "label": "occurrent"
+   },
+   {
+    "id": "Q141182775",
+    "label": "temporalized entity"
+   },
+   {
+    "id": "Q141257229",
+    "label": "perdurant"
+   },
+   {
+    "id": "Q141433880",
+    "label": "mereotopological process"
+   },
+   {
+    "id": "Q141222791",
+    "label": "temporal feature"
+   },
+   {
+    "id": "Q141750035",
+    "label": "eventuality"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q1799072",
+    "label": "method"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141204674",
+    "label": "physical occurrent"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141817795",
+    "label": "weak process"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q12774177",
+    "label": "means"
+   },
+   {
+    "id": "Q141439861",
+    "label": "description"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141222783",
+    "label": "perdurant feature"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141222735",
+    "label": "feature"
+   },
+   {
+    "id": "Q141187155",
+    "label": "non-agentive social object"
+   },
+   {
+    "id": "Q142239726",
+    "label": "schematic entity"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q7551287",
+    "label": "social object"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141250146",
+    "label": "persistent entity"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   }
+  ],
+  "Q177342": [
+   {
+    "id": "Q632350",
+    "label": "covalent network solid"
+   },
+   {
+    "id": "Q110910515",
+    "label": "aluminum oxide"
+   },
+   {
+    "id": "Q79529",
+    "label": "chemical substance"
+   },
+   {
+    "id": "Q50690",
+    "label": "oxide"
+   },
+   {
+    "id": "Q25383529",
+    "label": "aluminium compound"
+   },
+   {
+    "id": "Q5156940",
+    "label": "oxygen compound"
+   },
+   {
+    "id": "Q10683158",
+    "label": "substance"
+   },
+   {
+    "id": "Q43460564",
+    "label": "chemical entity"
+   },
+   {
+    "id": "Q11173",
+    "label": "chemical compound"
+   },
+   {
+    "id": "Q76272846",
+    "label": "oxygen molecular entity"
+   },
+   {
+    "id": "Q141158787",
+    "label": "amount of matter"
+   },
+   {
+    "id": "Q141445716",
+    "label": "unitary integral entity"
+   },
+   {
+    "id": "Q28555911",
+    "label": "ordinary matter"
+   },
+   {
+    "id": "Q6005984",
+    "label": "baryonic matter"
+   },
+   {
+    "id": "Q2393187",
+    "label": "molecular entity"
+   },
+   {
+    "id": "Q223557",
+    "label": "physical object"
+   },
+   {
+    "id": "Q141438977",
+    "label": "continuous"
+   },
+   {
+    "id": "Q141445732",
+    "label": "non-integral entity"
+   },
+   {
+    "id": "Q142212661",
+    "label": "physical part or substance"
+   },
+   {
+    "id": "Q141445704",
+    "label": "integral entity"
+   },
+   {
+    "id": "Q141865851",
+    "label": "ordinary object"
+   },
+   {
+    "id": "Q4406616",
+    "label": "concrete object"
+   },
+   {
+    "id": "Q12352399",
+    "label": "material object"
+   },
+   {
+    "id": "Q53617407",
+    "label": "material entity"
+   },
+   {
+    "id": "Q3366856",
+    "label": "composite particle"
+   },
+   {
+    "id": "Q10547012",
+    "label": "common matter"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141159298",
+    "label": "physical endurant"
+   },
+   {
+    "id": "Q141905832",
+    "label": "situatable entity"
+   },
+   {
+    "id": "Q142184163",
+    "label": "concrete entity or spatial feature"
+   },
+   {
+    "id": "Q13196193",
+    "label": "part"
+   },
+   {
+    "id": "Q142212618",
+    "label": "physical object, part, or substance"
+   },
+   {
+    "id": "Q28877390",
+    "label": "massive quantum particle"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141681465",
+    "label": "concrete endurant"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q35758",
+    "label": "matter"
+   },
+   {
+    "id": "Q141222889",
+    "label": "material endurant"
+   },
+   {
+    "id": "Q141438998",
+    "label": "discrete presential"
+   },
+   {
+    "id": "Q142235866",
+    "label": "non-event particular"
+   },
+   {
+    "id": "Q53617489",
+    "label": "independent continuant"
+   },
+   {
+    "id": "Q141159271",
+    "label": "non-quality concrete endurant"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q142208511",
+    "label": "object or property"
+   },
+   {
+    "id": "Q141501601",
+    "label": "physical endurant phenomenon"
+   },
+   {
+    "id": "Q142208885",
+    "label": "totally tangible entity"
+   },
+   {
+    "id": "Q28732711",
+    "label": "physical substance"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q2923525",
+    "label": "massive particle"
+   },
+   {
+    "id": "Q28693603",
+    "label": "quantum particle"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q3480159",
+    "label": "endurantism"
+   },
+   {
+    "id": "Q141817791",
+    "label": "weak object"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141214836",
+    "label": "presential"
+   },
+   {
+    "id": "Q141438987",
+    "label": "discrete"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q25404640",
+    "label": "spatial object"
+   },
+   {
+    "id": "Q142124367",
+    "label": "physical thing or symbolic object"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q1621273",
+    "label": "particle"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q142174267",
+    "label": "partially tangible entity"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   }
+  ],
+  "Q422937": [
+   {
+    "id": "Q125576630",
+    "label": "welding process"
+   },
+   {
+    "id": "Q131172",
+    "label": "welding"
+   },
+   {
+    "id": "Q15991203",
+    "label": "industrial process"
+   },
+   {
+    "id": "Q1480529",
+    "label": "joining"
+   },
+   {
+    "id": "Q10843872",
+    "label": "process"
+   },
+   {
+    "id": "Q500669",
+    "label": "technical process"
+   },
+   {
+    "id": "Q3249551",
+    "label": "process"
+   },
+   {
+    "id": "Q266328",
+    "label": "joining technology"
+   },
+   {
+    "id": "Q12819913",
+    "label": "connection"
+   },
+   {
+    "id": "Q1914636",
+    "label": "activity"
+   },
+   {
+    "id": "Q2695280",
+    "label": "technique"
+   },
+   {
+    "id": "Q141187917",
+    "label": "stative"
+   },
+   {
+    "id": "Q142238051",
+    "label": "non-link entity"
+   },
+   {
+    "id": "Q1190554",
+    "label": "occurrence"
+   },
+   {
+    "id": "Q67518978",
+    "label": "occurrent"
+   },
+   {
+    "id": "Q141182775",
+    "label": "temporalized entity"
+   },
+   {
+    "id": "Q141257229",
+    "label": "perdurant"
+   },
+   {
+    "id": "Q141433880",
+    "label": "mereotopological process"
+   },
+   {
+    "id": "Q141222791",
+    "label": "temporal feature"
+   },
+   {
+    "id": "Q141750035",
+    "label": "eventuality"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q1799072",
+    "label": "method"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141204674",
+    "label": "physical occurrent"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141817795",
+    "label": "weak process"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q12774177",
+    "label": "means"
+   },
+   {
+    "id": "Q141439861",
+    "label": "description"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141222783",
+    "label": "perdurant feature"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141222735",
+    "label": "feature"
+   },
+   {
+    "id": "Q141187155",
+    "label": "non-agentive social object"
+   },
+   {
+    "id": "Q142239726",
+    "label": "schematic entity"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q7551287",
+    "label": "social object"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141250146",
+    "label": "persistent entity"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   }
+  ],
+  "Q447725": [
+   {
+    "id": "Q37756",
+    "label": "alloy"
+   },
+   {
+    "id": "Q1924900",
+    "label": "metallic material"
+   },
+   {
+    "id": "Q5447188",
+    "label": "solution"
+   },
+   {
+    "id": "Q214609",
+    "label": "material"
+   },
+   {
+    "id": "Q12882296",
+    "label": "homogeneous mixture"
+   },
+   {
+    "id": "Q141679808",
+    "label": "phase homogeneous mixture"
+   },
+   {
+    "id": "Q2424752",
+    "label": "product"
+   },
+   {
+    "id": "Q141158787",
+    "label": "amount of matter"
+   },
+   {
+    "id": "Q169336",
+    "label": "mixture"
+   },
+   {
+    "id": "Q79529",
+    "label": "chemical substance"
+   },
+   {
+    "id": "Q1704572",
+    "label": "continuum"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q223557",
+    "label": "physical object"
+   },
+   {
+    "id": "Q141438977",
+    "label": "continuous"
+   },
+   {
+    "id": "Q141445732",
+    "label": "non-integral entity"
+   },
+   {
+    "id": "Q142212661",
+    "label": "physical part or substance"
+   },
+   {
+    "id": "Q10683158",
+    "label": "substance"
+   },
+   {
+    "id": "Q43460564",
+    "label": "chemical entity"
+   },
+   {
+    "id": "Q4406616",
+    "label": "concrete object"
+   },
+   {
+    "id": "Q12352399",
+    "label": "material object"
+   },
+   {
+    "id": "Q53617407",
+    "label": "material entity"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q28732711",
+    "label": "physical substance"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141159298",
+    "label": "physical endurant"
+   },
+   {
+    "id": "Q13196193",
+    "label": "part"
+   },
+   {
+    "id": "Q142212618",
+    "label": "physical object, part, or substance"
+   },
+   {
+    "id": "Q141681465",
+    "label": "concrete endurant"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q141445716",
+    "label": "unitary integral entity"
+   },
+   {
+    "id": "Q141222889",
+    "label": "material endurant"
+   },
+   {
+    "id": "Q141438998",
+    "label": "discrete presential"
+   },
+   {
+    "id": "Q141905832",
+    "label": "situatable entity"
+   },
+   {
+    "id": "Q142235866",
+    "label": "non-event particular"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q28555911",
+    "label": "ordinary matter"
+   },
+   {
+    "id": "Q53617489",
+    "label": "independent continuant"
+   },
+   {
+    "id": "Q141159271",
+    "label": "non-quality concrete endurant"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141501601",
+    "label": "physical endurant phenomenon"
+   },
+   {
+    "id": "Q142208885",
+    "label": "totally tangible entity"
+   },
+   {
+    "id": "Q6005984",
+    "label": "baryonic matter"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q3480159",
+    "label": "endurantism"
+   },
+   {
+    "id": "Q141817791",
+    "label": "weak object"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141214836",
+    "label": "presential"
+   },
+   {
+    "id": "Q141438987",
+    "label": "discrete"
+   },
+   {
+    "id": "Q141445704",
+    "label": "integral entity"
+   },
+   {
+    "id": "Q141865851",
+    "label": "ordinary object"
+   },
+   {
+    "id": "Q25404640",
+    "label": "spatial object"
+   },
+   {
+    "id": "Q142124367",
+    "label": "physical thing or symbolic object"
+   },
+   {
+    "id": "Q142208511",
+    "label": "object or property"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q10547012",
+    "label": "common matter"
+   },
+   {
+    "id": "Q142174267",
+    "label": "partially tangible entity"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q142184163",
+    "label": "concrete entity or spatial feature"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q35758",
+    "label": "matter"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   }
+  ],
+  "Q588936": [
+   {
+    "id": "Q131172",
+    "label": "welding"
+   },
+   {
+    "id": "Q1480529",
+    "label": "joining"
+   },
+   {
+    "id": "Q10843872",
+    "label": "process"
+   },
+   {
+    "id": "Q266328",
+    "label": "joining technology"
+   },
+   {
+    "id": "Q12819913",
+    "label": "connection"
+   },
+   {
+    "id": "Q1914636",
+    "label": "activity"
+   },
+   {
+    "id": "Q3249551",
+    "label": "process"
+   },
+   {
+    "id": "Q2695280",
+    "label": "technique"
+   },
+   {
+    "id": "Q141187917",
+    "label": "stative"
+   },
+   {
+    "id": "Q142238051",
+    "label": "non-link entity"
+   },
+   {
+    "id": "Q1190554",
+    "label": "occurrence"
+   },
+   {
+    "id": "Q67518978",
+    "label": "occurrent"
+   },
+   {
+    "id": "Q141182775",
+    "label": "temporalized entity"
+   },
+   {
+    "id": "Q141257229",
+    "label": "perdurant"
+   },
+   {
+    "id": "Q141433880",
+    "label": "mereotopological process"
+   },
+   {
+    "id": "Q141222791",
+    "label": "temporal feature"
+   },
+   {
+    "id": "Q141750035",
+    "label": "eventuality"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q1799072",
+    "label": "method"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141204674",
+    "label": "physical occurrent"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141817795",
+    "label": "weak process"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q12774177",
+    "label": "means"
+   },
+   {
+    "id": "Q141439861",
+    "label": "description"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141222783",
+    "label": "perdurant feature"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141222735",
+    "label": "feature"
+   },
+   {
+    "id": "Q141187155",
+    "label": "non-agentive social object"
+   },
+   {
+    "id": "Q142239726",
+    "label": "schematic entity"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q7551287",
+    "label": "social object"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141250146",
+    "label": "persistent entity"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   }
+  ],
+  "Q866091": [
+   {
+    "id": "Q10876",
+    "label": "Bacteria"
+   },
+   {
+    "id": "Q39833",
+    "label": "microorganism"
+   },
+   {
+    "id": "Q7239",
+    "label": "organism"
+   },
+   {
+    "id": "Q27043948",
+    "label": "material anatomical entity"
+   },
+   {
+    "id": "Q28845870",
+    "label": "biological component"
+   },
+   {
+    "id": "Q141164427",
+    "label": "agentive physical object"
+   },
+   {
+    "id": "Q66394244",
+    "label": "physical anatomical entity"
+   },
+   {
+    "id": "Q141148545",
+    "label": "specialized material entity"
+   },
+   {
+    "id": "Q1310239",
+    "label": "component"
+   },
+   {
+    "id": "Q16686022",
+    "label": "natural physical object"
+   },
+   {
+    "id": "Q141105488",
+    "label": "heterogeneous substance"
+   },
+   {
+    "id": "Q24229398",
+    "label": "agent"
+   },
+   {
+    "id": "Q141158817",
+    "label": "physical object with unity"
+   },
+   {
+    "id": "Q13196193",
+    "label": "part"
+   },
+   {
+    "id": "Q53617489",
+    "label": "independent continuant"
+   },
+   {
+    "id": "Q223557",
+    "label": "physical object"
+   },
+   {
+    "id": "Q1970309",
+    "label": "natural object"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141159271",
+    "label": "non-quality concrete endurant"
+   },
+   {
+    "id": "Q141905832",
+    "label": "situatable entity"
+   },
+   {
+    "id": "Q27043950",
+    "label": "anatomical entity"
+   },
+   {
+    "id": "Q10683158",
+    "label": "substance"
+   },
+   {
+    "id": "Q53617407",
+    "label": "material entity"
+   },
+   {
+    "id": "Q141148364",
+    "label": "specialized object"
+   },
+   {
+    "id": "Q141445716",
+    "label": "unitary integral entity"
+   },
+   {
+    "id": "Q142212618",
+    "label": "physical object, part, or substance"
+   },
+   {
+    "id": "Q4406616",
+    "label": "concrete object"
+   },
+   {
+    "id": "Q12352399",
+    "label": "material object"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q141158787",
+    "label": "amount of matter"
+   },
+   {
+    "id": "Q142235866",
+    "label": "non-event particular"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q3480159",
+    "label": "endurantism"
+   },
+   {
+    "id": "Q141681465",
+    "label": "concrete endurant"
+   },
+   {
+    "id": "Q141817791",
+    "label": "weak object"
+   },
+   {
+    "id": "Q141445704",
+    "label": "integral entity"
+   },
+   {
+    "id": "Q141865851",
+    "label": "ordinary object"
+   },
+   {
+    "id": "Q142208511",
+    "label": "object or property"
+   },
+   {
+    "id": "Q141501601",
+    "label": "physical endurant phenomenon"
+   },
+   {
+    "id": "Q142208885",
+    "label": "totally tangible entity"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q141222889",
+    "label": "material endurant"
+   },
+   {
+    "id": "Q141438998",
+    "label": "discrete presential"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q141438977",
+    "label": "continuous"
+   },
+   {
+    "id": "Q141445732",
+    "label": "non-integral entity"
+   },
+   {
+    "id": "Q142212661",
+    "label": "physical part or substance"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141159298",
+    "label": "physical endurant"
+   },
+   {
+    "id": "Q25404640",
+    "label": "spatial object"
+   },
+   {
+    "id": "Q142124367",
+    "label": "physical thing or symbolic object"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q142184163",
+    "label": "concrete entity or spatial feature"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q142174267",
+    "label": "partially tangible entity"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141214836",
+    "label": "presential"
+   },
+   {
+    "id": "Q141438987",
+    "label": "discrete"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   }
+  ],
+  "Q937468": [
+   {
+    "id": "Q131172",
+    "label": "welding"
+   },
+   {
+    "id": "Q1480529",
+    "label": "joining"
+   },
+   {
+    "id": "Q10843872",
+    "label": "process"
+   },
+   {
+    "id": "Q266328",
+    "label": "joining technology"
+   },
+   {
+    "id": "Q12819913",
+    "label": "connection"
+   },
+   {
+    "id": "Q1914636",
+    "label": "activity"
+   },
+   {
+    "id": "Q3249551",
+    "label": "process"
+   },
+   {
+    "id": "Q2695280",
+    "label": "technique"
+   },
+   {
+    "id": "Q141187917",
+    "label": "stative"
+   },
+   {
+    "id": "Q142238051",
+    "label": "non-link entity"
+   },
+   {
+    "id": "Q1190554",
+    "label": "occurrence"
+   },
+   {
+    "id": "Q67518978",
+    "label": "occurrent"
+   },
+   {
+    "id": "Q141182775",
+    "label": "temporalized entity"
+   },
+   {
+    "id": "Q141257229",
+    "label": "perdurant"
+   },
+   {
+    "id": "Q141433880",
+    "label": "mereotopological process"
+   },
+   {
+    "id": "Q141222791",
+    "label": "temporal feature"
+   },
+   {
+    "id": "Q141750035",
+    "label": "eventuality"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q1799072",
+    "label": "method"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141204674",
+    "label": "physical occurrent"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141817795",
+    "label": "weak process"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q12774177",
+    "label": "means"
+   },
+   {
+    "id": "Q141439861",
+    "label": "description"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141222783",
+    "label": "perdurant feature"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141222735",
+    "label": "feature"
+   },
+   {
+    "id": "Q141187155",
+    "label": "non-agentive social object"
+   },
+   {
+    "id": "Q142239726",
+    "label": "schematic entity"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q7551287",
+    "label": "social object"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141250146",
+    "label": "persistent entity"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   }
+  ],
+  "Q968702": [
+   {
+    "id": "Q131172",
+    "label": "welding"
+   },
+   {
+    "id": "Q9078673",
+    "label": "autogenous welding"
+   },
+   {
+    "id": "Q1480529",
+    "label": "joining"
+   },
+   {
+    "id": "Q10843872",
+    "label": "process"
+   },
+   {
+    "id": "Q266328",
+    "label": "joining technology"
+   },
+   {
+    "id": "Q12819913",
+    "label": "connection"
+   },
+   {
+    "id": "Q1914636",
+    "label": "activity"
+   },
+   {
+    "id": "Q3249551",
+    "label": "process"
+   },
+   {
+    "id": "Q2695280",
+    "label": "technique"
+   },
+   {
+    "id": "Q141187917",
+    "label": "stative"
+   },
+   {
+    "id": "Q142238051",
+    "label": "non-link entity"
+   },
+   {
+    "id": "Q1190554",
+    "label": "occurrence"
+   },
+   {
+    "id": "Q67518978",
+    "label": "occurrent"
+   },
+   {
+    "id": "Q141182775",
+    "label": "temporalized entity"
+   },
+   {
+    "id": "Q141257229",
+    "label": "perdurant"
+   },
+   {
+    "id": "Q141433880",
+    "label": "mereotopological process"
+   },
+   {
+    "id": "Q141222791",
+    "label": "temporal feature"
+   },
+   {
+    "id": "Q141750035",
+    "label": "eventuality"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q1799072",
+    "label": "method"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141204674",
+    "label": "physical occurrent"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141817795",
+    "label": "weak process"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q12774177",
+    "label": "means"
+   },
+   {
+    "id": "Q141439861",
+    "label": "description"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141222783",
+    "label": "perdurant feature"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141222735",
+    "label": "feature"
+   },
+   {
+    "id": "Q141187155",
+    "label": "non-agentive social object"
+   },
+   {
+    "id": "Q142239726",
+    "label": "schematic entity"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q7551287",
+    "label": "social object"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141250146",
+    "label": "persistent entity"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   }
+  ],
+  "Q1627310": [
+   {
+    "id": "Q422937",
+    "label": "arc welding"
+   },
+   {
+    "id": "Q125576630",
+    "label": "welding process"
+   },
+   {
+    "id": "Q131172",
+    "label": "welding"
+   },
+   {
+    "id": "Q15991203",
+    "label": "industrial process"
+   },
+   {
+    "id": "Q1480529",
+    "label": "joining"
+   },
+   {
+    "id": "Q10843872",
+    "label": "process"
+   },
+   {
+    "id": "Q500669",
+    "label": "technical process"
+   },
+   {
+    "id": "Q3249551",
+    "label": "process"
+   },
+   {
+    "id": "Q266328",
+    "label": "joining technology"
+   },
+   {
+    "id": "Q12819913",
+    "label": "connection"
+   },
+   {
+    "id": "Q1914636",
+    "label": "activity"
+   },
+   {
+    "id": "Q2695280",
+    "label": "technique"
+   },
+   {
+    "id": "Q141187917",
+    "label": "stative"
+   },
+   {
+    "id": "Q142238051",
+    "label": "non-link entity"
+   },
+   {
+    "id": "Q1190554",
+    "label": "occurrence"
+   },
+   {
+    "id": "Q67518978",
+    "label": "occurrent"
+   },
+   {
+    "id": "Q141182775",
+    "label": "temporalized entity"
+   },
+   {
+    "id": "Q141257229",
+    "label": "perdurant"
+   },
+   {
+    "id": "Q141433880",
+    "label": "mereotopological process"
+   },
+   {
+    "id": "Q141222791",
+    "label": "temporal feature"
+   },
+   {
+    "id": "Q141750035",
+    "label": "eventuality"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q1799072",
+    "label": "method"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141204674",
+    "label": "physical occurrent"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141817795",
+    "label": "weak process"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q12774177",
+    "label": "means"
+   },
+   {
+    "id": "Q141439861",
+    "label": "description"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141222783",
+    "label": "perdurant feature"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141222735",
+    "label": "feature"
+   },
+   {
+    "id": "Q141187155",
+    "label": "non-agentive social object"
+   },
+   {
+    "id": "Q142239726",
+    "label": "schematic entity"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q7551287",
+    "label": "social object"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141250146",
+    "label": "persistent entity"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   }
+  ],
+  "Q1765723": [
+   {
+    "id": "Q131172",
+    "label": "welding"
+   },
+   {
+    "id": "Q10843872",
+    "label": "process"
+   },
+   {
+    "id": "Q1480529",
+    "label": "joining"
+   },
+   {
+    "id": "Q1914636",
+    "label": "activity"
+   },
+   {
+    "id": "Q3249551",
+    "label": "process"
+   },
+   {
+    "id": "Q266328",
+    "label": "joining technology"
+   },
+   {
+    "id": "Q12819913",
+    "label": "connection"
+   },
+   {
+    "id": "Q141187917",
+    "label": "stative"
+   },
+   {
+    "id": "Q142238051",
+    "label": "non-link entity"
+   },
+   {
+    "id": "Q1190554",
+    "label": "occurrence"
+   },
+   {
+    "id": "Q67518978",
+    "label": "occurrent"
+   },
+   {
+    "id": "Q141182775",
+    "label": "temporalized entity"
+   },
+   {
+    "id": "Q141257229",
+    "label": "perdurant"
+   },
+   {
+    "id": "Q2695280",
+    "label": "technique"
+   },
+   {
+    "id": "Q141222791",
+    "label": "temporal feature"
+   },
+   {
+    "id": "Q141750035",
+    "label": "eventuality"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q141433880",
+    "label": "mereotopological process"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141204674",
+    "label": "physical occurrent"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141817795",
+    "label": "weak process"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q1799072",
+    "label": "method"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141222783",
+    "label": "perdurant feature"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q12774177",
+    "label": "means"
+   },
+   {
+    "id": "Q141439861",
+    "label": "description"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141222735",
+    "label": "feature"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141187155",
+    "label": "non-agentive social object"
+   },
+   {
+    "id": "Q142239726",
+    "label": "schematic entity"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q7551287",
+    "label": "social object"
+   },
+   {
+    "id": "Q141250146",
+    "label": "persistent entity"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   }
+  ],
+  "Q2327972": [
+   {
+    "id": "Q131172",
+    "label": "welding"
+   },
+   {
+    "id": "Q968702",
+    "label": "electric resistance welding"
+   },
+   {
+    "id": "Q1480529",
+    "label": "joining"
+   },
+   {
+    "id": "Q10843872",
+    "label": "process"
+   },
+   {
+    "id": "Q9078673",
+    "label": "autogenous welding"
+   },
+   {
+    "id": "Q266328",
+    "label": "joining technology"
+   },
+   {
+    "id": "Q12819913",
+    "label": "connection"
+   },
+   {
+    "id": "Q1914636",
+    "label": "activity"
+   },
+   {
+    "id": "Q3249551",
+    "label": "process"
+   },
+   {
+    "id": "Q2695280",
+    "label": "technique"
+   },
+   {
+    "id": "Q141187917",
+    "label": "stative"
+   },
+   {
+    "id": "Q142238051",
+    "label": "non-link entity"
+   },
+   {
+    "id": "Q1190554",
+    "label": "occurrence"
+   },
+   {
+    "id": "Q67518978",
+    "label": "occurrent"
+   },
+   {
+    "id": "Q141182775",
+    "label": "temporalized entity"
+   },
+   {
+    "id": "Q141257229",
+    "label": "perdurant"
+   },
+   {
+    "id": "Q141433880",
+    "label": "mereotopological process"
+   },
+   {
+    "id": "Q141222791",
+    "label": "temporal feature"
+   },
+   {
+    "id": "Q141750035",
+    "label": "eventuality"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q1799072",
+    "label": "method"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141204674",
+    "label": "physical occurrent"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141817795",
+    "label": "weak process"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q12774177",
+    "label": "means"
+   },
+   {
+    "id": "Q141439861",
+    "label": "description"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141222783",
+    "label": "perdurant feature"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141222735",
+    "label": "feature"
+   },
+   {
+    "id": "Q141187155",
+    "label": "non-agentive social object"
+   },
+   {
+    "id": "Q142239726",
+    "label": "schematic entity"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q7551287",
+    "label": "social object"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141250146",
+    "label": "persistent entity"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   }
+  ],
+  "Q3431241": [
+   {
+    "id": "Q131172",
+    "label": "welding"
+   },
+   {
+    "id": "Q1480529",
+    "label": "joining"
+   },
+   {
+    "id": "Q10843872",
+    "label": "process"
+   },
+   {
+    "id": "Q266328",
+    "label": "joining technology"
+   },
+   {
+    "id": "Q12819913",
+    "label": "connection"
+   },
+   {
+    "id": "Q1914636",
+    "label": "activity"
+   },
+   {
+    "id": "Q3249551",
+    "label": "process"
+   },
+   {
+    "id": "Q2695280",
+    "label": "technique"
+   },
+   {
+    "id": "Q141187917",
+    "label": "stative"
+   },
+   {
+    "id": "Q142238051",
+    "label": "non-link entity"
+   },
+   {
+    "id": "Q1190554",
+    "label": "occurrence"
+   },
+   {
+    "id": "Q67518978",
+    "label": "occurrent"
+   },
+   {
+    "id": "Q141182775",
+    "label": "temporalized entity"
+   },
+   {
+    "id": "Q141257229",
+    "label": "perdurant"
+   },
+   {
+    "id": "Q141433880",
+    "label": "mereotopological process"
+   },
+   {
+    "id": "Q141222791",
+    "label": "temporal feature"
+   },
+   {
+    "id": "Q141750035",
+    "label": "eventuality"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q1799072",
+    "label": "method"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141204674",
+    "label": "physical occurrent"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141817795",
+    "label": "weak process"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q12774177",
+    "label": "means"
+   },
+   {
+    "id": "Q141439861",
+    "label": "description"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141222783",
+    "label": "perdurant feature"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141222735",
+    "label": "feature"
+   },
+   {
+    "id": "Q141187155",
+    "label": "non-agentive social object"
+   },
+   {
+    "id": "Q142239726",
+    "label": "schematic entity"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q7551287",
+    "label": "social object"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141250146",
+    "label": "persistent entity"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   }
+  ],
+  "Q20963681": [
+   {
+    "id": "Q255722",
+    "label": "vapor"
+   },
+   {
+    "id": "Q92346095",
+    "label": "liquid aerosol"
+   },
+   {
+    "id": "Q104541",
+    "label": "aerosol"
+   },
+   {
+    "id": "Q11432",
+    "label": "gas"
+   },
+   {
+    "id": "Q181780",
+    "label": "colloid"
+   },
+   {
+    "id": "Q102205",
+    "label": "fluid"
+   },
+   {
+    "id": "Q12882296",
+    "label": "homogeneous mixture"
+   },
+   {
+    "id": "Q141674461",
+    "label": "phase heterogeneous mixture"
+   },
+   {
+    "id": "Q1704572",
+    "label": "continuum"
+   },
+   {
+    "id": "Q10683158",
+    "label": "substance"
+   },
+   {
+    "id": "Q141158787",
+    "label": "amount of matter"
+   },
+   {
+    "id": "Q169336",
+    "label": "mixture"
+   },
+   {
+    "id": "Q79529",
+    "label": "chemical substance"
+   },
+   {
+    "id": "Q28732711",
+    "label": "physical substance"
+   },
+   {
+    "id": "Q141445716",
+    "label": "unitary integral entity"
+   },
+   {
+    "id": "Q223557",
+    "label": "physical object"
+   },
+   {
+    "id": "Q141438977",
+    "label": "continuous"
+   },
+   {
+    "id": "Q141445732",
+    "label": "non-integral entity"
+   },
+   {
+    "id": "Q142212661",
+    "label": "physical part or substance"
+   },
+   {
+    "id": "Q43460564",
+    "label": "chemical entity"
+   },
+   {
+    "id": "Q4406616",
+    "label": "concrete object"
+   },
+   {
+    "id": "Q12352399",
+    "label": "material object"
+   },
+   {
+    "id": "Q53617407",
+    "label": "material entity"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141445704",
+    "label": "integral entity"
+   },
+   {
+    "id": "Q141865851",
+    "label": "ordinary object"
+   },
+   {
+    "id": "Q141159298",
+    "label": "physical endurant"
+   },
+   {
+    "id": "Q13196193",
+    "label": "part"
+   },
+   {
+    "id": "Q142212618",
+    "label": "physical object, part, or substance"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141681465",
+    "label": "concrete endurant"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q141222889",
+    "label": "material endurant"
+   },
+   {
+    "id": "Q141438998",
+    "label": "discrete presential"
+   },
+   {
+    "id": "Q141905832",
+    "label": "situatable entity"
+   },
+   {
+    "id": "Q142235866",
+    "label": "non-event particular"
+   },
+   {
+    "id": "Q28555911",
+    "label": "ordinary matter"
+   },
+   {
+    "id": "Q53617489",
+    "label": "independent continuant"
+   },
+   {
+    "id": "Q141159271",
+    "label": "non-quality concrete endurant"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q142184163",
+    "label": "concrete entity or spatial feature"
+   },
+   {
+    "id": "Q141501601",
+    "label": "physical endurant phenomenon"
+   },
+   {
+    "id": "Q142208885",
+    "label": "totally tangible entity"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q6005984",
+    "label": "baryonic matter"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q3480159",
+    "label": "endurantism"
+   },
+   {
+    "id": "Q141817791",
+    "label": "weak object"
+   },
+   {
+    "id": "Q141214836",
+    "label": "presential"
+   },
+   {
+    "id": "Q141438987",
+    "label": "discrete"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q25404640",
+    "label": "spatial object"
+   },
+   {
+    "id": "Q142124367",
+    "label": "physical thing or symbolic object"
+   },
+   {
+    "id": "Q142208511",
+    "label": "object or property"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q10547012",
+    "label": "common matter"
+   },
+   {
+    "id": "Q142174267",
+    "label": "partially tangible entity"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q35758",
+    "label": "matter"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   }
+  ],
+  "Q55616589": [
+   {
+    "id": "Q131172",
+    "label": "welding"
+   },
+   {
+    "id": "Q1480529",
+    "label": "joining"
+   },
+   {
+    "id": "Q10843872",
+    "label": "process"
+   },
+   {
+    "id": "Q266328",
+    "label": "joining technology"
+   },
+   {
+    "id": "Q12819913",
+    "label": "connection"
+   },
+   {
+    "id": "Q1914636",
+    "label": "activity"
+   },
+   {
+    "id": "Q3249551",
+    "label": "process"
+   },
+   {
+    "id": "Q2695280",
+    "label": "technique"
+   },
+   {
+    "id": "Q141187917",
+    "label": "stative"
+   },
+   {
+    "id": "Q142238051",
+    "label": "non-link entity"
+   },
+   {
+    "id": "Q1190554",
+    "label": "occurrence"
+   },
+   {
+    "id": "Q67518978",
+    "label": "occurrent"
+   },
+   {
+    "id": "Q141182775",
+    "label": "temporalized entity"
+   },
+   {
+    "id": "Q141257229",
+    "label": "perdurant"
+   },
+   {
+    "id": "Q141433880",
+    "label": "mereotopological process"
+   },
+   {
+    "id": "Q141222791",
+    "label": "temporal feature"
+   },
+   {
+    "id": "Q141750035",
+    "label": "eventuality"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q1799072",
+    "label": "method"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141204674",
+    "label": "physical occurrent"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141817795",
+    "label": "weak process"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q12774177",
+    "label": "means"
+   },
+   {
+    "id": "Q141439861",
+    "label": "description"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141222783",
+    "label": "perdurant feature"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141222735",
+    "label": "feature"
+   },
+   {
+    "id": "Q141187155",
+    "label": "non-agentive social object"
+   },
+   {
+    "id": "Q142239726",
+    "label": "schematic entity"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q7551287",
+    "label": "social object"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141250146",
+    "label": "persistent entity"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   }
+  ],
+  "Q11427": [
+   {
+    "id": "Q907347",
+    "label": "ferroalloy"
+   },
+   {
+    "id": "Q37756",
+    "label": "alloy"
+   },
+   {
+    "id": "Q65122087",
+    "label": "ferrous metal"
+   },
+   {
+    "id": "Q1924900",
+    "label": "metallic material"
+   },
+   {
+    "id": "Q5447188",
+    "label": "solution"
+   },
+   {
+    "id": "Q11426",
+    "label": "metal"
+   },
+   {
+    "id": "Q34669510",
+    "label": "malleable material"
+   },
+   {
+    "id": "Q141759579",
+    "label": "extraction resource"
+   },
+   {
+    "id": "Q214609",
+    "label": "material"
+   },
+   {
+    "id": "Q12882296",
+    "label": "homogeneous mixture"
+   },
+   {
+    "id": "Q141679808",
+    "label": "phase homogeneous mixture"
+   },
+   {
+    "id": "Q2424752",
+    "label": "product"
+   },
+   {
+    "id": "Q141158787",
+    "label": "amount of matter"
+   },
+   {
+    "id": "Q169336",
+    "label": "mixture"
+   },
+   {
+    "id": "Q141759574",
+    "label": "negotiable commodity"
+   },
+   {
+    "id": "Q79529",
+    "label": "chemical substance"
+   },
+   {
+    "id": "Q1704572",
+    "label": "continuum"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q223557",
+    "label": "physical object"
+   },
+   {
+    "id": "Q141438977",
+    "label": "continuous"
+   },
+   {
+    "id": "Q141445732",
+    "label": "non-integral entity"
+   },
+   {
+    "id": "Q142212661",
+    "label": "physical part or substance"
+   },
+   {
+    "id": "Q317088",
+    "label": "commodity"
+   },
+   {
+    "id": "Q10683158",
+    "label": "substance"
+   },
+   {
+    "id": "Q43460564",
+    "label": "chemical entity"
+   },
+   {
+    "id": "Q4406616",
+    "label": "concrete object"
+   },
+   {
+    "id": "Q12352399",
+    "label": "material object"
+   },
+   {
+    "id": "Q53617407",
+    "label": "material entity"
+   },
+   {
+    "id": "Q28877",
+    "label": "good/s"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q28732711",
+    "label": "physical substance"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141159298",
+    "label": "physical endurant"
+   },
+   {
+    "id": "Q13196193",
+    "label": "part"
+   },
+   {
+    "id": "Q142212618",
+    "label": "physical object, part, or substance"
+   },
+   {
+    "id": "Q141905832",
+    "label": "situatable entity"
+   },
+   {
+    "id": "Q141681465",
+    "label": "concrete endurant"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q141445716",
+    "label": "unitary integral entity"
+   },
+   {
+    "id": "Q141222889",
+    "label": "material endurant"
+   },
+   {
+    "id": "Q141438998",
+    "label": "discrete presential"
+   },
+   {
+    "id": "Q142235866",
+    "label": "non-event particular"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q28555911",
+    "label": "ordinary matter"
+   },
+   {
+    "id": "Q53617489",
+    "label": "independent continuant"
+   },
+   {
+    "id": "Q141159271",
+    "label": "non-quality concrete endurant"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141501601",
+    "label": "physical endurant phenomenon"
+   },
+   {
+    "id": "Q142208885",
+    "label": "totally tangible entity"
+   },
+   {
+    "id": "Q6005984",
+    "label": "baryonic matter"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q3480159",
+    "label": "endurantism"
+   },
+   {
+    "id": "Q141817791",
+    "label": "weak object"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141214836",
+    "label": "presential"
+   },
+   {
+    "id": "Q141438987",
+    "label": "discrete"
+   },
+   {
+    "id": "Q141445704",
+    "label": "integral entity"
+   },
+   {
+    "id": "Q141865851",
+    "label": "ordinary object"
+   },
+   {
+    "id": "Q25404640",
+    "label": "spatial object"
+   },
+   {
+    "id": "Q142124367",
+    "label": "physical thing or symbolic object"
+   },
+   {
+    "id": "Q142208511",
+    "label": "object or property"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q10547012",
+    "label": "common matter"
+   },
+   {
+    "id": "Q142174267",
+    "label": "partially tangible entity"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q142184163",
+    "label": "concrete entity or spatial feature"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q35758",
+    "label": "matter"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   }
+  ],
+  "Q39782": [
+   {
+    "id": "Q518350",
+    "label": "copper-based alloy"
+   },
+   {
+    "id": "Q21685333",
+    "label": "sculpture material"
+   },
+   {
+    "id": "Q37756",
+    "label": "alloy"
+   },
+   {
+    "id": "Q15303351",
+    "label": "art material"
+   },
+   {
+    "id": "Q1924900",
+    "label": "metallic material"
+   },
+   {
+    "id": "Q5447188",
+    "label": "solution"
+   },
+   {
+    "id": "Q214609",
+    "label": "material"
+   },
+   {
+    "id": "Q115923192",
+    "label": "arts and craft item"
+   },
+   {
+    "id": "Q2424752",
+    "label": "product"
+   },
+   {
+    "id": "Q141158787",
+    "label": "amount of matter"
+   },
+   {
+    "id": "Q12882296",
+    "label": "homogeneous mixture"
+   },
+   {
+    "id": "Q141679808",
+    "label": "phase homogeneous mixture"
+   },
+   {
+    "id": "Q488383",
+    "label": "object"
+   },
+   {
+    "id": "Q169336",
+    "label": "mixture"
+   },
+   {
+    "id": "Q223557",
+    "label": "physical object"
+   },
+   {
+    "id": "Q141438977",
+    "label": "continuous"
+   },
+   {
+    "id": "Q141445732",
+    "label": "non-integral entity"
+   },
+   {
+    "id": "Q142212661",
+    "label": "physical part or substance"
+   },
+   {
+    "id": "Q79529",
+    "label": "chemical substance"
+   },
+   {
+    "id": "Q1704572",
+    "label": "continuum"
+   },
+   {
+    "id": "Q4406616",
+    "label": "concrete object"
+   },
+   {
+    "id": "Q12352399",
+    "label": "material object"
+   },
+   {
+    "id": "Q53617407",
+    "label": "material entity"
+   },
+   {
+    "id": "Q141751599",
+    "label": "cognitive entity"
+   },
+   {
+    "id": "Q6502323",
+    "label": "particular"
+   },
+   {
+    "id": "Q141159298",
+    "label": "physical endurant"
+   },
+   {
+    "id": "Q13196193",
+    "label": "part"
+   },
+   {
+    "id": "Q142212618",
+    "label": "physical object, part, or substance"
+   },
+   {
+    "id": "Q10683158",
+    "label": "substance"
+   },
+   {
+    "id": "Q43460564",
+    "label": "chemical entity"
+   },
+   {
+    "id": "Q28732711",
+    "label": "physical substance"
+   },
+   {
+    "id": "Q141681465",
+    "label": "concrete endurant"
+   },
+   {
+    "id": "Q142246501",
+    "label": "item"
+   },
+   {
+    "id": "Q141222889",
+    "label": "material endurant"
+   },
+   {
+    "id": "Q141438998",
+    "label": "discrete presential"
+   },
+   {
+    "id": "Q141905832",
+    "label": "situatable entity"
+   },
+   {
+    "id": "Q142235866",
+    "label": "non-event particular"
+   },
+   {
+    "id": "Q53617489",
+    "label": "independent continuant"
+   },
+   {
+    "id": "Q141159271",
+    "label": "non-quality concrete endurant"
+   },
+   {
+    "id": "Q141204632",
+    "label": "physical independent entity"
+   },
+   {
+    "id": "Q141493485",
+    "label": "endurant"
+   },
+   {
+    "id": "Q141642415",
+    "label": "spatio-temporal particular"
+   },
+   {
+    "id": "Q141501601",
+    "label": "physical endurant phenomenon"
+   },
+   {
+    "id": "Q142208885",
+    "label": "totally tangible entity"
+   },
+   {
+    "id": "Q141445716",
+    "label": "unitary integral entity"
+   },
+   {
+    "id": "Q28555911",
+    "label": "ordinary matter"
+   },
+   {
+    "id": "Q103940464",
+    "label": "continuant"
+   },
+   {
+    "id": "Q141183644",
+    "label": "concrete particular"
+   },
+   {
+    "id": "Q141204587",
+    "label": "independent entity"
+   },
+   {
+    "id": "Q3480159",
+    "label": "endurantism"
+   },
+   {
+    "id": "Q141817791",
+    "label": "weak object"
+   },
+   {
+    "id": "Q142183762",
+    "label": "physical entity"
+   },
+   {
+    "id": "Q141214836",
+    "label": "presential"
+   },
+   {
+    "id": "Q141438987",
+    "label": "discrete"
+   },
+   {
+    "id": "Q25404640",
+    "label": "spatial object"
+   },
+   {
+    "id": "Q142124367",
+    "label": "physical thing or symbolic object"
+   },
+   {
+    "id": "Q142208511",
+    "label": "object or property"
+   },
+   {
+    "id": "Q35120",
+    "label": "entity"
+   },
+   {
+    "id": "Q141817786",
+    "label": "persistence perspective"
+   },
+   {
+    "id": "Q141865851",
+    "label": "ordinary object"
+   },
+   {
+    "id": "Q142174267",
+    "label": "partially tangible entity"
+   },
+   {
+    "id": "Q6005984",
+    "label": "baryonic matter"
+   },
+   {
+    "id": "Q136433660",
+    "label": "entity (BFO)"
+   },
+   {
+    "id": "Q141445704",
+    "label": "integral entity"
+   },
+   {
+    "id": "Q141756883",
+    "label": "persistent thing"
+   },
+   {
+    "id": "Q142183605",
+    "label": "non-situation concrete entity or physical region"
+   },
+   {
+    "id": "Q10547012",
+    "label": "common matter"
+   },
+   {
+    "id": "Q141810753",
+    "label": "perspective"
+   },
+   {
+    "id": "Q142184163",
+    "label": "concrete entity or spatial feature"
+   },
+   {
+    "id": "Q141905635",
+    "label": "non-relation entity"
+   },
+   {
+    "id": "Q35758",
+    "label": "matter"
+   },
+   {
+    "id": "Q2364925",
+    "label": "causal structure"
+   },
+   {
+    "id": "Q141810807",
+    "label": "fusion"
+   },
+   {
+    "id": "Q141814105",
+    "label": "causal object"
+   },
+   {
+    "id": "Q141810788",
+    "label": "entity (EMMO)"
+   }
+  ]
+ },
+ "dbpedia": {
+  "Q48790108": {
+   "resource": "http://dbpedia.org/resource/Steel_(video_game)",
+   "has_english_abstract": false
+  },
+  "Q104841585": {
+   "resource": "http://dbpedia.org/resource/Linear_friction_welding",
+   "has_english_abstract": false
+  },
+  "Q11427": {
+   "resource": "http://dbpedia.org/resource/Steel",
+   "has_english_abstract": false
+  },
+  "Q422937": {
+   "resource": "http://dbpedia.org/resource/Arc_welding",
+   "has_english_abstract": false
+  },
+  "Q131172": {
+   "resource": "http://dbpedia.org/resource/Welding",
+   "has_english_abstract": false
+  },
+  "Q866091": {
+   "resource": "http://dbpedia.org/resource/Erwinia_amylovora",
+   "has_english_abstract": false
+  },
+  "Q55616589": {
+   "resource": "http://dbpedia.org/resource/Laser_welding_of_polymers",
+   "has_english_abstract": false
+  },
+  "Q663": {
+   "resource": "http://dbpedia.org/resource/Aluminium",
+   "has_english_abstract": false
+  },
+  "Q1627310": {
+   "resource": "http://dbpedia.org/resource/Gas_tungsten_arc_welding",
+   "has_english_abstract": false
+  },
+  "Q2327972": {
+   "resource": "http://dbpedia.org/resource/Spot_welding",
+   "has_english_abstract": false
+  },
+  "Q1765723": {
+   "resource": "http://dbpedia.org/resource/Gas_metal_arc_welding",
+   "has_english_abstract": false
+  },
+  "Q3431241": {
+   "resource": "http://dbpedia.org/resource/Electron-beam_welding",
+   "has_english_abstract": false
+  },
+  "Q588936": {
+   "resource": "http://dbpedia.org/resource/Friction_welding",
+   "has_english_abstract": false
+  },
+  "Q258719": {
+   "resource": "http://dbpedia.org/resource/Lycaena",
+   "has_english_abstract": false
+  },
+  "Q937468": {
+   "resource": "http://dbpedia.org/resource/Laser_beam_welding",
+   "has_english_abstract": false
+  },
+  "Q447725": {
+   "resource": "http://dbpedia.org/resource/Aluminium_alloy",
+   "has_english_abstract": false
+  },
+  "Q968702": {
+   "resource": "http://dbpedia.org/resource/Electric_resistance_welding",
+   "has_english_abstract": false
+  },
+  "Q753": {
+   "resource": "http://dbpedia.org/resource/Copper",
+   "has_english_abstract": false
+  },
+  "Q55641532": {
+   "resource": "http://dbpedia.org/resource/Radio-frequency_welding",
+   "has_english_abstract": false
+  },
+  "Q16883818": {
+   "resource": "http://dbpedia.org/resource/Steel_(surname)",
+   "has_english_abstract": false
+  }
+ },
+ "dbpedia_error": null,
+ "dbpedia_checked_at": "2026-11-24T18:39:55+00:00",
+ "dbpedia_details": {
+  "Q663": {
+   "resource": "http://dbpedia.org/resource/Aluminium",
+   "label": "Aluminium",
+   "description": "metallic chemical element of silvery appearance with symbol Al and atomic number 13",
+   "categories": [
+    "Chemical_elements",
+    "Pyrotechnic_fuels",
+    "Airship_technology",
+    "Aluminium",
+    "Electrical_conductors",
+    "Rocket_fuels",
+    "Native_element_minerals",
+    "Reducing_agents",
+    "Post-transition_metals",
+    "E-number_additives",
+    "Chemical_elements_with_face-centered_cubic_structure"
+   ]
+  },
+  "Q11427": {
+   "resource": "http://dbpedia.org/resource/Steel",
+   "label": "Steel",
+   "description": "alloy made by combining iron and other elements",
+   "categories": [
+    "Steel",
+    "Roofing_materials",
+    "Building_materials",
+    "2nd-millennium_BC_introductions"
+   ]
+  },
+  "Q753": {
+   "resource": "http://dbpedia.org/resource/Copper",
+   "label": "Copper",
+   "description": "chemical element with symbol Cu and atomic number 29",
+   "categories": [
+    "Chemical_elements",
+    "Electrical_conductors",
+    "Coinage_metals_and_alloys",
+    "Dietary_minerals",
+    "Copper",
+    "Cubic_minerals",
+    "Native_element_minerals",
+    "Transition_metals",
+    "Crystals_in_space_group_225",
+    "Symbols_of_Arizona",
+    "Chemical_elements_with_face-centered_cubic_structure"
+   ]
+  },
+  "Q1627310": {
+   "resource": "http://dbpedia.org/resource/Gas_tungsten_arc_welding",
+   "label": "Gas tungsten arc welding",
+   "description": "welding process that uses a non-consumable tungsten electrode",
+   "categories": [
+    "Arc_welding",
+    "Tungsten"
+   ]
+  },
+  "Q1765723": {
+   "resource": "http://dbpedia.org/resource/Gas_metal_arc_welding",
+   "label": "Gas metal arc welding",
+   "description": "welding process in which an electric arc forms between a consumable wire electrode and the workpieces, which heat up, melt and join; a gas feeds through the welding gun, shielding the process from contaminants in air",
+   "categories": [
+    "Arc_welding",
+    "Gas_technologies",
+    "Industrial_gases"
+   ]
+  },
+  "Q2327972": {
+   "resource": "http://dbpedia.org/resource/Spot_welding",
+   "label": "Spot welding",
+   "description": "electrical resistance welding process that applies current across two points on a sheet metal surface",
+   "categories": [
+    "Welding"
+   ]
+  },
+  "Q968702": {
+   "resource": "http://dbpedia.org/resource/Electric_resistance_welding",
+   "label": "Electric resistance welding",
+   "description": "welding using electric current to melt together metal parts at the joint",
+   "categories": [
+    "Welding"
+   ]
+  },
+  "Q937468": {
+   "resource": "http://dbpedia.org/resource/Laser_beam_welding",
+   "label": "Laser beam welding",
+   "description": "welding technique",
+   "categories": [
+    "Laser_applications",
+    "Articles_containing_video_clips",
+    "Laser_machining",
+    "Welding"
+   ]
+  },
+  "Q104841585": {
+   "resource": "http://dbpedia.org/resource/Linear_friction_welding",
+   "label": "Linear friction welding",
+   "description": null,
+   "categories": []
+  }
+ },
+ "dbpedia_details_checked_at": "2026-11-24T19:16:33+00:00"
+}

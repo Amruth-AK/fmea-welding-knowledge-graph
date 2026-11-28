@@ -1,0 +1,68 @@
+{
+ "asserted_triples": 3993,
+ "closure_triples": 8186,
+ "inferred_triples": 4193,
+ "kept_inferred": 1054,
+ "dropped": {
+  "reflexive or trivial triple": 1840,
+  "subject outside our namespaces": 629,
+  "x rdf:type owl:Thing": 670
+ },
+ "saved_triples": 5047,
+ "kept_by_kind": {
+  "rdf:type": 639,
+  "hasControl": 203,
+  "schema (domain, range, subclass, ...)": 109,
+  "hasEntry": 103
+ },
+ "kept_types": {
+  "Entity": 299,
+  "Control": 140,
+  "CanonicalTerm": 64,
+  "FailureMode": 45,
+  "ProcessOrInspectionFailure": 34,
+  "CauseOrigin": 19,
+  "Resource": 16,
+  "WeldImperfection": 11,
+  "WeldingProcess": 6,
+  "Concept": 5
+ },
+ "owlrl_error_nodes": 0,
+ "counts_with_and_without_reasoning": [
+  {
+   "question": "entries with a weld imperfection failure mode",
+   "asserted": 0,
+   "inferred": 37
+  },
+  {
+   "question": "entries with a process or inspection failure mode",
+   "asserted": 0,
+   "inferred": 66
+  },
+  {
+   "question": "entries with an inspection or monitoring failure mode",
+   "asserted": 15,
+   "inferred": 15
+  },
+  {
+   "question": "entries whose cause is attributed to a resource",
+   "asserted": 0,
+   "inferred": 99
+  },
+  {
+   "question": "entries whose cause is attributed to a cause origin",
+   "asserted": 0,
+   "inferred": 103
+  },
+  {
+   "question": "entries with any control (hasControl)",
+   "asserted": 0,
+   "inferred": 103
+  },
+  {
+   "question": "entries reached from their case (hasEntry)",
+   "asserted": 0,
+   "inferred": 103
+  }
+ ]
+}

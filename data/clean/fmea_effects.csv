@@ -1,0 +1,83 @@
+effect_id,case_id,source_file,source_sheet,failure_mode_row,effect_row,effect_text,effect_severity
+EFF_001,5,Automated electric resistance welding of steel sheet.xlsx,FMEA Form,8,8,[Welded Steel pipe] Weak weld seam of the work piece,7
+EFF_002,5,Automated electric resistance welding of steel sheet.xlsx,FMEA Form,11,11,[Welded Steel pipe] Weak weld seam of the work piece,7
+EFF_003,5,Automated electric resistance welding of steel sheet.xlsx,FMEA Form,14,14,[Welded Steel pipe] Weak weld seam of the work piece,7
+EFF_004,5,Automated electric resistance welding of steel sheet.xlsx,FMEA Form,14,15,[Welded Steel pipe] Reduced Mettalurgical strength,6
+EFF_005,5,Automated electric resistance welding of steel sheet.xlsx,FMEA Form,17,17,[Welded Steel pipe] Dimensional Inaccuracy of the workpiece,7
+EFF_006,5,Automated electric resistance welding of steel sheet.xlsx,FMEA Form,20,20,[Welded Steel pipe] Dimensional Inaccuracy of the workpiece,7
+EFF_007,5,Automated electric resistance welding of steel sheet.xlsx,FMEA Form,24,24,[Welded Steel pipe] Potential in-service failure,8
+EFF_008,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,8,8,[Welded steel car chasis ] Weak weld strength,5
+EFF_009,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,9,9,[Welded steel car chasis ] Weak weld strength,5
+EFF_010,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,11,11,[Welded steel car chasis ] Workpiece failure at weld area,9
+EFF_011,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,11,13,[Welded steel car chasis ] Weak weld strength,5
+EFF_012,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,14,14,[Welded steel car chasis ] Weak weld strength,5
+EFF_013,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,16,16,[Welded steel car chasis ] Workpiece failure at weld area,9
+EFF_014,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,19,19,[Welded steel car chasis ] Workpiece failure at weld area,9
+EFF_015,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,21,21,[Welded steel car chasis ] Poor surfacce finish,4
+EFF_016,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,24,24,[Welded steel car chasis ] Poor surfacce finish,4
+EFF_017,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,27,27,[Welded steel car chasis ] Workpiece failure at weld area,9
+EFF_018,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,27,29,[Welded steel car chasis ] Weak weld strength,5
+EFF_019,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,31,31,[Welded steel car chasis ] In-service material failure,6
+EFF_020,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,34,34,[Welded steel car chasis ] Weak weld strength,5
+EFF_021,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,34,35,[Welded steel car chasis ] Poor surfacce finish,4
+EFF_022,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,36,36,[Welded steel car chasis ] Weak weld strength,5
+EFF_023,4,Spot Welding of steel car chasis conducted by robot.xlsx,FMEA Form,36,37,[Welded steel car chasis ] Workpiece failure at weld area,9
+EFF_024,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,8,8,[Welded Bicycle chasis] Weak strength of the weld,6
+EFF_025,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,9,9,[Welded Bicycle chasis] Weak strength of the weld,6
+EFF_026,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,10,10,[Welded Bicycle chasis] Wed is misaligned to the joint gap.,8
+EFF_027,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,12,12,[Welded Bicycle chasis] Porosity in weld bead.,7
+EFF_028,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,13,13,[Welded Bicycle chasis] Weak strength of the weld,6
+EFF_029,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,14,14,[Welded Bicycle chasis] Porosity in weld bead.,7
+EFF_030,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,15,15,[Welded Bicycle chasis] Wed is misaligned to the joint gap.,8
+EFF_031,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,16,16,[Welded Bicycle chasis] Metallurgical Damage to the work piece.,8
+EFF_032,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,18,18,[Welded Bicycle chasis] Metallurgical Damage to the work piece.,8
+EFF_033,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,19,19,[Welded Bicycle chasis] Wed is misaligned to the joint gap.,8
+EFF_034,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,20,20,[Welded Bicycle chasis] Porosity in weld bead.,7
+EFF_035,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,21,21,[Welded Bicycle chasis] Weak strength of the weld,6
+EFF_036,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,23,23,[Welded Bicycle chasis] Difficulty faced in performing NDT Inspection,3
+EFF_037,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,24,24,[Welded Bicycle chasis] Weak strength of the weld,6
+EFF_038,2,Semi Automatic MIG welding of an Aluminium Bicycle.xlsx,FMEA Form,26,26,[Welded Bicycle chasis] Material failure during service,6
+EFF_039,3,TIG welding of Aluminium sheets assisted by Cobot.xlsx,FMEA Form,8,8,[Welded Aluminium sheets] Reduced strength of the weld joints,6
+EFF_040,3,TIG welding of Aluminium sheets assisted by Cobot.xlsx,FMEA Form,9,9,[Welded Aluminium sheets] Reduced strength of the weld joints,6
+EFF_041,3,TIG welding of Aluminium sheets assisted by Cobot.xlsx,FMEA Form,11,11,[Welded Aluminium sheets] Reduced strength of the weld joints,6
+EFF_042,3,TIG welding of Aluminium sheets assisted by Cobot.xlsx,FMEA Form,11,12,[Welded Aluminium sheets] Porosity in the weld joints,7
+EFF_043,3,TIG welding of Aluminium sheets assisted by Cobot.xlsx,FMEA Form,13,13,[Welded Aluminium sheets] Matellurgical degredation of the material near the weld joints,7
+EFF_044,3,TIG welding of Aluminium sheets assisted by Cobot.xlsx,FMEA Form,13,14,[Welded Aluminium sheets] Porosity in the weld joints,7
+EFF_045,3,TIG welding of Aluminium sheets assisted by Cobot.xlsx,FMEA Form,16,16,[Welded Aluminium sheets] Material faliure in service,6
+EFF_046,3,TIG welding of Aluminium sheets assisted by Cobot.xlsx,FMEA Form,19,19,[Welded Aluminium sheets] Reduced strength of the weld joints,6
+EFF_047,3,TIG welding of Aluminium sheets assisted by Cobot.xlsx,FMEA Form,19,20,[Welded Aluminium sheets] Matellurgical degredation of the material near the weld joints,7
+EFF_048,3,TIG welding of Aluminium sheets assisted by Cobot.xlsx,FMEA Form,25,25,[Welded Aluminium sheets] Reduced strength of the weld joints,6
+EFF_049,1,Manual TIG welding of an Aluminium Airframe.xlsx,FMEA Form,8,8,[Welded Aluminium Airframe] Porosity in the weld joints.,7
+EFF_050,1,Manual TIG welding of an Aluminium Airframe.xlsx,FMEA Form,9,9,[Welded Aluminium Airframe] Porosity in the weld joints.,7
+EFF_051,1,Manual TIG welding of an Aluminium Airframe.xlsx,FMEA Form,10,10,[Welded Aluminium Airframe] Reduced strength of the weld joints,6
+EFF_052,1,Manual TIG welding of an Aluminium Airframe.xlsx,FMEA Form,13,13,[Welded Aluminium Airframe] Reduced strength of the weld joints,6
+EFF_053,1,Manual TIG welding of an Aluminium Airframe.xlsx,FMEA Form,14,14,[Welded Aluminium Airframe] Reduced strength of the weld joints,6
+EFF_054,1,Manual TIG welding of an Aluminium Airframe.xlsx,FMEA Form,16,16,[Welded Aluminium Airframe] Reduced strength of the weld joints,6
+EFF_055,1,Manual TIG welding of an Aluminium Airframe.xlsx,FMEA Form,19,19,[Welded Aluminium Airframe] Matellurgical degredation of the material near the weld joints,8
+EFF_056,1,Manual TIG welding of an Aluminium Airframe.xlsx,FMEA Form,22,22,[Welded Aluminium Airframe] Matellurgical degredation of the material near the weld joints,8
+EFF_057,1,Manual TIG welding of an Aluminium Airframe.xlsx,FMEA Form,23,23,[Welded Aluminium Airframe] Reduced strength of the weld joints,6
+EFF_058,1,Manual TIG welding of an Aluminium Airframe.xlsx,FMEA Form,25,25,[Welded Aluminium Airframe] Matellurgical degredation of the material near the weld joints,8
+EFF_059,1,Manual TIG welding of an Aluminium Airframe.xlsx,FMEA Form,25,27,[Welded Aluminium Airframe] Reduced strength of the weld joints,6
+EFF_060,1,Manual TIG welding of an Aluminium Airframe.xlsx,FMEA Form,25,29,[Welded Aluminium Airframe] Porosity in the weld joints.,7
+EFF_061,6,Automated Friction welding of Steel blades to disk.xlsx,FMEA Form,8,8,[Welded Blisk] Weld misaligned to the workpieces,6
+EFF_062,6,Automated Friction welding of Steel blades to disk.xlsx,FMEA Form,13,13,[Welded Blisk] Poor weld strength,7
+EFF_063,6,Automated Friction welding of Steel blades to disk.xlsx,FMEA Form,16,16,[Welded Blisk] Poor weld strength,7
+EFF_064,6,Automated Friction welding of Steel blades to disk.xlsx,FMEA Form,18,18,[Welded Blisk] Poor weld strength,7
+EFF_065,6,Automated Friction welding of Steel blades to disk.xlsx,FMEA Form,22,22,[Welded Blisk] Increased equipment downtime,2
+EFF_066,6,Automated Friction welding of Steel blades to disk.xlsx,FMEA Form,25,25,[Welded Blisk] Poor weld strength,7
+EFF_067,6,Automated Friction welding of Steel blades to disk.xlsx,FMEA Form,25,26,[Welded Blisk] Increased equipment downtime,2
+EFF_068,6,Automated Friction welding of Steel blades to disk.xlsx,FMEA Form,28,28,[Welded Blisk] Product failure during customer usage,8
+EFF_069,6,Automated Friction welding of Steel blades to disk.xlsx,FMEA Form,32,32,[Welded Blisk] Poor weld strength,7
+EFF_070,6,Automated Friction welding of Steel blades to disk.xlsx,FMEA Form,32,33,[Welded Blisk] Increased equipment downtime,2
+EFF_071,6,Automated Friction welding of Steel blades to disk.xlsx,FMEA Form,35,35,[Welded Blisk] Poor weld strength,7
+EFF_072,10,Hair pin stator welding.xlsx,FMEA Form,8,8,[Hair Pin Stator] Stator short circuits,9
+EFF_073,10,Hair pin stator welding.xlsx,FMEA Form,9,9,[Hair Pin Stator] Open joints (no conductivity),9
+EFF_074,10,Hair pin stator welding.xlsx,FMEA Form,11,11,[Hair Pin Stator] Misaligned weld,7
+EFF_075,10,Hair pin stator welding.xlsx,FMEA Form,12,12,[Hair Pin Stator] Stator short circuits,9
+EFF_076,10,Hair pin stator welding.xlsx,FMEA Form,14,14,[Hair Pin Stator] Insufficient weld depth,8
+EFF_077,10,Hair pin stator welding.xlsx,FMEA Form,15,15,[Hair Pin Stator] Stator short circuits,9
+EFF_078,10,Hair pin stator welding.xlsx,FMEA Form,17,17,[Hair Pin Stator] Weak weld strength,9
+EFF_079,10,Hair pin stator welding.xlsx,FMEA Form,18,18,[Hair Pin Stator] Misaligned weld,7
+EFF_080,10,Hair pin stator welding.xlsx,FMEA Form,19,19,[Hair Pin Stator] Open joints (no conductivity),9
+EFF_081,10,Hair pin stator welding.xlsx,FMEA Form,21,21,[Hair Pin Stator] Copper coil insulation damage,6
+EFF_082,10,Hair pin stator welding.xlsx,FMEA Form,23,23,[Hair Pin Stator] Failure during inservice,8

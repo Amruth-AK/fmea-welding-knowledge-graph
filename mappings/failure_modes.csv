@@ -1,0 +1,65 @@
+failure_mode_source,canonical_failure_mode,failure_category,low_confidence,rationale
+Weld porosity,Porosity,Group_200_Cavities,false,Named weld imperfection: gas cavities.
+Incomplete Fusion at Weld Seam,Incomplete fusion,Group_400_LackOfFusion,false,Named weld imperfection: parent metal not fused.
+Incomplete fusion of workpiece to the filler material,Incomplete fusion,Group_400_LackOfFusion,false,Named weld imperfection.
+Incomplete material fusion in weld joints,Incomplete fusion,Group_400_LackOfFusion,false,Named weld imperfection.
+Lack of Fusion of workpiece to filler material,Incomplete fusion,Group_400_LackOfFusion,false,Named weld imperfection.
+Weak spot strength in weld seam,Insufficient spot weld strength,Group_400_LackOfFusion,true,Strength is a property; undersized nugget / poor fusion is the underlying imperfection.
+Assymetric weld,Asymmetric weld,Group_500_ImperfectShape,false,Shape imperfection.
+Burnt spot into the workpiece,Burn-through,Group_500_ImperfectShape,false,Burn-through: shape imperfection.
+Excessive Burn-Through / Overheating at Seam,Burn-through,Group_500_ImperfectShape,false,Burn-through is a shape imperfection; 'overheating' is its cause.
+Spot penetrated too deep into weld surface,Excessive spot penetration,Group_500_ImperfectShape,false,Excess penetration / indentation: shape imperfection.
+Improper weld surface,Irregular weld surface,Group_500_ImperfectShape,false,Surface appearance: shape imperfection.
+Poor finish of weld surface on the workpiece,Irregular weld surface,Group_500_ImperfectShape,false,Surface appearance: shape imperfection.
+Spot burr present in welding seam,Spot burr,Group_500_ImperfectShape,false,Excess material at the spot: shape imperfection.
+Spot not round,Spot not round,Group_500_ImperfectShape,false,Shape imperfection.
+Spot  Position not as  per  drawing,Spot position deviation,Group_500_ImperfectShape,false,Position/dimension deviation of the weld.
+Inconsistent thickness of weld bead throughout the welding gap,Weld bead profile deviation,Group_500_ImperfectShape,false,Irregular bead dimension: shape imperfection.
+Weld bead is deviated from desired bead profile,Weld bead profile deviation,Group_500_ImperfectShape,false,Shape imperfection.
+Failure to act on FDI notification,Failure to act on FDI notification,InspectionOrMonitoringFailure,false,Monitoring response failure.
+Prevents Analysis of Process deviations,Process deviations cannot be analysed,InspectionOrMonitoringFailure,false,Monitoring / traceability failure.
+Accepted defects due to incomplete/inaccurate NDT inspection,Undetected weld defects,InspectionOrMonitoringFailure,false,Inspection failure; the NDT detail stays in the cause text.
+Defect present in weld joints overlooked,Undetected weld defects,InspectionOrMonitoringFailure,false,Inspection failure.
+Missed detection of weld defect,Undetected weld defects,InspectionOrMonitoringFailure,false,"Inspection failure, not a weld imperfection."
+Undected defects,Undetected weld defects,InspectionOrMonitoringFailure,false,Inspection failure (typo 'Undected').
+Undetected Defects,Undetected weld defects,InspectionOrMonitoringFailure,false,Inspection failure.
+Undetected weld surface defects,Undetected weld defects,InspectionOrMonitoringFailure,false,Inspection failure.
+Unidentified Defects,Undetected weld defects,InspectionOrMonitoringFailure,false,Inspection failure.
+Actuator valve instability,Actuator valve instability,ProcessSetupOrEquipmentFailure,false,Equipment condition.
+Contaminated Shielding Gas,Contaminated shielding gas,ProcessSetupOrEquipmentFailure,false,Process condition.
+Contamination of shielding gas,Contaminated shielding gas,ProcessSetupOrEquipmentFailure,false,Process condition; porosity is its effect.
+Crooked / mis-positioned wire,Crooked or mis-positioned wire,ProcessSetupOrEquipmentFailure,false,Positioning condition.
+Misaligned electrode tips,Electrode tip misalignment,ProcessSetupOrEquipmentFailure,false,Spot welding electrode tips; kept apart from the MIG electrode entries (different physical problem).
+Excess clamp pressure; sharp edges,Excess clamp pressure and sharp edges,ProcessSetupOrEquipmentFailure,false,Clamping condition.
+Excess heat transfer to workpiece,Excessive heat input to workpiece,ProcessSetupOrEquipmentFailure,false,Process parameter condition; metallurgical damage is its effect.
+Increased Heat transfer to workpiece,Excessive heat input to workpiece,ProcessSetupOrEquipmentFailure,false,Process parameter condition.
+Excessive rework of weld joints,Excessive rework,ProcessSetupOrEquipmentFailure,false,Process step.
+Excessive power,Excessive welding power,ProcessSetupOrEquipmentFailure,false,Process parameter.
+Faulty Guidance,Faulty guidance,ProcessSetupOrEquipmentFailure,false,Equipment condition (optics/guidance).
+Faulty wire Contact,Faulty wire contact,ProcessSetupOrEquipmentFailure,true,Contact between wires before welding; effect is open joint.
+Improper cooling of workpiece,Improper cooling of workpiece,ProcessSetupOrEquipmentFailure,false,Process condition rather than a crack.
+Improper electric conduction,Improper electrical conduction,ProcessSetupOrEquipmentFailure,true,"Functional failure of the joint, not an ISO 6520 imperfection."
+Improper heat treatment of weld joints,Improper post-weld heat treatment,ProcessSetupOrEquipmentFailure,false,Post-weld process step.
+Improper shielding gas flow during welding,Inadequate shielding gas coverage,ProcessSetupOrEquipmentFailure,false,Process condition; porosity is its effect.
+Poor shielding during the MIG welding,Inadequate shielding gas coverage,ProcessSetupOrEquipmentFailure,false,Process condition; same effect (porosity) as the flow entry.
+Incomplete weld bead removal,Incomplete weld bead removal,ProcessSetupOrEquipmentFailure,false,A finishing step not completed; alternative is Group_500 (excess metal).
+Incorrect Dimension of Gap of the workpiece,Incorrect joint gap dimension,ProcessSetupOrEquipmentFailure,false,Joint preparation deviation before welding.
+Incorrect path trajectory of the welding torch,Incorrect torch path trajectory,ProcessSetupOrEquipmentFailure,false,Programming / equipment condition.
+Incorrect parameter setup,Incorrect welding parameter setup,ProcessSetupOrEquipmentFailure,false,Setup.
+Incorrect welding parameter setup,Incorrect welding parameter setup,ProcessSetupOrEquipmentFailure,false,Setup.
+Spot is missed during welding deviating from WPS,Missed spot weld,ProcessSetupOrEquipmentFailure,false,"An omitted weld is a process deviation, not an imperfection of an existing weld."
+Poor Electrode Preperation,Poor electrode preparation,ProcessSetupOrEquipmentFailure,false,Preparation step.
+Random frequency spike during oscillation,Random frequency spike during oscillation,ProcessSetupOrEquipmentFailure,false,Equipment condition.
+Seam misalignment during forming,Seam misalignment during forming,ProcessSetupOrEquipmentFailure,false,Misalignment arises in the forming step before welding.
+Slow frequency oscillation during hold time,Slow oscillation frequency during hold time,ProcessSetupOrEquipmentFailure,false,Equipment condition.
+Uneven strip edges after shearing,Uneven strip edges after shearing,ProcessSetupOrEquipmentFailure,false,"Upstream preparation deviation of the strip, not a feature of a weld."
+Instable Wire Feed during welding,Unstable wire feed,ProcessSetupOrEquipmentFailure,false,Equipment condition.
+Metal Electrode Misalignment,Welding electrode misalignment,ProcessSetupOrEquipmentFailure,false,MIG welding electrode/wire; merged only with the other MIG entry.
+Offcentre electrode to the joint gap,Welding electrode misalignment,ProcessSetupOrEquipmentFailure,false,MIG electrode off-centre relative to the joint; merged only with the other MIG entry.
+Misalignment of workpiece joint,Workpiece joint misalignment,ProcessSetupOrEquipmentFailure,false,Setup / fixturing condition before welding.
+Misalignment of workpiece joints during welding,Workpiece joint misalignment,ProcessSetupOrEquipmentFailure,false,Setup / fixturing condition.
+Movement of workpiece during welding,Workpiece movement during welding,ProcessSetupOrEquipmentFailure,false,Fixturing condition.
+Probable instablity of the workpiece during the welding,Workpiece movement during welding,ProcessSetupOrEquipmentFailure,false,Fixturing condition (instability = movement).
+Residual contamination on the workpiece area,Workpiece surface contamination,ProcessSetupOrEquipmentFailure,false,Preparation condition.
+Wrong Filler Alloy,Wrong filler alloy,ProcessSetupOrEquipmentFailure,false,Material selection error.
+Wrong pair contacted,Wrong wire pair contacted,ProcessSetupOrEquipmentFailure,false,Pairing / setup error.
