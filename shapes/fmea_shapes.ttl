@@ -1,0 +1,251 @@
+# =====================================================================================
+# FMEA knowledge graph for welding: SHACL shapes (shapes/fmea_shapes.ttl)
+#
+# Validated by scripts/validate.py on data/rdf/fmea_inferred.ttl (the OWL-RL closure). Several
+# shapes need the inferred graph: hasControl (inferred from hasPreventionControl and
+# hasDetectionControl) and hasEntry (inferred as inverse of forCase). Each shape is shown to fire
+# by a mutation test in scripts/check_shapes.py.
+# =====================================================================================
+
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix fmea:    <http://example.org/fmea#> .
+@prefix fshape:  <http://example.org/fmea/shapes#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<http://example.org/fmea/shapes> a owl:Ontology ;
+    dcterms:title "FMEA knowledge graph for welding: SHACL shapes"@en ;
+    dcterms:creator "Amruth Amruth", "Aya El Majjouti" ;
+    dcterms:created "2026-11-24"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    sh:declare [ sh:prefix "fmea" ; sh:namespace "http://example.org/fmea#"^^xsd:anyURI ] ,
+               [ sh:prefix "prov" ; sh:namespace "http://www.w3.org/ns/prov#"^^xsd:anyURI ] ,
+               [ sh:prefix "dcterms" ; sh:namespace "http://purl.org/dc/terms/"^^xsd:anyURI ] .
+
+
+# ------------------------------------------------------------------------------------
+# FMEA entry: required links, rating ranges, RPN, controls
+# ------------------------------------------------------------------------------------
+
+fshape:FMEAEntryShape a sh:NodeShape ;
+    sh:targetClass fmea:FMEAEntry ;
+    rdfs:label "FMEA entry shape"@en ;
+    rdfs:comment "Every entry has exactly one case, process step, failure mode, cause and source row, at least one effect and at least one control; severity, occurrence and detection are integers from 1 to 10; the RPN is their product; the severity is the highest effect severity."@en ;
+    sh:property [ sh:path dcterms:identifier ; sh:name "identifier" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "An entry has exactly one identifier." ] ;
+    sh:property [ sh:path fmea:forCase ; sh:name "case" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:Case ;
+                  sh:message "An entry belongs to exactly one case." ] ;
+    sh:property [ sh:path fmea:inProcessStep ; sh:name "process step" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:ProcessStep ;
+                  sh:message "An entry has exactly one process step." ] ;
+    sh:property [ sh:path fmea:processFunction ; sh:name "process function" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "An entry has exactly one process function text." ] ;
+    sh:property [ sh:path fmea:hasFailureMode ; sh:name "failure mode" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:FailureMode ;
+                  sh:message "An entry has exactly one canonical failure mode." ] ;
+    sh:property [ sh:path fmea:failureModeText ; sh:name "failure mode text" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ;
+                  sh:message "An entry keeps exactly one original failure mode wording." ] ;
+    sh:property [ sh:path fmea:hasCause ; sh:name "cause" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:Cause ;
+                  sh:message "An entry has exactly one cause." ] ;
+    sh:property [ sh:path fmea:hasEffect ; sh:name "effect" ; sh:minCount 1 ; sh:class fmea:Effect ;
+                  sh:message "An entry has at least one effect." ] ;
+    sh:property [ sh:path fmea:hasControl ; sh:name "control" ; sh:minCount 1 ; sh:class fmea:Control ;
+                  sh:message "An entry has at least one control (preventive or detection). hasControl is inferred, so this shape needs the inferred graph." ] ;
+    sh:property [ sh:path fmea:severity ; sh:name "severity" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:maxInclusive 10 ;
+                  sh:message "Severity is exactly one integer from 1 to 10." ] ;
+    sh:property [ sh:path fmea:occurrence ; sh:name "occurrence" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:maxInclusive 10 ;
+                  sh:message "Occurrence is exactly one integer from 1 to 10." ] ;
+    sh:property [ sh:path fmea:detection ; sh:name "detection" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:maxInclusive 10 ;
+                  sh:message "Detection is exactly one integer from 1 to 10." ] ;
+    sh:property [ sh:path fmea:rpn ; sh:name "RPN" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ;
+                  sh:message "An entry has exactly one integer RPN." ] ;
+    sh:property [ sh:path prov:wasDerivedFrom ; sh:name "source row" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:SourceRow ;
+                  sh:message "An entry is derived from exactly one source row." ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "The RPN {?rpn} differs from severity x occurrence x detection = {?expected}." ;
+        sh:prefixes <http://example.org/fmea/shapes> ;
+        sh:select """
+            SELECT $this ?rpn ?expected WHERE {
+                $this fmea:severity ?s ; fmea:occurrence ?o ; fmea:detection ?d ; fmea:rpn ?rpn .
+                BIND(?s * ?o * ?d AS ?expected)
+                FILTER(?rpn != ?expected)
+            }"""
+    ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "The severity {?severity} is not the highest severity of the effects of the entry." ;
+        sh:prefixes <http://example.org/fmea/shapes> ;
+        sh:select """
+            SELECT $this ?severity WHERE {
+                $this fmea:severity ?severity .
+                FILTER( EXISTS { $this fmea:hasEffect ?e . ?e fmea:effectSeverity ?x . FILTER(?x > ?severity) }
+                     || NOT EXISTS { $this fmea:hasEffect ?e2 . ?e2 fmea:effectSeverity ?severity } )
+            }"""
+    ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "The source file {?sourceFile} of the entry is not the workbook {?caseFile} of its case." ;
+        sh:prefixes <http://example.org/fmea/shapes> ;
+        sh:select """
+            SELECT $this ?sourceFile ?caseFile WHERE {
+                $this fmea:forCase ?c ; prov:wasDerivedFrom ?sr .
+                ?c dcterms:source ?caseFile .
+                ?sr fmea:sourceFile ?sourceFile .
+                FILTER(?sourceFile != ?caseFile)
+            }"""
+    ] .
+
+# Warning only: an entry that has one kind of control but not both.
+fshape:EntryBothControlsShape a sh:NodeShape ;
+    sh:targetClass fmea:FMEAEntry ;
+    sh:severity sh:Warning ;
+    rdfs:label "Entry with both kinds of control"@en ;
+    rdfs:comment "Warning, not a violation: the entry lacks a preventive or a detection control although it has at least one control."@en ;
+    sh:property [ sh:path fmea:hasPreventionControl ; sh:name "prevention control" ; sh:minCount 1 ; sh:severity sh:Warning ;
+                  sh:message "The entry has no prevention control." ] ;
+    sh:property [ sh:path fmea:hasDetectionControl ; sh:name "detection control" ; sh:minCount 1 ; sh:severity sh:Warning ;
+                  sh:message "The entry has no detection control." ] .
+
+
+# ------------------------------------------------------------------------------------
+# Cause, effect, control, source row
+# ------------------------------------------------------------------------------------
+
+fshape:CauseShape a sh:NodeShape ;
+    sh:targetClass fmea:Cause ;
+    rdfs:label "Cause shape"@en ;
+    rdfs:comment "A cause is attributed to exactly one cause origin and keeps its original wording."@en ;
+    sh:property [ sh:path fmea:attributedTo ; sh:name "attributed to" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:CauseOrigin ;
+                  sh:message "A cause is attributed to exactly one cause origin." ] ;
+    sh:property [ sh:path fmea:causeText ; sh:name "cause text" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ;
+                  sh:message "A cause has exactly one non-empty text." ] ;
+    sh:property [ sh:path fmea:causeElementText ; sh:name "cause element text" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "A cause keeps exactly one original cause element wording." ] .
+
+fshape:EffectShape a sh:NodeShape ;
+    sh:targetClass fmea:Effect ;
+    rdfs:label "Effect shape"@en ;
+    rdfs:comment "An effect has a text, a severity from 1 to 10 and a source row."@en ;
+    sh:property [ sh:path fmea:effectText ; sh:name "effect text" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ;
+                  sh:message "An effect has exactly one non-empty text." ] ;
+    sh:property [ sh:path fmea:effectSeverity ; sh:name "effect severity" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:maxInclusive 10 ;
+                  sh:message "An effect has exactly one severity, an integer from 1 to 10." ] ;
+    sh:property [ sh:path prov:wasDerivedFrom ; sh:name "source row" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:SourceRow ;
+                  sh:message "An effect is derived from exactly one source row." ] .
+
+fshape:ControlShape a sh:NodeShape ;
+    sh:targetClass fmea:Control ;
+    rdfs:label "Control shape"@en ;
+    rdfs:comment "A control has exactly one non-empty text."@en ;
+    sh:property [ sh:path fmea:controlText ; sh:name "control text" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ;
+                  sh:message "A control has exactly one non-empty text." ] .
+
+fshape:SourceRowShape a sh:NodeShape ;
+    sh:targetClass fmea:SourceRow ;
+    rdfs:label "Source row shape"@en ;
+    rdfs:comment "A source row names its file and sheet and two Excel row numbers; the failure mode block does not start after the row."@en ;
+    sh:property [ sh:path fmea:sourceFile ; sh:name "source file" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ;
+                  sh:message "A source row has exactly one file name." ] ;
+    sh:property [ sh:path fmea:sourceSheet ; sh:name "source sheet" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ;
+                  sh:message "A source row has exactly one sheet name." ] ;
+    sh:property [ sh:path fmea:sourceRowNumber ; sh:name "source row number" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 7 ;
+                  sh:message "The row number is one integer; data rows start at Excel row 7." ] ;
+    sh:property [ sh:path fmea:failureModeRowNumber ; sh:name "failure mode row number" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 7 ;
+                  sh:message "The failure mode row number is one integer; data rows start at Excel row 7." ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "The failure mode block starts at row {?fm}, after the source row {?row}." ;
+        sh:prefixes <http://example.org/fmea/shapes> ;
+        sh:select """
+            SELECT $this ?row ?fm WHERE {
+                $this fmea:sourceRowNumber ?row ; fmea:failureModeRowNumber ?fm .
+                FILTER(?fm > ?row)
+            }"""
+    ] .
+
+
+# ------------------------------------------------------------------------------------
+# Canonical terms
+# ------------------------------------------------------------------------------------
+
+fshape:FailureModeShape a sh:NodeShape ;
+    sh:targetClass fmea:FailureMode ;
+    rdfs:label "Failure mode shape"@en ;
+    rdfs:comment "A canonical failure mode has a label and is exactly one of a weld imperfection or a process or inspection failure."@en ;
+    sh:property [ sh:path skos:prefLabel ; sh:name "label" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "A canonical failure mode has exactly one preferred label." ] ;
+    sh:xone ( [ sh:class fmea:WeldImperfection ] [ sh:class fmea:ProcessOrInspectionFailure ] ) ;
+    sh:message "A failure mode must be exactly one of WeldImperfection or ProcessOrInspectionFailure." .
+
+fshape:CauseOriginShape a sh:NodeShape ;
+    sh:targetClass fmea:CauseOrigin ;
+    rdfs:label "Cause origin shape"@en ;
+    rdfs:comment "A canonical cause origin has a label and is exactly one of a resource or an input product."@en ;
+    sh:property [ sh:path skos:prefLabel ; sh:name "label" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "A canonical cause origin has exactly one preferred label." ] ;
+    sh:xone ( [ sh:class fmea:Resource ] [ sh:class fmea:InputProduct ] ) ;
+    sh:message "A cause origin must be exactly one of Resource or InputProduct." .
+
+
+# ------------------------------------------------------------------------------------
+# Case, material, process, product, step
+# ------------------------------------------------------------------------------------
+
+fshape:CaseShape a sh:NodeShape ;
+    sh:targetClass fmea:Case ;
+    rdfs:label "Case shape"@en ;
+    rdfs:comment "A case has a material, a welding process, a product, annotations with their bases, and at least one entry."@en ;
+    sh:property [ sh:path fmea:usesMaterial ; sh:name "material" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:Material ;
+                  sh:message "A case uses exactly one material." ] ;
+    sh:property [ sh:path fmea:usesProcess ; sh:name "welding process" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:WeldingProcess ;
+                  sh:message "A case uses exactly one welding process." ] ;
+    sh:property [ sh:path fmea:producesProduct ; sh:name "product" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:Product ;
+                  sh:message "A case produces exactly one product." ] ;
+    sh:property [ sh:path fmea:moduleName ; sh:name "module name" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "A case has exactly one module name." ] ;
+    sh:property [ sh:path fmea:jointType ; sh:name "joint type" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "A case has exactly one joint type value (possibly 'not stated')." ] ;
+    sh:property [ sh:path fmea:moduleNameBasis ; sh:name "module name basis" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:AnnotationBasis ;
+                  sh:message "The module name has exactly one annotation basis." ] ;
+    sh:property [ sh:path fmea:jointTypeBasis ; sh:name "joint type basis" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:AnnotationBasis ;
+                  sh:message "The joint type has exactly one annotation basis." ] ;
+    sh:property [ sh:path fmea:materialBasis ; sh:name "material basis" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:AnnotationBasis ;
+                  sh:message "The material has exactly one annotation basis." ] ;
+    sh:property [ sh:path fmea:processBasis ; sh:name "process basis" ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fmea:AnnotationBasis ;
+                  sh:message "The welding process has exactly one annotation basis." ] ;
+    sh:property [ sh:path fmea:hasEntry ; sh:name "entry" ; sh:minCount 1 ; sh:class fmea:FMEAEntry ;
+                  sh:message "A case has at least one entry. hasEntry is inferred (inverse of forCase), so this shape needs the inferred graph." ] .
+
+fshape:WeldingProcessShape a sh:NodeShape ;
+    sh:targetClass fmea:WeldingProcess ;
+    rdfs:label "Welding process shape"@en ;
+    rdfs:comment "A welding process has a label and belongs to one of the process families."@en ;
+    sh:property [ sh:path rdfs:label ; sh:name "label" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "A welding process has exactly one label." ] ;
+    sh:or ( [ sh:class fmea:ArcWelding ] [ sh:class fmea:ResistanceWelding ] [ sh:class fmea:FrictionWelding ] [ sh:class fmea:BeamWelding ] ) ;
+    sh:message "A welding process must belong to a process family." .
+
+fshape:MaterialShape a sh:NodeShape ;
+    sh:targetClass fmea:Material ;
+    rdfs:label "Material shape"@en ;
+    rdfs:comment "A material has exactly one label."@en ;
+    sh:property [ sh:path rdfs:label ; sh:name "label" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "A material has exactly one label." ] .
+
+fshape:ProductShape a sh:NodeShape ;
+    sh:targetClass fmea:Product ;
+    rdfs:label "Product shape"@en ;
+    rdfs:comment "A product has exactly one label."@en ;
+    sh:property [ sh:path rdfs:label ; sh:name "label" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "A product has exactly one label." ] .
+
+fshape:ProcessStepShape a sh:NodeShape ;
+    sh:targetClass fmea:ProcessStep ;
+    rdfs:label "Process step shape"@en ;
+    rdfs:comment "A process step has exactly one label."@en ;
+    sh:property [ sh:path rdfs:label ; sh:name "label" ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "A process step has exactly one label." ] .

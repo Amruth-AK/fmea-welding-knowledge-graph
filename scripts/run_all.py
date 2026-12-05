@@ -1,13 +1,12 @@
-"""Run the whole pipeline from the raw workbooks to the inferred graph, then every check.
+"""Run the whole pipeline from the raw workbooks to the validated inferred graph, then every check.
 
 Build steps (each rewrites its outputs):
-  parse_fmea -> apply_mappings -> build_external_info -> convert_to_rdf -> reason
+  parse_fmea -> apply_mappings -> build_external_info -> convert_to_rdf -> reason -> validate
 Check steps (read-only):
-  check_parser, check_mappings, check_ontology, check_rdf, check_reasoning,
+  check_parser, check_mappings, check_ontology, check_rdf, check_reasoning, check_shapes,
   check_external_links (offline; with --live it also compares the links with live Wikidata)
 
 The run stops at the first step that fails and prints that step's output. It needs no network by default.
-Validation steps (validate.py, check_shapes.py) are included when those scripts are present.
 The live public-KG snapshot is refreshed separately:
   python -I scripts/kg_coverage.py && python -I scripts/kg_coverage.py --details && python -I scripts/build_external_info.py
 
@@ -39,7 +38,6 @@ CHECKS = [
     ("check reasoning", "check_reasoning.py", []),
     ("check SHACL shapes", "check_shapes.py", []),
 ]
-OPTIONAL = {"validate.py", "check_shapes.py"}  # validation steps, run only when the scripts are present
 
 
 def run_step(name, script, args):
@@ -64,7 +62,6 @@ def main(argv=None):
     steps = ([] if args.checks_only else BUILD) + ([] if args.build_only else CHECKS)
     if not args.build_only:
         steps.append(("check external links" + (" (live)" if args.live else " (offline)"), "check_external_links.py", [] if args.live else ["--offline"]))
-    steps = [s for s in steps if s[1] not in OPTIONAL or (SCRIPTS / s[1]).is_file()]
     total = time.time()
     for i, (name, script, extra) in enumerate(steps, 1):
         code, seconds, note, output = run_step(name, script, extra)

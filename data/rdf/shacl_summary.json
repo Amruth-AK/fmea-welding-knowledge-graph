@@ -1,0 +1,47 @@
+{
+ "conforms": true,
+ "inferred": {
+  "entries": 103,
+  "violations": 0,
+  "warnings": 3,
+  "violations_by_shape_and_path": {}
+ },
+ "asserted": {
+  "entries": 103,
+  "violations": 110,
+  "warnings": 3,
+  "violations_by_shape_and_path": {
+   "FMEAEntryShape / hasControl": 103,
+   "CaseShape / hasEntry": 7
+  }
+ },
+ "results": [
+  {
+   "severity": "Warning",
+   "shape": "EntryBothControlsShape",
+   "component": "MinCount",
+   "path": "hasDetectionControl",
+   "focus": "http://example.org/fmea/data/entry_ROW_037",
+   "focus_id": "ROW_037",
+   "message": "The entry has no detection control."
+  },
+  {
+   "severity": "Warning",
+   "shape": "EntryBothControlsShape",
+   "component": "MinCount",
+   "path": "hasDetectionControl",
+   "focus": "http://example.org/fmea/data/entry_ROW_089",
+   "focus_id": "ROW_089",
+   "message": "The entry has no detection control."
+  },
+  {
+   "severity": "Warning",
+   "shape": "EntryBothControlsShape",
+   "component": "MinCount",
+   "path": "hasPreventionControl",
+   "focus": "http://example.org/fmea/data/entry_ROW_046",
+   "focus_id": "ROW_046",
+   "message": "The entry has no prevention control."
+  }
+ ]
+}

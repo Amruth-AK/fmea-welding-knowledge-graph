@@ -6,7 +6,7 @@
   D. The filter rule holds, tested independently of reason.py: every kept inferred triple has a subject in our
      namespaces and is neither x rdf:type owl:Thing nor reflexive, and every such inferred triple of the closure
      is kept.
-  E. Entailments that queries rely on are in the saved graph and equal the counts from the CSVs;
+  E. Entailments that queries and the SHACL shapes rely on are in the saved graph and equal the counts from the CSVs;
      the ones that need reasoning are 0 on the asserted graph.
   F. An inconsistent graph (an individual that is both a weld imperfection and an inspection failure) makes
      reason.py exit with 1 and write nothing; an existing saved file stays as it was.

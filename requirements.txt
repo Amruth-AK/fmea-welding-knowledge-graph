@@ -2,4 +2,5 @@ pandas
 openpyxl
 rdflib
 owlrl
+pyshacl
 requests

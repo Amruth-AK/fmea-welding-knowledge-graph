@@ -366,25 +366,25 @@ fmea:severity a owl:DatatypeProperty ;
     rdfs:domain fmea:FMEAEntry ;
     rdfs:range xsd:integer ;
     rdfs:label "severity"@en ;
-    rdfs:comment "Severity (S) of the entry: the highest severity of the effects of its failure mode. Valid range 1 to 10."@en .
+    rdfs:comment "Severity (S) of the entry: the highest severity of the effects of its failure mode. Valid range 1 to 10, checked by SHACL."@en .
 
 fmea:occurrence a owl:DatatypeProperty ;
     rdfs:domain fmea:FMEAEntry ;
     rdfs:range xsd:integer ;
     rdfs:label "occurrence"@en ;
-    rdfs:comment "Occurrence (O) rating of the cause. Valid range 1 to 10."@en .
+    rdfs:comment "Occurrence (O) rating of the cause. Valid range 1 to 10, checked by SHACL."@en .
 
 fmea:detection a owl:DatatypeProperty ;
     rdfs:domain fmea:FMEAEntry ;
     rdfs:range xsd:integer ;
     rdfs:label "detection"@en ;
-    rdfs:comment "Detection (D) rating. Valid range 1 to 10."@en .
+    rdfs:comment "Detection (D) rating. Valid range 1 to 10, checked by SHACL."@en .
 
 fmea:rpn a owl:DatatypeProperty ;
     rdfs:domain fmea:FMEAEntry ;
     rdfs:range xsd:integer ;
     rdfs:label "RPN"@en ;
-    rdfs:comment "Risk priority number as given in the source; it equals severity x occurrence x detection."@en .
+    rdfs:comment "Risk priority number as given in the source. SHACL checks that it equals severity x occurrence x detection."@en .
 
 fmea:failureModeText a owl:DatatypeProperty ;
     rdfs:domain fmea:FMEAEntry ;

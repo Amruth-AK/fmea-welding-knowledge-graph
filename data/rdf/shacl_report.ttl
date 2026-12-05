@@ -1,0 +1,38 @@
+@prefix fmea: <http://example.org/fmea#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a sh:ValidationReport ;
+    sh:conforms false ;
+    sh:result [ a sh:ValidationResult ;
+            sh:focusNode <http://example.org/fmea/data/entry_ROW_037> ;
+            sh:resultMessage "The entry has no detection control." ;
+            sh:resultPath fmea:hasDetectionControl ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb272fc36f1a5a3f85191b6c9557dcea1ddddae457483dd87dc27e46bacf83f7406 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <http://example.org/fmea/data/entry_ROW_046> ;
+            sh:resultMessage "The entry has no prevention control." ;
+            sh:resultPath fmea:hasPreventionControl ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape [ sh:message "The entry has no prevention control." ;
+                    sh:minCount 1 ;
+                    sh:name "prevention control" ;
+                    sh:path fmea:hasPreventionControl ;
+                    sh:severity sh:Warning ] ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <http://example.org/fmea/data/entry_ROW_089> ;
+            sh:resultMessage "The entry has no detection control." ;
+            sh:resultPath fmea:hasDetectionControl ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb272fc36f1a5a3f85191b6c9557dcea1ddddae457483dd87dc27e46bacf83f7406 ] .
+
+_:cb272fc36f1a5a3f85191b6c9557dcea1ddddae457483dd87dc27e46bacf83f7406 sh:message "The entry has no detection control." ;
+    sh:minCount 1 ;
+    sh:name "detection control" ;
+    sh:path fmea:hasDetectionControl ;
+    sh:severity sh:Warning .
+
