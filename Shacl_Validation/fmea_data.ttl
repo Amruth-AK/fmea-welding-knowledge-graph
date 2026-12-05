@@ -1,0 +1,4326 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fd: <http://example.org/fmea/data/> .
+@prefix fmea: <http://example.org/fmea#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+fd:entry_ROW_001 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Uneven strip edges after shearing" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_001 ;
+    fmea:hasDetectionControl fd:control_detection_838126b58e ;
+    fmea:hasEffect fd:effect_EFF_001 ;
+    fmea:hasFailureMode fd:failuremode_Uneven_strip_edges_after_shearing ;
+    fmea:hasPreventionControl fd:control_prevention_d0b753bb69 ;
+    fmea:inProcessStep fd:step_5_Steel_strip_Preperation ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Preparing edges of Steel Strips" ;
+    fmea:rpn 105 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_001" ;
+    prov:wasDerivedFrom fd:source_5_8 .
+
+fd:entry_ROW_002 a fmea:FMEAEntry ;
+    fmea:detection 6 ;
+    fmea:failureModeText "Uneven strip edges after shearing" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_002 ;
+    fmea:hasDetectionControl fd:control_detection_b6eed46705 ;
+    fmea:hasEffect fd:effect_EFF_001 ;
+    fmea:hasFailureMode fd:failuremode_Uneven_strip_edges_after_shearing ;
+    fmea:hasPreventionControl fd:control_prevention_4458d8d182 ;
+    fmea:inProcessStep fd:step_5_Steel_strip_Preperation ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Preparing edges of Steel Strips" ;
+    fmea:rpn 126 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_002" ;
+    prov:wasDerivedFrom fd:source_5_9 .
+
+fd:entry_ROW_003 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Seam misalignment during forming" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_003 ;
+    fmea:hasDetectionControl fd:control_detection_6160f8349f ;
+    fmea:hasEffect fd:effect_EFF_002 ;
+    fmea:hasFailureMode fd:failuremode_Seam_misalignment_during_forming ;
+    fmea:hasPreventionControl fd:control_prevention_5b3bfb4c9e ;
+    fmea:inProcessStep fd:step_5_Steel_strip_forming ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Forming steel strip in cylindrical form with prepared edges" ;
+    fmea:rpn 84 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_003" ;
+    prov:wasDerivedFrom fd:source_5_11 .
+
+fd:entry_ROW_004 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Seam misalignment during forming" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_004 ;
+    fmea:hasDetectionControl fd:control_detection_f9f40d99c4 ;
+    fmea:hasEffect fd:effect_EFF_002 ;
+    fmea:hasFailureMode fd:failuremode_Seam_misalignment_during_forming ;
+    fmea:hasPreventionControl fd:control_prevention_a77297799a ;
+    fmea:inProcessStep fd:step_5_Steel_strip_forming ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Forming steel strip in cylindrical form with prepared edges" ;
+    fmea:rpn 105 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_004" ;
+    prov:wasDerivedFrom fd:source_5_12 .
+
+fd:entry_ROW_005 a fmea:FMEAEntry ;
+    fmea:detection 7 ;
+    fmea:failureModeText "Incomplete Fusion at Weld Seam" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_005 ;
+    fmea:hasDetectionControl fd:control_detection_770cce08b1 ;
+    fmea:hasEffect fd:effect_EFF_003,
+        fd:effect_EFF_004 ;
+    fmea:hasFailureMode fd:failuremode_Incomplete_fusion ;
+    fmea:hasPreventionControl fd:control_prevention_56b7f55c21 ;
+    fmea:inProcessStep fd:step_5_High_Frequency_Electric_Resistance_Welding ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Welding pipe along longitudnal seam" ;
+    fmea:rpn 196 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_005" ;
+    prov:wasDerivedFrom fd:source_5_14 .
+
+fd:entry_ROW_006 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Incomplete Fusion at Weld Seam" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_006 ;
+    fmea:hasDetectionControl fd:control_detection_9d9cf1d03d ;
+    fmea:hasEffect fd:effect_EFF_003,
+        fd:effect_EFF_004 ;
+    fmea:hasFailureMode fd:failuremode_Incomplete_fusion ;
+    fmea:hasPreventionControl fd:control_prevention_506893fc8d ;
+    fmea:inProcessStep fd:step_5_High_Frequency_Electric_Resistance_Welding ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Welding pipe along longitudnal seam" ;
+    fmea:rpn 140 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_006" ;
+    prov:wasDerivedFrom fd:source_5_16 .
+
+fd:entry_ROW_007 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Excessive Burn-Through / Overheating at Seam" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_007 ;
+    fmea:hasDetectionControl fd:control_detection_34b05d540d ;
+    fmea:hasEffect fd:effect_EFF_005 ;
+    fmea:hasFailureMode fd:failuremode_Burn_through ;
+    fmea:hasPreventionControl fd:control_prevention_1f633a9244 ;
+    fmea:inProcessStep fd:step_5_High_Frequency_Electric_Resistance_Welding ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Welding pipe along longitudnal seam" ;
+    fmea:rpn 84 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_007" ;
+    prov:wasDerivedFrom fd:source_5_17 .
+
+fd:entry_ROW_008 a fmea:FMEAEntry ;
+    fmea:detection 6 ;
+    fmea:failureModeText "Excessive Burn-Through / Overheating at Seam" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_008 ;
+    fmea:hasDetectionControl fd:control_detection_6766d2144f ;
+    fmea:hasEffect fd:effect_EFF_005 ;
+    fmea:hasFailureMode fd:failuremode_Burn_through ;
+    fmea:hasPreventionControl fd:control_prevention_9da0bc71da ;
+    fmea:inProcessStep fd:step_5_High_Frequency_Electric_Resistance_Welding ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Welding pipe along longitudnal seam" ;
+    fmea:rpn 168 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_008" ;
+    prov:wasDerivedFrom fd:source_5_18 .
+
+fd:entry_ROW_009 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Incomplete weld bead removal" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_009 ;
+    fmea:hasDetectionControl fd:control_detection_b6a934aab1 ;
+    fmea:hasEffect fd:effect_EFF_006 ;
+    fmea:hasFailureMode fd:failuremode_Incomplete_weld_bead_removal ;
+    fmea:hasPreventionControl fd:control_prevention_bfdc9460a7 ;
+    fmea:inProcessStep fd:step_5_Weld_Seam_Smoothing_De_beading ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Removing excessive bead from workpiece" ;
+    fmea:rpn 105 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_009" ;
+    prov:wasDerivedFrom fd:source_5_20 .
+
+fd:entry_ROW_010 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Incomplete weld bead removal" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_010 ;
+    fmea:hasDetectionControl fd:control_detection_a552edb359 ;
+    fmea:hasEffect fd:effect_EFF_006 ;
+    fmea:hasFailureMode fd:failuremode_Incomplete_weld_bead_removal ;
+    fmea:hasPreventionControl fd:control_prevention_f73b970287 ;
+    fmea:inProcessStep fd:step_5_Weld_Seam_Smoothing_De_beading ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Removing excessive bead from workpiece" ;
+    fmea:rpn 112 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_010" ;
+    prov:wasDerivedFrom fd:source_5_21 .
+
+fd:entry_ROW_011 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Incomplete weld bead removal" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_011 ;
+    fmea:hasDetectionControl fd:control_detection_0a03353225 ;
+    fmea:hasEffect fd:effect_EFF_006 ;
+    fmea:hasFailureMode fd:failuremode_Incomplete_weld_bead_removal ;
+    fmea:hasPreventionControl fd:control_prevention_8d30d73963 ;
+    fmea:inProcessStep fd:step_5_Weld_Seam_Smoothing_De_beading ;
+    fmea:occurrence 6 ;
+    fmea:processFunction "Removing excessive bead from workpiece" ;
+    fmea:rpn 126 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_011" ;
+    prov:wasDerivedFrom fd:source_5_22 .
+
+fd:entry_ROW_012 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Missed detection of weld defect" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_012 ;
+    fmea:hasDetectionControl fd:control_detection_53f8ad0c13 ;
+    fmea:hasEffect fd:effect_EFF_007 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_e5295e0be1 ;
+    fmea:inProcessStep fd:step_5_Weld_Inspection ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "NDT of workpiece to identify defects" ;
+    fmea:rpn 120 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_012" ;
+    prov:wasDerivedFrom fd:source_5_24 .
+
+fd:entry_ROW_013 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Missed detection of weld defect" ;
+    fmea:forCase fd:case_5 ;
+    fmea:hasCause fd:cause_ROW_013 ;
+    fmea:hasDetectionControl fd:control_detection_bc8c7822a1 ;
+    fmea:hasEffect fd:effect_EFF_007 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_aa638c5c13 ;
+    fmea:inProcessStep fd:step_5_Weld_Inspection ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "NDT of workpiece to identify defects" ;
+    fmea:rpn 72 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_013" ;
+    prov:wasDerivedFrom fd:source_5_25 .
+
+fd:entry_ROW_014 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Spot is missed during welding deviating from WPS" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_014 ;
+    fmea:hasDetectionControl fd:control_detection_0fc4c79662 ;
+    fmea:hasEffect fd:effect_EFF_008 ;
+    fmea:hasFailureMode fd:failuremode_Missed_spot_weld ;
+    fmea:hasPreventionControl fd:control_prevention_7bbf2586f6 ;
+    fmea:inProcessStep fd:step_4_Welding_Preperation ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Preparing for welding." ;
+    fmea:rpn 60 ;
+    fmea:severity 5 ;
+    dcterms:identifier "ROW_014" ;
+    prov:wasDerivedFrom fd:source_4_8 .
+
+fd:entry_ROW_015 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Spot  Position not as  per  drawing" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_015 ;
+    fmea:hasDetectionControl fd:control_detection_0fc4c79662 ;
+    fmea:hasEffect fd:effect_EFF_009 ;
+    fmea:hasFailureMode fd:failuremode_Spot_position_deviation ;
+    fmea:hasPreventionControl fd:control_prevention_7bbf2586f6 ;
+    fmea:inProcessStep fd:step_4_Welding_Preperation ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Preparing for welding." ;
+    fmea:rpn 60 ;
+    fmea:severity 5 ;
+    dcterms:identifier "ROW_015" ;
+    prov:wasDerivedFrom fd:source_4_9 .
+
+fd:entry_ROW_016 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Spot burr present in welding seam" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_016 ;
+    fmea:hasDetectionControl fd:control_detection_bc10f6e15a ;
+    fmea:hasEffect fd:effect_EFF_010,
+        fd:effect_EFF_011 ;
+    fmea:hasFailureMode fd:failuremode_Spot_burr ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Welding_Setup ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Ensuring welding and surface quality" ;
+    fmea:rpn 54 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_016" ;
+    prov:wasDerivedFrom fd:source_4_11 .
+
+fd:entry_ROW_017 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Spot burr present in welding seam" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_017 ;
+    fmea:hasDetectionControl fd:control_detection_387881c2d2 ;
+    fmea:hasEffect fd:effect_EFF_010,
+        fd:effect_EFF_011 ;
+    fmea:hasFailureMode fd:failuremode_Spot_burr ;
+    fmea:hasPreventionControl fd:control_prevention_2015302826 ;
+    fmea:inProcessStep fd:step_4_Welding_Setup ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Ensuring welding and surface quality" ;
+    fmea:rpn 81 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_017" ;
+    prov:wasDerivedFrom fd:source_4_12 .
+
+fd:entry_ROW_018 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Spot not round" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_018 ;
+    fmea:hasDetectionControl fd:control_detection_387881c2d2 ;
+    fmea:hasEffect fd:effect_EFF_012 ;
+    fmea:hasFailureMode fd:failuremode_Spot_not_round ;
+    fmea:hasPreventionControl fd:control_prevention_2015302826 ;
+    fmea:inProcessStep fd:step_4_Welding_Setup ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Ensuring welding and surface quality" ;
+    fmea:rpn 45 ;
+    fmea:severity 5 ;
+    dcterms:identifier "ROW_018" ;
+    prov:wasDerivedFrom fd:source_4_14 .
+
+fd:entry_ROW_019 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Spot not round" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_019 ;
+    fmea:hasDetectionControl fd:control_detection_115b8bae65 ;
+    fmea:hasEffect fd:effect_EFF_012 ;
+    fmea:hasFailureMode fd:failuremode_Spot_not_round ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Welding_Setup ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Ensuring welding and surface quality" ;
+    fmea:rpn 80 ;
+    fmea:severity 5 ;
+    dcterms:identifier "ROW_019" ;
+    prov:wasDerivedFrom fd:source_4_15 .
+
+fd:entry_ROW_020 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Weak spot strength in weld seam" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_020 ;
+    fmea:hasDetectionControl fd:control_detection_387881c2d2 ;
+    fmea:hasEffect fd:effect_EFF_013 ;
+    fmea:hasFailureMode fd:failuremode_Insufficient_spot_weld_strength ;
+    fmea:hasPreventionControl fd:control_prevention_2015302826 ;
+    fmea:inProcessStep fd:step_4_Welding_Setup ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Ensuring welding and surface quality" ;
+    fmea:rpn 81 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_020" ;
+    prov:wasDerivedFrom fd:source_4_16 .
+
+fd:entry_ROW_021 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Weak spot strength in weld seam" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_021 ;
+    fmea:hasDetectionControl fd:control_detection_bc10f6e15a ;
+    fmea:hasEffect fd:effect_EFF_013 ;
+    fmea:hasFailureMode fd:failuremode_Insufficient_spot_weld_strength ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Welding_Setup ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Ensuring welding and surface quality" ;
+    fmea:rpn 81 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_021" ;
+    prov:wasDerivedFrom fd:source_4_17 .
+
+fd:entry_ROW_022 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Weak spot strength in weld seam" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_022 ;
+    fmea:hasDetectionControl fd:control_detection_a9b2857f97 ;
+    fmea:hasEffect fd:effect_EFF_014 ;
+    fmea:hasFailureMode fd:failuremode_Insufficient_spot_weld_strength ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Spot_Welding_Execution ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Performing spot welding operation" ;
+    fmea:rpn 108 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_022" ;
+    prov:wasDerivedFrom fd:source_4_19 .
+
+fd:entry_ROW_023 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Weak spot strength in weld seam" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_023 ;
+    fmea:hasDetectionControl fd:control_detection_a9b2857f97 ;
+    fmea:hasEffect fd:effect_EFF_014 ;
+    fmea:hasFailureMode fd:failuremode_Insufficient_spot_weld_strength ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Spot_Welding_Execution ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Performing spot welding operation" ;
+    fmea:rpn 54 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_023" ;
+    prov:wasDerivedFrom fd:source_4_20 .
+
+fd:entry_ROW_024 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Spot penetrated too deep into weld surface" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_024 ;
+    fmea:hasDetectionControl fd:control_detection_a9b2857f97 ;
+    fmea:hasEffect fd:effect_EFF_015 ;
+    fmea:hasFailureMode fd:failuremode_Excessive_spot_penetration ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Spot_Welding_Execution ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Performing spot welding operation" ;
+    fmea:rpn 24 ;
+    fmea:severity 4 ;
+    dcterms:identifier "ROW_024" ;
+    prov:wasDerivedFrom fd:source_4_21 .
+
+fd:entry_ROW_025 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Spot penetrated too deep into weld surface" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_025 ;
+    fmea:hasDetectionControl fd:control_detection_a9b2857f97 ;
+    fmea:hasEffect fd:effect_EFF_015 ;
+    fmea:hasFailureMode fd:failuremode_Excessive_spot_penetration ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Spot_Welding_Execution ;
+    fmea:occurrence 6 ;
+    fmea:processFunction "Performing spot welding operation" ;
+    fmea:rpn 96 ;
+    fmea:severity 4 ;
+    dcterms:identifier "ROW_025" ;
+    prov:wasDerivedFrom fd:source_4_22 .
+
+fd:entry_ROW_026 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Spot penetrated too deep into weld surface" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_026 ;
+    fmea:hasDetectionControl fd:control_detection_387881c2d2 ;
+    fmea:hasEffect fd:effect_EFF_015 ;
+    fmea:hasFailureMode fd:failuremode_Excessive_spot_penetration ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Spot_Welding_Execution ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Performing spot welding operation" ;
+    fmea:rpn 80 ;
+    fmea:severity 4 ;
+    dcterms:identifier "ROW_026" ;
+    prov:wasDerivedFrom fd:source_4_23 .
+
+fd:entry_ROW_027 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Burnt spot into the workpiece" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_027 ;
+    fmea:hasDetectionControl fd:control_detection_a9b2857f97 ;
+    fmea:hasEffect fd:effect_EFF_016 ;
+    fmea:hasFailureMode fd:failuremode_Burn_through ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Spot_Welding_Execution ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Performing spot welding operation" ;
+    fmea:rpn 48 ;
+    fmea:severity 4 ;
+    dcterms:identifier "ROW_027" ;
+    prov:wasDerivedFrom fd:source_4_24 .
+
+fd:entry_ROW_028 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Burnt spot into the workpiece" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_028 ;
+    fmea:hasDetectionControl fd:control_detection_a9b2857f97 ;
+    fmea:hasEffect fd:effect_EFF_016 ;
+    fmea:hasFailureMode fd:failuremode_Burn_through ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Spot_Welding_Execution ;
+    fmea:occurrence 6 ;
+    fmea:processFunction "Performing spot welding operation" ;
+    fmea:rpn 96 ;
+    fmea:severity 4 ;
+    dcterms:identifier "ROW_028" ;
+    prov:wasDerivedFrom fd:source_4_25 .
+
+fd:entry_ROW_029 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Burnt spot into the workpiece" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_029 ;
+    fmea:hasDetectionControl fd:control_detection_a9b2857f97 ;
+    fmea:hasEffect fd:effect_EFF_016 ;
+    fmea:hasFailureMode fd:failuremode_Burn_through ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Spot_Welding_Execution ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Performing spot welding operation" ;
+    fmea:rpn 24 ;
+    fmea:severity 4 ;
+    dcterms:identifier "ROW_029" ;
+    prov:wasDerivedFrom fd:source_4_26 .
+
+fd:entry_ROW_030 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Spot burr present in welding seam" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_030 ;
+    fmea:hasDetectionControl fd:control_detection_a9b2857f97 ;
+    fmea:hasEffect fd:effect_EFF_017,
+        fd:effect_EFF_018 ;
+    fmea:hasFailureMode fd:failuremode_Spot_burr ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Spot_Welding_Execution ;
+    fmea:occurrence 6 ;
+    fmea:processFunction "Performing spot welding operation" ;
+    fmea:rpn 216 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_030" ;
+    prov:wasDerivedFrom fd:source_4_27 .
+
+fd:entry_ROW_031 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Spot burr present in welding seam" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_031 ;
+    fmea:hasDetectionControl fd:control_detection_a9b2857f97 ;
+    fmea:hasEffect fd:effect_EFF_017,
+        fd:effect_EFF_018 ;
+    fmea:hasFailureMode fd:failuremode_Spot_burr ;
+    fmea:hasPreventionControl fd:control_prevention_ba1966ecdf ;
+    fmea:inProcessStep fd:step_4_Spot_Welding_Execution ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Performing spot welding operation" ;
+    fmea:rpn 108 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_031" ;
+    prov:wasDerivedFrom fd:source_4_28 .
+
+fd:entry_ROW_032 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Undetected Defects" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_032 ;
+    fmea:hasDetectionControl fd:control_detection_1468fcdbb1 ;
+    fmea:hasEffect fd:effect_EFF_019 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_99a1383f5b ;
+    fmea:inProcessStep fd:step_4_Post_Weld_Inspection ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Performing non destructive testing on welded area" ;
+    fmea:rpn 72 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_032" ;
+    prov:wasDerivedFrom fd:source_4_31 .
+
+fd:entry_ROW_033 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Undetected Defects" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_033 ;
+    fmea:hasDetectionControl fd:control_detection_737bbbc3ef ;
+    fmea:hasEffect fd:effect_EFF_019 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_ee2b24b601 ;
+    fmea:inProcessStep fd:step_4_Post_Weld_Inspection ;
+    fmea:occurrence 2 ;
+    fmea:processFunction "Performing non destructive testing on welded area" ;
+    fmea:rpn 48 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_033" ;
+    prov:wasDerivedFrom fd:source_4_32 .
+
+fd:entry_ROW_034 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Misaligned electrode tips" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_034 ;
+    fmea:hasDetectionControl fd:control_detection_c6ae9d5596 ;
+    fmea:hasEffect fd:effect_EFF_020,
+        fd:effect_EFF_021 ;
+    fmea:hasFailureMode fd:failuremode_Electrode_tip_misalignment ;
+    fmea:hasPreventionControl fd:control_prevention_cb81a5526a ;
+    fmea:inProcessStep fd:step_4_Maintenance_and_Quality_Feedback ;
+    fmea:occurrence 2 ;
+    fmea:processFunction "Maintenance and process monitoring for continous improvement" ;
+    fmea:rpn 40 ;
+    fmea:severity 5 ;
+    dcterms:identifier "ROW_034" ;
+    prov:wasDerivedFrom fd:source_4_34 .
+
+fd:entry_ROW_035 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Prevents Analysis of Process deviations" ;
+    fmea:forCase fd:case_4 ;
+    fmea:hasCause fd:cause_ROW_035 ;
+    fmea:hasDetectionControl fd:control_detection_759694809c ;
+    fmea:hasEffect fd:effect_EFF_022,
+        fd:effect_EFF_023 ;
+    fmea:hasFailureMode fd:failuremode_Process_deviations_cannot_be_analysed ;
+    fmea:hasPreventionControl fd:control_prevention_6a714d6f46 ;
+    fmea:inProcessStep fd:step_4_Maintenance_and_Quality_Feedback ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Maintenance and process monitoring for continous improvement" ;
+    fmea:rpn 108 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_035" ;
+    prov:wasDerivedFrom fd:source_4_36 .
+
+fd:entry_ROW_036 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Misalignment of workpiece joint" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_036 ;
+    fmea:hasDetectionControl fd:control_detection_2929342bfa ;
+    fmea:hasEffect fd:effect_EFF_024 ;
+    fmea:hasFailureMode fd:failuremode_Workpiece_joint_misalignment ;
+    fmea:hasPreventionControl fd:control_prevention_99a1383f5b ;
+    fmea:inProcessStep fd:step_2_Workstation_setup ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Setting up the workpiece and welding equipment" ;
+    fmea:rpn 72 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_036" ;
+    prov:wasDerivedFrom fd:source_2_8 .
+
+fd:entry_ROW_037 a fmea:FMEAEntry ;
+    fmea:detection 7 ;
+    fmea:failureModeText "Contamination of shielding gas" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_037 ;
+    fmea:hasEffect fd:effect_EFF_025 ;
+    fmea:hasFailureMode fd:failuremode_Contaminated_shielding_gas ;
+    fmea:hasPreventionControl fd:control_prevention_9c3672279f ;
+    fmea:inProcessStep fd:step_2_Workstation_setup ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Setting up the workpiece and welding equipment" ;
+    fmea:rpn 126 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_037" ;
+    prov:wasDerivedFrom fd:source_2_9 .
+
+fd:entry_ROW_038 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Movement of workpiece during welding" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_038 ;
+    fmea:hasDetectionControl fd:control_detection_2929342bfa ;
+    fmea:hasEffect fd:effect_EFF_026 ;
+    fmea:hasFailureMode fd:failuremode_Workpiece_movement_during_welding ;
+    fmea:hasPreventionControl fd:control_prevention_c831ba72b2 ;
+    fmea:inProcessStep fd:step_2_Workstation_setup ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Setting up the workpiece and welding equipment" ;
+    fmea:rpn 48 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_038" ;
+    prov:wasDerivedFrom fd:source_2_10 .
+
+fd:entry_ROW_039 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Poor shielding during the MIG welding" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_039 ;
+    fmea:hasDetectionControl fd:control_detection_e660584552 ;
+    fmea:hasEffect fd:effect_EFF_027 ;
+    fmea:hasFailureMode fd:failuremode_Inadequate_shielding_gas_coverage ;
+    fmea:hasPreventionControl fd:control_prevention_ccd53efbc3 ;
+    fmea:inProcessStep fd:step_2_Preperation ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Preparing the equipments for Welding Operation" ;
+    fmea:rpn 105 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_039" ;
+    prov:wasDerivedFrom fd:source_2_12 .
+
+fd:entry_ROW_040 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Poor Electrode Preperation" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_040 ;
+    fmea:hasDetectionControl fd:control_detection_90f9b69fcb ;
+    fmea:hasEffect fd:effect_EFF_028 ;
+    fmea:hasFailureMode fd:failuremode_Poor_electrode_preparation ;
+    fmea:hasPreventionControl fd:control_prevention_df2ac9c0b6 ;
+    fmea:inProcessStep fd:step_2_Preperation ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Preparing the equipments for Welding Operation" ;
+    fmea:rpn 72 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_040" ;
+    prov:wasDerivedFrom fd:source_2_13 .
+
+fd:entry_ROW_041 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Instable Wire Feed during welding" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_041 ;
+    fmea:hasDetectionControl fd:control_detection_90f9b69fcb ;
+    fmea:hasEffect fd:effect_EFF_029 ;
+    fmea:hasFailureMode fd:failuremode_Unstable_wire_feed ;
+    fmea:hasPreventionControl fd:control_prevention_5b30e2c5ec ;
+    fmea:inProcessStep fd:step_2_Preperation ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Preparing the equipments for Welding Operation" ;
+    fmea:rpn 56 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_041" ;
+    prov:wasDerivedFrom fd:source_2_14 .
+
+fd:entry_ROW_042 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Metal Electrode Misalignment" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_042 ;
+    fmea:hasDetectionControl fd:control_detection_90f9b69fcb ;
+    fmea:hasEffect fd:effect_EFF_030 ;
+    fmea:hasFailureMode fd:failuremode_Welding_electrode_misalignment ;
+    fmea:hasPreventionControl fd:control_prevention_df2ac9c0b6 ;
+    fmea:inProcessStep fd:step_2_Preperation ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Preparing the equipments for Welding Operation" ;
+    fmea:rpn 96 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_042" ;
+    prov:wasDerivedFrom fd:source_2_15 .
+
+fd:entry_ROW_043 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Excess heat transfer to workpiece" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_043 ;
+    fmea:hasDetectionControl fd:control_detection_90f9b69fcb ;
+    fmea:hasEffect fd:effect_EFF_031 ;
+    fmea:hasFailureMode fd:failuremode_Excessive_heat_input_to_workpiece ;
+    fmea:hasPreventionControl fd:control_prevention_cd9c0e1d36 ;
+    fmea:inProcessStep fd:step_2_Preperation ;
+    fmea:occurrence 6 ;
+    fmea:processFunction "Preparing the equipments for Welding Operation" ;
+    fmea:rpn 96 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_043" ;
+    prov:wasDerivedFrom fd:source_2_16 .
+
+fd:entry_ROW_044 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Lack of Fusion of workpiece to filler material" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_044 ;
+    fmea:hasDetectionControl fd:control_detection_90f9b69fcb ;
+    fmea:hasEffect fd:effect_EFF_032 ;
+    fmea:hasFailureMode fd:failuremode_Incomplete_fusion ;
+    fmea:hasPreventionControl fd:control_prevention_1d7bc105ea ;
+    fmea:inProcessStep fd:step_2_Welding ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Performing the welding operation" ;
+    fmea:rpn 48 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_044" ;
+    prov:wasDerivedFrom fd:source_2_18 .
+
+fd:entry_ROW_045 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Offcentre electrode to the joint gap" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_045 ;
+    fmea:hasDetectionControl fd:control_detection_90f9b69fcb ;
+    fmea:hasEffect fd:effect_EFF_033 ;
+    fmea:hasFailureMode fd:failuremode_Welding_electrode_misalignment ;
+    fmea:hasPreventionControl fd:control_prevention_8407c3000c ;
+    fmea:inProcessStep fd:step_2_Welding ;
+    fmea:occurrence 2 ;
+    fmea:processFunction "Performing the welding operation" ;
+    fmea:rpn 80 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_045" ;
+    prov:wasDerivedFrom fd:source_2_19 .
+
+fd:entry_ROW_046 a fmea:FMEAEntry ;
+    fmea:detection 6 ;
+    fmea:failureModeText "Improper shielding gas flow during welding" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_046 ;
+    fmea:hasDetectionControl fd:control_detection_59ec785cff ;
+    fmea:hasEffect fd:effect_EFF_034 ;
+    fmea:hasFailureMode fd:failuremode_Inadequate_shielding_gas_coverage ;
+    fmea:inProcessStep fd:step_2_Welding ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Performing the welding operation" ;
+    fmea:rpn 126 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_046" ;
+    prov:wasDerivedFrom fd:source_2_20 .
+
+fd:entry_ROW_047 a fmea:FMEAEntry ;
+    fmea:detection 1 ;
+    fmea:failureModeText "Inconsistent thickness of weld bead throughout the welding gap" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_047 ;
+    fmea:hasDetectionControl fd:control_detection_83d8d3941e ;
+    fmea:hasEffect fd:effect_EFF_035 ;
+    fmea:hasFailureMode fd:failuremode_Weld_bead_profile_deviation ;
+    fmea:hasPreventionControl fd:control_prevention_ee2b24b601 ;
+    fmea:inProcessStep fd:step_2_Welding ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Performing the welding operation" ;
+    fmea:rpn 18 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_047" ;
+    prov:wasDerivedFrom fd:source_2_21 .
+
+fd:entry_ROW_048 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Poor finish of weld surface on the workpiece" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_048 ;
+    fmea:hasDetectionControl fd:control_detection_83d8d3941e ;
+    fmea:hasEffect fd:effect_EFF_036 ;
+    fmea:hasFailureMode fd:failuremode_Irregular_weld_surface ;
+    fmea:hasPreventionControl fd:control_prevention_ee2b24b601 ;
+    fmea:inProcessStep fd:step_2_Post_weld_Processing ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Post-welding processing" ;
+    fmea:rpn 75 ;
+    fmea:severity 3 ;
+    dcterms:identifier "ROW_048" ;
+    prov:wasDerivedFrom fd:source_2_23 .
+
+fd:entry_ROW_049 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Improper cooling of workpiece" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_049 ;
+    fmea:hasDetectionControl fd:control_detection_1468fcdbb1 ;
+    fmea:hasEffect fd:effect_EFF_037 ;
+    fmea:hasFailureMode fd:failuremode_Improper_cooling_of_workpiece ;
+    fmea:hasPreventionControl fd:control_prevention_99a1383f5b ;
+    fmea:inProcessStep fd:step_2_Post_weld_Processing ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Post-welding processing" ;
+    fmea:rpn 36 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_049" ;
+    prov:wasDerivedFrom fd:source_2_24 .
+
+fd:entry_ROW_050 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Undected defects" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_050 ;
+    fmea:hasDetectionControl fd:control_detection_737bbbc3ef ;
+    fmea:hasEffect fd:effect_EFF_038 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_ee2b24b601 ;
+    fmea:inProcessStep fd:step_2_Inspection ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Quality Assuranceof the workpiece" ;
+    fmea:rpn 90 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_050" ;
+    prov:wasDerivedFrom fd:source_2_26 .
+
+fd:entry_ROW_051 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Undected defects" ;
+    fmea:forCase fd:case_2 ;
+    fmea:hasCause fd:cause_ROW_051 ;
+    fmea:hasDetectionControl fd:control_detection_1468fcdbb1 ;
+    fmea:hasEffect fd:effect_EFF_038 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_99a1383f5b ;
+    fmea:inProcessStep fd:step_2_Inspection ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Quality Assuranceof the workpiece" ;
+    fmea:rpn 90 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_051" ;
+    prov:wasDerivedFrom fd:source_2_27 .
+
+fd:entry_ROW_052 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Incorrect Dimension of Gap of the workpiece" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_052 ;
+    fmea:hasDetectionControl fd:control_detection_4e1f656b5a ;
+    fmea:hasEffect fd:effect_EFF_039 ;
+    fmea:hasFailureMode fd:failuremode_Incorrect_joint_gap_dimension ;
+    fmea:hasPreventionControl fd:control_prevention_f41962eaa9 ;
+    fmea:inProcessStep fd:step_3_Joint_preperation ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Using Jigs and fixtures to position the beam." ;
+    fmea:rpn 72 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_052" ;
+    prov:wasDerivedFrom fd:source_3_8 .
+
+fd:entry_ROW_053 a fmea:FMEAEntry ;
+    fmea:detection 6 ;
+    fmea:failureModeText "Incorrect Dimension of Gap of the workpiece" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_053 ;
+    fmea:hasDetectionControl fd:control_detection_14c7ea9203 ;
+    fmea:hasEffect fd:effect_EFF_040 ;
+    fmea:hasFailureMode fd:failuremode_Incorrect_joint_gap_dimension ;
+    fmea:hasPreventionControl fd:control_prevention_3d41d3244a ;
+    fmea:inProcessStep fd:step_3_Joint_preperation ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Executing grinding or cutting operation with operation of available tools" ;
+    fmea:rpn 144 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_053" ;
+    prov:wasDerivedFrom fd:source_3_9 .
+
+fd:entry_ROW_054 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Weld bead is deviated from desired bead profile" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_054 ;
+    fmea:hasDetectionControl fd:control_detection_66b6cede1c ;
+    fmea:hasEffect fd:effect_EFF_041,
+        fd:effect_EFF_042 ;
+    fmea:hasFailureMode fd:failuremode_Weld_bead_profile_deviation ;
+    fmea:hasPreventionControl fd:control_prevention_3d099b0327 ;
+    fmea:inProcessStep fd:step_3_Robotic_seam_welding ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Automated welding of Aluminium sheets" ;
+    fmea:rpn 140 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_054" ;
+    prov:wasDerivedFrom fd:source_3_11 .
+
+fd:entry_ROW_055 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Weld bead is deviated from desired bead profile" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_055 ;
+    fmea:hasDetectionControl fd:control_detection_2711286a49 ;
+    fmea:hasEffect fd:effect_EFF_041,
+        fd:effect_EFF_042 ;
+    fmea:hasFailureMode fd:failuremode_Weld_bead_profile_deviation ;
+    fmea:hasPreventionControl fd:control_prevention_f56daf6696 ;
+    fmea:inProcessStep fd:step_3_Robotic_seam_welding ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Automated welding of Aluminium sheets" ;
+    fmea:rpn 112 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_055" ;
+    prov:wasDerivedFrom fd:source_3_12 .
+
+fd:entry_ROW_056 a fmea:FMEAEntry ;
+    fmea:detection 7 ;
+    fmea:failureModeText "Incomplete fusion of workpiece to the filler material" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_056 ;
+    fmea:hasDetectionControl fd:control_detection_f44eb8084d ;
+    fmea:hasEffect fd:effect_EFF_043,
+        fd:effect_EFF_044 ;
+    fmea:hasFailureMode fd:failuremode_Incomplete_fusion ;
+    fmea:hasPreventionControl fd:control_prevention_888317ee3a ;
+    fmea:inProcessStep fd:step_3_Robotic_seam_welding ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Automated welding of Aluminium sheets" ;
+    fmea:rpn 245 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_056" ;
+    prov:wasDerivedFrom fd:source_3_13 .
+
+fd:entry_ROW_057 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Accepted defects due to incomplete/inaccurate NDT inspection" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_057 ;
+    fmea:hasDetectionControl fd:control_detection_3b1beb1e9c ;
+    fmea:hasEffect fd:effect_EFF_045 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_1a1dff7dc3 ;
+    fmea:inProcessStep fd:step_3_Inspection_for_errors ;
+    fmea:occurrence 6 ;
+    fmea:processFunction "Interpret NDT equipment readings to detect flaws and label welds as defective or accepted" ;
+    fmea:rpn 180 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_057" ;
+    prov:wasDerivedFrom fd:source_3_16 .
+
+fd:entry_ROW_058 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Accepted defects due to incomplete/inaccurate NDT inspection" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_058 ;
+    fmea:hasDetectionControl fd:control_detection_1bd7b6ef71 ;
+    fmea:hasEffect fd:effect_EFF_045 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_f99031e3ae ;
+    fmea:inProcessStep fd:step_3_Inspection_for_errors ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Interpret NDT equipment readings to detect flaws and label welds as defective or accepted" ;
+    fmea:rpn 120 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_058" ;
+    prov:wasDerivedFrom fd:source_3_17 .
+
+fd:entry_ROW_059 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Incorrect path trajectory of the welding torch" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_059 ;
+    fmea:hasDetectionControl fd:control_detection_a474c9bd00 ;
+    fmea:hasEffect fd:effect_EFF_046,
+        fd:effect_EFF_047 ;
+    fmea:hasFailureMode fd:failuremode_Incorrect_torch_path_trajectory ;
+    fmea:hasPreventionControl fd:control_prevention_445d4e38fb ;
+    fmea:inProcessStep fd:step_3_Path_correction_improvement ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Path correction, teaching by demonstration" ;
+    fmea:rpn 140 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_059" ;
+    prov:wasDerivedFrom fd:source_3_19 .
+
+fd:entry_ROW_060 a fmea:FMEAEntry ;
+    fmea:detection 6 ;
+    fmea:failureModeText "Incorrect path trajectory of the welding torch" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_060 ;
+    fmea:hasDetectionControl fd:control_detection_7d2527d8f6 ;
+    fmea:hasEffect fd:effect_EFF_046,
+        fd:effect_EFF_047 ;
+    fmea:hasFailureMode fd:failuremode_Incorrect_torch_path_trajectory ;
+    fmea:hasPreventionControl fd:control_prevention_bee69be0ec ;
+    fmea:inProcessStep fd:step_3_Path_correction_improvement ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Path correction, teaching by demonstration" ;
+    fmea:rpn 168 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_060" ;
+    prov:wasDerivedFrom fd:source_3_21 .
+
+fd:entry_ROW_061 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Incorrect path trajectory of the welding torch" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_061 ;
+    fmea:hasDetectionControl fd:control_detection_ed06b45581 ;
+    fmea:hasEffect fd:effect_EFF_046,
+        fd:effect_EFF_047 ;
+    fmea:hasFailureMode fd:failuremode_Incorrect_torch_path_trajectory ;
+    fmea:hasPreventionControl fd:control_prevention_32dee21516 ;
+    fmea:inProcessStep fd:step_3_Path_correction_improvement ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Path correction, teaching by demonstration" ;
+    fmea:rpn 140 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_061" ;
+    prov:wasDerivedFrom fd:source_3_22 .
+
+fd:entry_ROW_062 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Incorrect path trajectory of the welding torch" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_062 ;
+    fmea:hasDetectionControl fd:control_detection_3889c25330 ;
+    fmea:hasEffect fd:effect_EFF_046,
+        fd:effect_EFF_047 ;
+    fmea:hasFailureMode fd:failuremode_Incorrect_torch_path_trajectory ;
+    fmea:hasPreventionControl fd:control_prevention_482bc1c149 ;
+    fmea:inProcessStep fd:step_3_Path_correction_improvement ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Path correction, teaching by demonstration" ;
+    fmea:rpn 112 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_062" ;
+    prov:wasDerivedFrom fd:source_3_23 .
+
+fd:entry_ROW_063 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Weld bead is deviated from desired bead profile" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_063 ;
+    fmea:hasDetectionControl fd:control_detection_7794b857c5 ;
+    fmea:hasEffect fd:effect_EFF_048 ;
+    fmea:hasFailureMode fd:failuremode_Weld_bead_profile_deviation ;
+    fmea:hasPreventionControl fd:control_prevention_4c6ed92ee6 ;
+    fmea:inProcessStep fd:step_3_Rework ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Partially automated welding and material removal" ;
+    fmea:rpn 96 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_063" ;
+    prov:wasDerivedFrom fd:source_3_25 .
+
+fd:entry_ROW_064 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Weld bead is deviated from desired bead profile" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_064 ;
+    fmea:hasDetectionControl fd:control_detection_062a2a0010 ;
+    fmea:hasEffect fd:effect_EFF_048 ;
+    fmea:hasFailureMode fd:failuremode_Weld_bead_profile_deviation ;
+    fmea:hasPreventionControl fd:control_prevention_f5a78d195d ;
+    fmea:inProcessStep fd:step_3_Rework ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Partially automated welding and material removal" ;
+    fmea:rpn 72 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_064" ;
+    prov:wasDerivedFrom fd:source_3_26 .
+
+fd:entry_ROW_065 a fmea:FMEAEntry ;
+    fmea:detection 6 ;
+    fmea:failureModeText "Weld bead is deviated from desired bead profile" ;
+    fmea:forCase fd:case_3 ;
+    fmea:hasCause fd:cause_ROW_065 ;
+    fmea:hasDetectionControl fd:control_detection_e7ef4b6808 ;
+    fmea:hasEffect fd:effect_EFF_048 ;
+    fmea:hasFailureMode fd:failuremode_Weld_bead_profile_deviation ;
+    fmea:hasPreventionControl fd:control_prevention_1d7a863562 ;
+    fmea:inProcessStep fd:step_3_Rework ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Partially automated welding and material removal" ;
+    fmea:rpn 144 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_065" ;
+    prov:wasDerivedFrom fd:source_3_27 .
+
+fd:entry_ROW_066 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Residual contamination on the workpiece area" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_066 ;
+    fmea:hasDetectionControl fd:control_detection_34070b818e ;
+    fmea:hasEffect fd:effect_EFF_049 ;
+    fmea:hasFailureMode fd:failuremode_Workpiece_surface_contamination ;
+    fmea:hasPreventionControl fd:control_prevention_860e918579 ;
+    fmea:inProcessStep fd:step_1_Welding_Preperation ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Prepare the equipment and joint surfaces for welding" ;
+    fmea:rpn 63 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_066" ;
+    prov:wasDerivedFrom fd:source_1_8 .
+
+fd:entry_ROW_067 a fmea:FMEAEntry ;
+    fmea:detection 6 ;
+    fmea:failureModeText "Contaminated Shielding Gas" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_067 ;
+    fmea:hasDetectionControl fd:control_detection_8cc24198dd ;
+    fmea:hasEffect fd:effect_EFF_050 ;
+    fmea:hasFailureMode fd:failuremode_Contaminated_shielding_gas ;
+    fmea:hasPreventionControl fd:control_prevention_22b076e5fa ;
+    fmea:inProcessStep fd:step_1_Welding_Preperation ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Prepare the equipment and joint surfaces for welding" ;
+    fmea:rpn 126 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_067" ;
+    prov:wasDerivedFrom fd:source_1_9 .
+
+fd:entry_ROW_068 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Wrong Filler Alloy" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_068 ;
+    fmea:hasDetectionControl fd:control_detection_495f3fb9d9 ;
+    fmea:hasEffect fd:effect_EFF_051 ;
+    fmea:hasFailureMode fd:failuremode_Wrong_filler_alloy ;
+    fmea:hasPreventionControl fd:control_prevention_a5f3831c4e ;
+    fmea:inProcessStep fd:step_1_Welding_Preperation ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Prepare the equipment and joint surfaces for welding" ;
+    fmea:rpn 120 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_068" ;
+    prov:wasDerivedFrom fd:source_1_10 .
+
+fd:entry_ROW_069 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Wrong Filler Alloy" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_069 ;
+    fmea:hasDetectionControl fd:control_detection_495f3fb9d9 ;
+    fmea:hasEffect fd:effect_EFF_051 ;
+    fmea:hasFailureMode fd:failuremode_Wrong_filler_alloy ;
+    fmea:hasPreventionControl fd:control_prevention_a5f3831c4e ;
+    fmea:inProcessStep fd:step_1_Welding_Preperation ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Prepare the equipment and joint surfaces for welding" ;
+    fmea:rpn 120 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_069" ;
+    prov:wasDerivedFrom fd:source_1_11 .
+
+fd:entry_ROW_070 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Misalignment of workpiece joints during welding" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_070 ;
+    fmea:hasDetectionControl fd:control_detection_731fbffdee ;
+    fmea:hasEffect fd:effect_EFF_052 ;
+    fmea:hasFailureMode fd:failuremode_Workpiece_joint_misalignment ;
+    fmea:hasPreventionControl fd:control_prevention_44e0516c5f ;
+    fmea:inProcessStep fd:step_1_Welding_Setup ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Workpiece Fixture and Equipment setup" ;
+    fmea:rpn 90 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_070" ;
+    prov:wasDerivedFrom fd:source_1_13 .
+
+fd:entry_ROW_071 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Incomplete material fusion in weld joints" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_071 ;
+    fmea:hasDetectionControl fd:control_detection_d85131012e ;
+    fmea:hasEffect fd:effect_EFF_053 ;
+    fmea:hasFailureMode fd:failuremode_Incomplete_fusion ;
+    fmea:hasPreventionControl fd:control_prevention_ae85e82d48 ;
+    fmea:inProcessStep fd:step_1_Welding_Setup ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Workpiece Fixture and Equipment setup" ;
+    fmea:rpn 54 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_071" ;
+    prov:wasDerivedFrom fd:source_1_14 .
+
+fd:entry_ROW_072 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Incomplete material fusion in weld joints" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_072 ;
+    fmea:hasDetectionControl fd:control_detection_eb65b4226c ;
+    fmea:hasEffect fd:effect_EFF_054 ;
+    fmea:hasFailureMode fd:failuremode_Incomplete_fusion ;
+    fmea:hasPreventionControl fd:control_prevention_d2fc654d68 ;
+    fmea:inProcessStep fd:step_1_Welding_Execution ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Performing welding operation on workpiece" ;
+    fmea:rpn 90 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_072" ;
+    prov:wasDerivedFrom fd:source_1_16 .
+
+fd:entry_ROW_073 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Incomplete material fusion in weld joints" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_073 ;
+    fmea:hasDetectionControl fd:control_detection_a0d2730f27 ;
+    fmea:hasEffect fd:effect_EFF_054 ;
+    fmea:hasFailureMode fd:failuremode_Incomplete_fusion ;
+    fmea:hasPreventionControl fd:control_prevention_4c11bc63f5 ;
+    fmea:inProcessStep fd:step_1_Welding_Execution ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Performing welding operation on workpiece" ;
+    fmea:rpn 120 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_073" ;
+    prov:wasDerivedFrom fd:source_1_17 .
+
+fd:entry_ROW_074 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Incomplete material fusion in weld joints" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_074 ;
+    fmea:hasDetectionControl fd:control_detection_4a1ff2f069 ;
+    fmea:hasEffect fd:effect_EFF_054 ;
+    fmea:hasFailureMode fd:failuremode_Incomplete_fusion ;
+    fmea:hasPreventionControl fd:control_prevention_0652126262 ;
+    fmea:inProcessStep fd:step_1_Welding_Execution ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Performing welding operation on workpiece" ;
+    fmea:rpn 36 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_074" ;
+    prov:wasDerivedFrom fd:source_1_18 .
+
+fd:entry_ROW_075 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Increased Heat transfer to workpiece" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_075 ;
+    fmea:hasDetectionControl fd:control_detection_eb65b4226c ;
+    fmea:hasEffect fd:effect_EFF_055 ;
+    fmea:hasFailureMode fd:failuremode_Excessive_heat_input_to_workpiece ;
+    fmea:hasPreventionControl fd:control_prevention_d2fc654d68 ;
+    fmea:inProcessStep fd:step_1_Welding_Execution ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Performing welding operation on workpiece" ;
+    fmea:rpn 120 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_075" ;
+    prov:wasDerivedFrom fd:source_1_19 .
+
+fd:entry_ROW_076 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Increased Heat transfer to workpiece" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_076 ;
+    fmea:hasDetectionControl fd:control_detection_a0d2730f27 ;
+    fmea:hasEffect fd:effect_EFF_055 ;
+    fmea:hasFailureMode fd:failuremode_Excessive_heat_input_to_workpiece ;
+    fmea:hasPreventionControl fd:control_prevention_4c11bc63f5 ;
+    fmea:inProcessStep fd:step_1_Welding_Execution ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Performing welding operation on workpiece" ;
+    fmea:rpn 160 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_076" ;
+    prov:wasDerivedFrom fd:source_1_20 .
+
+fd:entry_ROW_077 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Improper heat treatment of weld joints" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_077 ;
+    fmea:hasDetectionControl fd:control_detection_03e2509ca5 ;
+    fmea:hasEffect fd:effect_EFF_056 ;
+    fmea:hasFailureMode fd:failuremode_Improper_post_weld_heat_treatment ;
+    fmea:hasPreventionControl fd:control_prevention_3f6e06afdd ;
+    fmea:inProcessStep fd:step_1_Postweld_Treatment ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Post weld work piece treatment" ;
+    fmea:rpn 160 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_077" ;
+    prov:wasDerivedFrom fd:source_1_22 .
+
+fd:entry_ROW_078 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Excessive rework of weld joints" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_078 ;
+    fmea:hasDetectionControl fd:control_detection_70ba5cf878 ;
+    fmea:hasEffect fd:effect_EFF_057 ;
+    fmea:hasFailureMode fd:failuremode_Excessive_rework ;
+    fmea:hasPreventionControl fd:control_prevention_5df56e2289 ;
+    fmea:inProcessStep fd:step_1_Postweld_Treatment ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Post weld work piece treatment" ;
+    fmea:rpn 120 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_078" ;
+    prov:wasDerivedFrom fd:source_1_23 .
+
+fd:entry_ROW_079 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Defect present in weld joints overlooked" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_079 ;
+    fmea:hasDetectionControl fd:control_detection_4e922ee453 ;
+    fmea:hasEffect fd:effect_EFF_058,
+        fd:effect_EFF_059,
+        fd:effect_EFF_060 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_05cd0d4a63 ;
+    fmea:inProcessStep fd:step_1_Postweld_Inspection ;
+    fmea:occurrence 2 ;
+    fmea:processFunction "Verifying Weld Quality" ;
+    fmea:rpn 32 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_079" ;
+    prov:wasDerivedFrom fd:source_1_25 .
+
+fd:entry_ROW_080 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Defect present in weld joints overlooked" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_080 ;
+    fmea:hasDetectionControl fd:control_detection_e289de4377 ;
+    fmea:hasEffect fd:effect_EFF_058,
+        fd:effect_EFF_059,
+        fd:effect_EFF_060 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_f78046bd3e ;
+    fmea:inProcessStep fd:step_1_Postweld_Inspection ;
+    fmea:occurrence 6 ;
+    fmea:processFunction "Verifying Weld Quality" ;
+    fmea:rpn 144 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_080" ;
+    prov:wasDerivedFrom fd:source_1_26 .
+
+fd:entry_ROW_081 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Defect present in weld joints overlooked" ;
+    fmea:forCase fd:case_1 ;
+    fmea:hasCause fd:cause_ROW_081 ;
+    fmea:hasDetectionControl fd:control_detection_c28f9a51d7 ;
+    fmea:hasEffect fd:effect_EFF_058,
+        fd:effect_EFF_059,
+        fd:effect_EFF_060 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_3d239e93cc ;
+    fmea:inProcessStep fd:step_1_Postweld_Inspection ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Verifying Weld Quality" ;
+    fmea:rpn 64 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_081" ;
+    prov:wasDerivedFrom fd:source_1_28 .
+
+fd:entry_ROW_082 a fmea:FMEAEntry ;
+    fmea:detection 2 ;
+    fmea:failureModeText "Probable instablity of the workpiece during the welding" ;
+    fmea:forCase fd:case_6 ;
+    fmea:hasCause fd:cause_ROW_082 ;
+    fmea:hasDetectionControl fd:control_detection_2f48853456 ;
+    fmea:hasEffect fd:effect_EFF_061 ;
+    fmea:hasFailureMode fd:failuremode_Workpiece_movement_during_welding ;
+    fmea:hasPreventionControl fd:control_prevention_ecec1f0db8 ;
+    fmea:inProcessStep fd:step_6_Fixture_setup ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Setting and Calibrating the workpiece to fixtures for welding" ;
+    fmea:rpn 48 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_082" ;
+    prov:wasDerivedFrom fd:source_6_8 .
+
+fd:entry_ROW_083 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Probable instablity of the workpiece during the welding" ;
+    fmea:forCase fd:case_6 ;
+    fmea:hasCause fd:cause_ROW_083 ;
+    fmea:hasDetectionControl fd:control_detection_361020d825 ;
+    fmea:hasEffect fd:effect_EFF_061 ;
+    fmea:hasFailureMode fd:failuremode_Workpiece_movement_during_welding ;
+    fmea:hasPreventionControl fd:control_prevention_f3e79922b2 ;
+    fmea:inProcessStep fd:step_6_Fixture_setup ;
+    fmea:occurrence 7 ;
+    fmea:processFunction "Setting and Calibrating the workpiece to fixtures for welding" ;
+    fmea:rpn 168 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_083" ;
+    prov:wasDerivedFrom fd:source_6_9 .
+
+fd:entry_ROW_084 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Actuator valve instability" ;
+    fmea:forCase fd:case_6 ;
+    fmea:hasCause fd:cause_ROW_084 ;
+    fmea:hasDetectionControl fd:control_detection_17c5d1bd38 ;
+    fmea:hasEffect fd:effect_EFF_062 ;
+    fmea:hasFailureMode fd:failuremode_Actuator_valve_instability ;
+    fmea:hasPreventionControl fd:control_prevention_8bc058ac7e ;
+    fmea:inProcessStep fd:step_6_Welding_preperation_and_setup ;
+    fmea:occurrence 2 ;
+    fmea:processFunction "Actuation preparation and parameter setup for welding" ;
+    fmea:rpn 70 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_084" ;
+    prov:wasDerivedFrom fd:source_6_13 .
+
+fd:entry_ROW_085 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Incorrect parameter setup" ;
+    fmea:forCase fd:case_6 ;
+    fmea:hasCause fd:cause_ROW_085 ;
+    fmea:hasDetectionControl fd:control_detection_911c9cdfb2 ;
+    fmea:hasEffect fd:effect_EFF_063 ;
+    fmea:hasFailureMode fd:failuremode_Incorrect_welding_parameter_setup ;
+    fmea:hasPreventionControl fd:control_prevention_56fb624efd ;
+    fmea:inProcessStep fd:step_6_Welding_preperation_and_setup ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Actuation preparation and parameter setup for welding" ;
+    fmea:rpn 84 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_085" ;
+    prov:wasDerivedFrom fd:source_6_16 .
+
+fd:entry_ROW_086 a fmea:FMEAEntry ;
+    fmea:detection 6 ;
+    fmea:failureModeText "Slow frequency oscillation during hold time" ;
+    fmea:forCase fd:case_6 ;
+    fmea:hasCause fd:cause_ROW_086 ;
+    fmea:hasDetectionControl fd:control_detection_53afadc868 ;
+    fmea:hasEffect fd:effect_EFF_064 ;
+    fmea:hasFailureMode fd:failuremode_Slow_oscillation_frequency_during_hold_time ;
+    fmea:hasPreventionControl fd:control_prevention_17423b9f7a ;
+    fmea:inProcessStep fd:step_6_Friction_welding ;
+    fmea:occurrence 7 ;
+    fmea:processFunction "Execution of welding operation" ;
+    fmea:rpn 294 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_086" ;
+    prov:wasDerivedFrom fd:source_6_18 .
+
+fd:entry_ROW_087 a fmea:FMEAEntry ;
+    fmea:detection 6 ;
+    fmea:failureModeText "Random frequency spike during oscillation" ;
+    fmea:forCase fd:case_6 ;
+    fmea:hasCause fd:cause_ROW_087 ;
+    fmea:hasDetectionControl fd:control_detection_faf8a66b10 ;
+    fmea:hasEffect fd:effect_EFF_065 ;
+    fmea:hasFailureMode fd:failuremode_Random_frequency_spike_during_oscillation ;
+    fmea:hasPreventionControl fd:control_prevention_a10ff2bc80 ;
+    fmea:inProcessStep fd:step_6_Friction_welding ;
+    fmea:occurrence 6 ;
+    fmea:processFunction "Execution of welding operation" ;
+    fmea:rpn 72 ;
+    fmea:severity 2 ;
+    dcterms:identifier "ROW_087" ;
+    prov:wasDerivedFrom fd:source_6_22 .
+
+fd:entry_ROW_088 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Failure to act on FDI notification" ;
+    fmea:forCase fd:case_6 ;
+    fmea:hasCause fd:cause_ROW_088 ;
+    fmea:hasDetectionControl fd:control_detection_60c31a4e1b ;
+    fmea:hasEffect fd:effect_EFF_066,
+        fd:effect_EFF_067 ;
+    fmea:hasFailureMode fd:failuremode_Failure_to_act_on_FDI_notification ;
+    fmea:hasPreventionControl fd:control_prevention_e261dee6b4 ;
+    fmea:inProcessStep fd:step_6_Friction_welding ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Execution of welding operation" ;
+    fmea:rpn 140 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_088" ;
+    prov:wasDerivedFrom fd:source_6_25 .
+
+fd:entry_ROW_089 a fmea:FMEAEntry ;
+    fmea:detection 7 ;
+    fmea:failureModeText "Undetected weld surface defects" ;
+    fmea:forCase fd:case_6 ;
+    fmea:hasCause fd:cause_ROW_089 ;
+    fmea:hasEffect fd:effect_EFF_068 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_b83f3bac83 ;
+    fmea:inProcessStep fd:step_6_Visual_Inspection ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Visual inspection of welded surface on thhe work piece" ;
+    fmea:rpn 168 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_089" ;
+    prov:wasDerivedFrom fd:source_6_28 .
+
+fd:entry_ROW_090 a fmea:FMEAEntry ;
+    fmea:detection 6 ;
+    fmea:failureModeText "Random frequency spike during oscillation" ;
+    fmea:forCase fd:case_6 ;
+    fmea:hasCause fd:cause_ROW_090 ;
+    fmea:hasDetectionControl fd:control_detection_faf8a66b10 ;
+    fmea:hasEffect fd:effect_EFF_069,
+        fd:effect_EFF_070 ;
+    fmea:hasFailureMode fd:failuremode_Random_frequency_spike_during_oscillation ;
+    fmea:hasPreventionControl fd:control_prevention_a10ff2bc80 ;
+    fmea:inProcessStep fd:step_6_Rework ;
+    fmea:occurrence 6 ;
+    fmea:processFunction "Conducting the Rework on the welded components" ;
+    fmea:rpn 252 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_090" ;
+    prov:wasDerivedFrom fd:source_6_32 .
+
+fd:entry_ROW_091 a fmea:FMEAEntry ;
+    fmea:detection 6 ;
+    fmea:failureModeText "Random frequency spike during oscillation" ;
+    fmea:forCase fd:case_6 ;
+    fmea:hasCause fd:cause_ROW_091 ;
+    fmea:hasDetectionControl fd:control_detection_53afadc868 ;
+    fmea:hasEffect fd:effect_EFF_069,
+        fd:effect_EFF_070 ;
+    fmea:hasFailureMode fd:failuremode_Random_frequency_spike_during_oscillation ;
+    fmea:hasPreventionControl fd:control_prevention_17423b9f7a ;
+    fmea:inProcessStep fd:step_6_Rework ;
+    fmea:occurrence 7 ;
+    fmea:processFunction "Conducting the Rework on the welded components" ;
+    fmea:rpn 294 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_091" ;
+    prov:wasDerivedFrom fd:source_6_34 .
+
+fd:entry_ROW_092 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Incorrect welding parameter setup" ;
+    fmea:forCase fd:case_6 ;
+    fmea:hasCause fd:cause_ROW_092 ;
+    fmea:hasDetectionControl fd:control_detection_60c31a4e1b ;
+    fmea:hasEffect fd:effect_EFF_071 ;
+    fmea:hasFailureMode fd:failuremode_Incorrect_welding_parameter_setup ;
+    fmea:hasPreventionControl fd:control_prevention_e261dee6b4 ;
+    fmea:inProcessStep fd:step_6_Rework ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Conducting the Rework on the welded components" ;
+    fmea:rpn 140 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_092" ;
+    prov:wasDerivedFrom fd:source_6_35 .
+
+fd:entry_ROW_093 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Wrong pair contacted" ;
+    fmea:forCase fd:case_10 ;
+    fmea:hasCause fd:cause_ROW_093 ;
+    fmea:hasDetectionControl fd:control_detection_34b5fab4f2 ;
+    fmea:hasEffect fd:effect_EFF_072 ;
+    fmea:hasFailureMode fd:failuremode_Wrong_wire_pair_contacted ;
+    fmea:hasPreventionControl fd:control_prevention_64c64554d9 ;
+    fmea:inProcessStep fd:step_10_Pairing ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Copper Pairing" ;
+    fmea:rpn 81 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_093" ;
+    prov:wasDerivedFrom fd:source_10_8 .
+
+fd:entry_ROW_094 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Faulty wire Contact" ;
+    fmea:forCase fd:case_10 ;
+    fmea:hasCause fd:cause_ROW_094 ;
+    fmea:hasDetectionControl fd:control_detection_34b5fab4f2 ;
+    fmea:hasEffect fd:effect_EFF_073 ;
+    fmea:hasFailureMode fd:failuremode_Faulty_wire_contact ;
+    fmea:hasPreventionControl fd:control_prevention_ecec1f0db8 ;
+    fmea:inProcessStep fd:step_10_Pairing ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Copper Pairing" ;
+    fmea:rpn 144 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_094" ;
+    prov:wasDerivedFrom fd:source_10_9 .
+
+fd:entry_ROW_095 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Excess clamp pressure; sharp edges" ;
+    fmea:forCase fd:case_10 ;
+    fmea:hasCause fd:cause_ROW_095 ;
+    fmea:hasDetectionControl fd:control_detection_34b5fab4f2 ;
+    fmea:hasEffect fd:effect_EFF_074 ;
+    fmea:hasFailureMode fd:failuremode_Excess_clamp_pressure_and_sharp_edges ;
+    fmea:hasPreventionControl fd:control_prevention_e232d6d741 ;
+    fmea:inProcessStep fd:step_10_Positioning ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Positiong and fixturing" ;
+    fmea:rpn 140 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_095" ;
+    prov:wasDerivedFrom fd:source_10_11 .
+
+fd:entry_ROW_096 a fmea:FMEAEntry ;
+    fmea:detection 4 ;
+    fmea:failureModeText "Crooked / mis-positioned wire" ;
+    fmea:forCase fd:case_10 ;
+    fmea:hasCause fd:cause_ROW_096 ;
+    fmea:hasDetectionControl fd:control_detection_3954249bd7 ;
+    fmea:hasEffect fd:effect_EFF_075 ;
+    fmea:hasFailureMode fd:failuremode_Crooked_or_mis_positioned_wire ;
+    fmea:hasPreventionControl fd:control_prevention_b47904fb7d ;
+    fmea:inProcessStep fd:step_10_Positioning ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Positiong and fixturing" ;
+    fmea:rpn 108 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_096" ;
+    prov:wasDerivedFrom fd:source_10_12 .
+
+fd:entry_ROW_097 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Faulty Guidance" ;
+    fmea:forCase fd:case_10 ;
+    fmea:hasCause fd:cause_ROW_097 ;
+    fmea:hasDetectionControl fd:control_detection_34b5fab4f2 ;
+    fmea:hasEffect fd:effect_EFF_076 ;
+    fmea:hasFailureMode fd:failuremode_Faulty_guidance ;
+    fmea:hasPreventionControl fd:control_prevention_bcef8cc4e8 ;
+    fmea:inProcessStep fd:step_10_Preperation ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Laser Guidance and Parameterization" ;
+    fmea:rpn 160 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_097" ;
+    prov:wasDerivedFrom fd:source_10_14 .
+
+fd:entry_ROW_098 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Excessive power" ;
+    fmea:forCase fd:case_10 ;
+    fmea:hasCause fd:cause_ROW_098 ;
+    fmea:hasDetectionControl fd:control_detection_b9937d43c0 ;
+    fmea:hasEffect fd:effect_EFF_077 ;
+    fmea:hasFailureMode fd:failuremode_Excessive_welding_power ;
+    fmea:hasPreventionControl fd:control_prevention_e4d681dbea ;
+    fmea:inProcessStep fd:step_10_Preperation ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Laser Guidance and Parameterization" ;
+    fmea:rpn 81 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_098" ;
+    prov:wasDerivedFrom fd:source_10_15 .
+
+fd:entry_ROW_099 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Weld porosity" ;
+    fmea:forCase fd:case_10 ;
+    fmea:hasCause fd:cause_ROW_099 ;
+    fmea:hasDetectionControl fd:control_detection_b58b4a35d9 ;
+    fmea:hasEffect fd:effect_EFF_078 ;
+    fmea:hasFailureMode fd:failuremode_Porosity ;
+    fmea:hasPreventionControl fd:control_prevention_a4adb54b34 ;
+    fmea:inProcessStep fd:step_10_Welding ;
+    fmea:occurrence 6 ;
+    fmea:processFunction "Welding procedure" ;
+    fmea:rpn 270 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_099" ;
+    prov:wasDerivedFrom fd:source_10_17 .
+
+fd:entry_ROW_100 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Assymetric weld" ;
+    fmea:forCase fd:case_10 ;
+    fmea:hasCause fd:cause_ROW_100 ;
+    fmea:hasDetectionControl fd:control_detection_9ae5fe855a ;
+    fmea:hasEffect fd:effect_EFF_079 ;
+    fmea:hasFailureMode fd:failuremode_Asymmetric_weld ;
+    fmea:hasPreventionControl fd:control_prevention_d89ac16611 ;
+    fmea:inProcessStep fd:step_10_Welding ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Welding procedure" ;
+    fmea:rpn 140 ;
+    fmea:severity 7 ;
+    dcterms:identifier "ROW_100" ;
+    prov:wasDerivedFrom fd:source_10_18 .
+
+fd:entry_ROW_101 a fmea:FMEAEntry ;
+    fmea:detection 3 ;
+    fmea:failureModeText "Improper electric conduction" ;
+    fmea:forCase fd:case_10 ;
+    fmea:hasCause fd:cause_ROW_101 ;
+    fmea:hasDetectionControl fd:control_detection_914db30b9d ;
+    fmea:hasEffect fd:effect_EFF_080 ;
+    fmea:hasFailureMode fd:failuremode_Improper_electrical_conduction ;
+    fmea:hasPreventionControl fd:control_prevention_e9ff3e11ac ;
+    fmea:inProcessStep fd:step_10_Welding ;
+    fmea:occurrence 4 ;
+    fmea:processFunction "Welding procedure" ;
+    fmea:rpn 108 ;
+    fmea:severity 9 ;
+    dcterms:identifier "ROW_101" ;
+    prov:wasDerivedFrom fd:source_10_19 .
+
+fd:entry_ROW_102 a fmea:FMEAEntry ;
+    fmea:detection 5 ;
+    fmea:failureModeText "Improper weld surface" ;
+    fmea:forCase fd:case_10 ;
+    fmea:hasCause fd:cause_ROW_102 ;
+    fmea:hasDetectionControl fd:control_detection_34b5fab4f2 ;
+    fmea:hasEffect fd:effect_EFF_081 ;
+    fmea:hasFailureMode fd:failuremode_Irregular_weld_surface ;
+    fmea:hasPreventionControl fd:control_prevention_3cd5852088 ;
+    fmea:inProcessStep fd:step_10_Post_weld_Processing ;
+    fmea:occurrence 5 ;
+    fmea:processFunction "Post weld cleaning" ;
+    fmea:rpn 150 ;
+    fmea:severity 6 ;
+    dcterms:identifier "ROW_102" ;
+    prov:wasDerivedFrom fd:source_10_21 .
+
+fd:entry_ROW_103 a fmea:FMEAEntry ;
+    fmea:detection 6 ;
+    fmea:failureModeText "Unidentified Defects" ;
+    fmea:forCase fd:case_10 ;
+    fmea:hasCause fd:cause_ROW_103 ;
+    fmea:hasDetectionControl fd:control_detection_09e08bb870 ;
+    fmea:hasEffect fd:effect_EFF_082 ;
+    fmea:hasFailureMode fd:failuremode_Undetected_weld_defects ;
+    fmea:hasPreventionControl fd:control_prevention_ecec1f0db8 ;
+    fmea:inProcessStep fd:step_10_Inspection ;
+    fmea:occurrence 3 ;
+    fmea:processFunction "Inspecting weld quality" ;
+    fmea:rpn 144 ;
+    fmea:severity 8 ;
+    dcterms:identifier "ROW_103" ;
+    prov:wasDerivedFrom fd:source_10_23 .
+
+fd:cause_ROW_001 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Shearing_Machine ;
+    fmea:causeElementText "Shearing machine" ;
+    fmea:causeText "Blade wear or improper blade clearance adjustment causing uneven cuts." .
+
+fd:cause_ROW_002 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Incorrect machine setup during preparation." .
+
+fd:cause_ROW_003 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Forming_Mill ;
+    fmea:causeElementText "Forming Mill" ;
+    fmea:causeText "Roller misalignment to the steel sheets" .
+
+fd:cause_ROW_004 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Incorrect setup of roller pressure and alignment parameters" .
+
+fd:cause_ROW_005 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Inconsistent current or voltage supply" .
+
+fd:cause_ROW_006 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Incorrect welding parameter setup" .
+
+fd:cause_ROW_007 a fmea:Cause ;
+    fmea:attributedTo fd:origin_High_frequency_Electrodes ;
+    fmea:causeElementText "High frequency Electrodes" ;
+    fmea:causeText "Misaligned contact point to the workpiece" .
+
+fd:cause_ROW_008 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Malfunction of temperature feedback system" .
+
+fd:cause_ROW_009 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Failure to monitor bead trimming parameters during operation" .
+
+fd:cause_ROW_010 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Trimming_Tool ;
+    fmea:causeElementText "Trimming tool" ;
+    fmea:causeText "Improper adjustment of cutting depth resulting in partial bead removal" .
+
+fd:cause_ROW_011 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Trimming_Tool ;
+    fmea:causeElementText "Trimming tool" ;
+    fmea:causeText "Trimming tool wear" .
+
+fd:cause_ROW_012 a fmea:Cause ;
+    fmea:attributedTo fd:origin_NDT_Equipment ;
+    fmea:causeElementText "NDT Equipment" ;
+    fmea:causeText "Sensor malfunction causing inaccurate readings" .
+
+fd:cause_ROW_013 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Supervisor ;
+    fmea:causeElementText "Supervisor" ;
+    fmea:causeText "Misinterpretation of inspection data" .
+
+fd:cause_ROW_014 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Robot ;
+    fmea:causeElementText "Robot" ;
+    fmea:causeText "Improper robot training." .
+
+fd:cause_ROW_015 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Robot ;
+    fmea:causeElementText "Robot" ;
+    fmea:causeText "Improper robot training." .
+
+fd:cause_ROW_016 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Work_Piece ;
+    fmea:causeElementText "Work Piece" ;
+    fmea:causeText "Gap between parts due to faulty parts" .
+
+fd:cause_ROW_017 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Tip dressing in not working properly" .
+
+fd:cause_ROW_018 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Tip dressing in not working properly" .
+
+fd:cause_ROW_019 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Incorrect Tip Alignment" .
+
+fd:cause_ROW_020 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Tip dressing in not working properly" .
+
+fd:cause_ROW_021 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Work_Piece ;
+    fmea:causeElementText "Work Piece" ;
+    fmea:causeText "Excess gap between  two matting components" .
+
+fd:cause_ROW_022 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Robot ;
+    fmea:causeElementText "Robot" ;
+    fmea:causeText "Low current parameters chosen than specified in WPS" .
+
+fd:cause_ROW_023 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Robot ;
+    fmea:causeElementText "Robot" ;
+    fmea:causeText "Low tip movement force applied by robot" .
+
+fd:cause_ROW_024 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Robot ;
+    fmea:causeElementText "Robot" ;
+    fmea:causeText "High tip movement force applied by robot" .
+
+fd:cause_ROW_025 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Robot ;
+    fmea:causeElementText "Robot" ;
+    fmea:causeText "Slow weld execution by robot" .
+
+fd:cause_ROW_026 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Improper tip alignment to the workpiece" .
+
+fd:cause_ROW_027 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Robot ;
+    fmea:causeElementText "Robot" ;
+    fmea:causeText "High current parameters chosen than specified in WPS" .
+
+fd:cause_ROW_028 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Robot ;
+    fmea:causeElementText "Robot" ;
+    fmea:causeText "Slow weld execution by robot" .
+
+fd:cause_ROW_029 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Robot ;
+    fmea:causeElementText "Robot" ;
+    fmea:causeText "High tip movement force applied by robot" .
+
+fd:cause_ROW_030 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Robot ;
+    fmea:causeElementText "Robot" ;
+    fmea:causeText "Slow weld execution by robot" .
+
+fd:cause_ROW_031 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Robot ;
+    fmea:causeElementText "Robot" ;
+    fmea:causeText "High current parameters chosen than specified in WPS" .
+
+fd:cause_ROW_032 a fmea:Cause ;
+    fmea:attributedTo fd:origin_NDT_Equipment ;
+    fmea:causeElementText "NDT Equipment" ;
+    fmea:causeText "Inaccurate Calibration of NDT Equipment" .
+
+fd:cause_ROW_033 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Misinterpreted indications during the inspection" .
+
+fd:cause_ROW_034 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Missed scheduled maintenance" .
+
+fd:cause_ROW_035 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Supervisor ;
+    fmea:causeElementText "Supervisor" ;
+    fmea:causeText "Incorrect interpretation of weld quality data" .
+
+fd:cause_ROW_036 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Jigs_and_Fixtures ;
+    fmea:causeElementText "Fixtures" ;
+    fmea:causeText "Worn out fixture fasteners" .
+
+fd:cause_ROW_037 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Improper Cleaning of workpiece" .
+
+fd:cause_ROW_038 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Loose Clamping of FIxtures to workpiecw" .
+
+fd:cause_ROW_039 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Contamination in shielding gas supply lines" .
+
+fd:cause_ROW_040 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Wrong Angle placement of metal electrode" .
+
+fd:cause_ROW_041 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Inconsistent speed of wire feed" .
+
+fd:cause_ROW_042 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Wrong Angle placement of metal electrode" .
+
+fd:cause_ROW_043 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Incorrect Power Setup in the welding equipment" .
+
+fd:cause_ROW_044 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Poor root gap" .
+
+fd:cause_ROW_045 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Missed fixture check" .
+
+fd:cause_ROW_046 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Flow Contamination" .
+
+fd:cause_ROW_047 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Pending welder certification" .
+
+fd:cause_ROW_048 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Incorrect Technique" .
+
+fd:cause_ROW_049 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Cooling_Bed ;
+    fmea:causeElementText "Cooling  Bed" ;
+    fmea:causeText "Improper cooling cycle" .
+
+fd:cause_ROW_050 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Quality_Inspector ;
+    fmea:causeElementText "Quality Inspector" ;
+    fmea:causeText "Misinterpreted indications during inspection" .
+
+fd:cause_ROW_051 a fmea:Cause ;
+    fmea:attributedTo fd:origin_NDT_Equipment ;
+    fmea:causeElementText "NDT Equipment" ;
+    fmea:causeText "Improper calibration of the NDT Equipment" .
+
+fd:cause_ROW_052 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Jigs_and_Fixtures ;
+    fmea:causeElementText "Jigs and Fixtures" ;
+    fmea:causeText "Work piece slip due to worn fastners fixture" .
+
+fd:cause_ROW_053 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Excessive grind during edge preperation" .
+
+fd:cause_ROW_054 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Cobot ;
+    fmea:causeElementText "Welding Cobot" ;
+    fmea:causeText "Incorrect path programming of the welding Cobot" .
+
+fd:cause_ROW_055 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Cobot ;
+    fmea:causeElementText "Welding Cobot" ;
+    fmea:causeText "Sensor malfunction of the Welding cobot during welding" .
+
+fd:cause_ROW_056 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Supervisor ;
+    fmea:causeElementText "Supervisor" ;
+    fmea:causeText "Supervisor oversees incorrect welding parameters" .
+
+fd:cause_ROW_057 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Supervisor ;
+    fmea:causeElementText "Supervisor" ;
+    fmea:causeText "Supervisor misinterprets indications during the NDT inspection" .
+
+fd:cause_ROW_058 a fmea:Cause ;
+    fmea:attributedTo fd:origin_NDT_Equipment ;
+    fmea:causeElementText "NDT Equipment" ;
+    fmea:causeText "Inaccurate calibiration of the equipment during the inspection procedure" .
+
+fd:cause_ROW_059 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Cobot_Interface ;
+    fmea:causeElementText "Cobot Interface" ;
+    fmea:causeText "Incorrect data capture from operator movement due to sensor calibration error" .
+
+fd:cause_ROW_060 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Operator overlooking incorrect welding parameters" .
+
+fd:cause_ROW_061 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Operator overlooking incorrect coordinate values" .
+
+fd:cause_ROW_062 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Handheld_Teaching_Tool ;
+    fmea:causeElementText "Handheld teaching tool" ;
+    fmea:causeText "Incorrect calibration of tool positioning" .
+
+fd:cause_ROW_063 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Cobot ;
+    fmea:causeElementText "Welding Cobot" ;
+    fmea:causeText "Sensor malfunction of the Welding cobot during welding" .
+
+fd:cause_ROW_064 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Cobot ;
+    fmea:causeElementText "Welding Cobot" ;
+    fmea:causeText "Calibration error of the sensor  of welding cobot" .
+
+fd:cause_ROW_065 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Supervisor ;
+    fmea:causeElementText "Supervisor" ;
+    fmea:causeText "Supervisor fails to intervene during process deviation" .
+
+fd:cause_ROW_066 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Inadequate workpiece surface cleaning" .
+
+fd:cause_ROW_067 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Shielding_Gas ;
+    fmea:causeElementText "Shielding Gas" ;
+    fmea:causeText "Moisture/contamination in gas lines" .
+
+fd:cause_ROW_068 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Filler_Material ;
+    fmea:causeElementText "Filler Material" ;
+    fmea:causeText "Incorrect filler material selection" .
+
+fd:cause_ROW_069 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Incorrect filler material selection" .
+
+fd:cause_ROW_070 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Improper fixture of workpiece" .
+
+fd:cause_ROW_071 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Incorrect current parameters selected  for welding" .
+
+fd:cause_ROW_072 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Incorrect current and voltage setup" .
+
+fd:cause_ROW_073 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Incorrect current and voltage setup" .
+
+fd:cause_ROW_074 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Tungsten_Electrode ;
+    fmea:causeElementText "Tungsten Electrode" ;
+    fmea:causeText "Electrode is worn due to wear." .
+
+fd:cause_ROW_075 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Incorrect current and voltage setup" .
+
+fd:cause_ROW_076 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Incorrect current and voltage setup" .
+
+fd:cause_ROW_077 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Heat Treatment cycle not followed as per WPS" .
+
+fd:cause_ROW_078 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Multiple repair attempts beyond allowed WPS/PQR limits" .
+
+fd:cause_ROW_079 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Unqualified inspector" .
+
+fd:cause_ROW_080 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Improper acceptance criteria considered during Inspection" .
+
+fd:cause_ROW_081 a fmea:Cause ;
+    fmea:attributedTo fd:origin_NDT_Equipment ;
+    fmea:causeElementText "NDT Equipment" ;
+    fmea:causeText "Improper calibration of the NDT Equipment." .
+
+fd:cause_ROW_082 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Improper loading of workpieces into fixtures" .
+
+fd:cause_ROW_083 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Instabilized hydraulics of the Welding Equipment fixtures" .
+
+fd:cause_ROW_084 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Degradation of actuator valve" .
+
+fd:cause_ROW_085 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Operator followed Incorrect version/process" .
+
+fd:cause_ROW_086 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Electronic controller failure during welding" .
+
+fd:cause_ROW_087 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Faults in wiring/connective system of welding equipment" .
+
+fd:cause_ROW_088 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Insufficient welder training" .
+
+fd:cause_ROW_089 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Quality_Inspector ;
+    fmea:causeElementText "Weld Inspector" ;
+    fmea:causeText "Inadequate NDT method" .
+
+fd:cause_ROW_090 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Wiring/connective faults" .
+
+fd:cause_ROW_091 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Electronic controller failure" .
+
+fd:cause_ROW_092 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Insufficient welder training" .
+
+fd:cause_ROW_093 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Faulty twisting," .
+
+fd:cause_ROW_094 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Insufficient Twists" .
+
+fd:cause_ROW_095 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Poor Fixture of workpiece" .
+
+fd:cause_ROW_096 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Equipment" ;
+    fmea:causeText "Workpiece  Misaligned with fixture" .
+
+fd:cause_ROW_097 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Equipment" ;
+    fmea:causeText "Miscalibrated optics in the equipment" .
+
+fd:cause_ROW_098 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Incorrect Specification" .
+
+fd:cause_ROW_099 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Welding_Equipment ;
+    fmea:causeElementText "Welding Equipment" ;
+    fmea:causeText "Contamination/Residue" .
+
+fd:cause_ROW_100 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Burr formation and interferance" .
+
+fd:cause_ROW_101 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Insufficient weld depth" .
+
+fd:cause_ROW_102 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Fualty technique practice by operatoor" .
+
+fd:cause_ROW_103 a fmea:Cause ;
+    fmea:attributedTo fd:origin_Operator ;
+    fmea:causeElementText "Operator" ;
+    fmea:causeText "Misinterpreted indications" .
+
+fd:control_detection_03e2509ca5 a fmea:DetectionControl ;
+    fmea:controlText "Thermocouple trace recording; verify heat charts with inspector sign-off" .
+
+fd:control_detection_062a2a0010 a fmea:DetectionControl ;
+    fmea:controlText "Validate sensor output against known reference target before each batch" .
+
+fd:control_detection_09e08bb870 a fmea:DetectionControl ;
+    fmea:controlText "Inline resistance test; sample microsections" .
+
+fd:control_detection_0a03353225 a fmea:DetectionControl ;
+    fmea:controlText "Measure bead removal quality and surface finish deviations" .
+
+fd:control_detection_115b8bae65 a fmea:DetectionControl ;
+    fmea:controlText "Test after 100 spot" .
+
+fd:control_detection_14c7ea9203 a fmea:DetectionControl ;
+    fmea:controlText "Perform visual or dimensional inspection of prepared edges before welding" .
+
+fd:control_detection_17c5d1bd38 a fmea:DetectionControl ;
+    fmea:controlText "FDI valve fault alarms" .
+
+fd:control_detection_1bd7b6ef71 a fmea:DetectionControl ;
+    fmea:controlText "Audit calibration certificates and verify readings using control samples" .
+
+fd:control_detection_2711286a49 a fmea:DetectionControl ;
+    fmea:controlText "Integrate real-time diagnostic alerts for sensor data loss or drift" .
+
+fd:control_detection_2f48853456 a fmea:DetectionControl ;
+    fmea:controlText "Standardized loading SOP." .
+
+fd:control_detection_34070b818e a fmea:DetectionControl ;
+    fmea:controlText "Visual inspection with magnification; white cloth wipe test; audit cleaning logs" .
+
+fd:control_detection_34b05d540d a fmea:DetectionControl ;
+    fmea:controlText "Detect contact deviation via arc voltage fluctuation monitoring" .
+
+fd:control_detection_361020d825 a fmea:DetectionControl ;
+    fmea:controlText "FDI start-up alarm logic for instable system" .
+
+fd:control_detection_3889c25330 a fmea:DetectionControl ;
+    fmea:controlText "Run position verification test cycle before production" .
+
+fd:control_detection_3954249bd7 a fmea:DetectionControl ;
+    fmea:controlText "Alignment check for workpiece" .
+
+fd:control_detection_3b1beb1e9c a fmea:DetectionControl ;
+    fmea:controlText "Implement  NDT reporting with frequent auditing" .
+
+fd:control_detection_4a1ff2f069 a fmea:DetectionControl ;
+    fmea:controlText "Scheduled checkup for wear and tear." .
+
+fd:control_detection_4e1f656b5a a fmea:DetectionControl ;
+    fmea:controlText "Use displacement or vision sensors to detect part misalignment before welding" .
+
+fd:control_detection_4e922ee453 a fmea:DetectionControl ;
+    fmea:controlText "NDT reports checked by Level III; audits of inspector qualification" .
+
+fd:control_detection_53f8ad0c13 a fmea:DetectionControl ;
+    fmea:controlText "Enable self-diagnostic routines and monitor signal consistency" .
+
+fd:control_detection_59ec785cff a fmea:DetectionControl ;
+    fmea:controlText "Gas flow monitoring" .
+
+fd:control_detection_6160f8349f a fmea:DetectionControl ;
+    fmea:controlText "Monitor strip tracking and edge alignment with sensors or cameras" .
+
+fd:control_detection_66b6cede1c a fmea:DetectionControl ;
+    fmea:controlText "Conduct dry-run verification  virtual preview before live weld" .
+
+fd:control_detection_6766d2144f a fmea:DetectionControl ;
+    fmea:controlText "Compare feedback temperature with manual or reference readings" .
+
+fd:control_detection_70ba5cf878 a fmea:DetectionControl ;
+    fmea:controlText "Repair log review; NDT after each rework; QA manager sign-off" .
+
+fd:control_detection_731fbffdee a fmea:DetectionControl ;
+    fmea:controlText "Pre-weld dimensional check; feeler gauges; in-process fixture inspection" .
+
+fd:control_detection_759694809c a fmea:DetectionControl ;
+    fmea:controlText "Use automated weld quality monitoring software that flags deviations or inconsistencies for supervisor review." .
+
+fd:control_detection_770cce08b1 a fmea:DetectionControl ;
+    fmea:controlText "Record weld current/voltage data and trigger alarms for deviation" .
+
+fd:control_detection_7794b857c5 a fmea:DetectionControl ;
+    fmea:controlText "Enable automated fault reporting when sensor signal deviates beyond threshold" .
+
+fd:control_detection_7d2527d8f6 a fmea:DetectionControl ;
+    fmea:controlText "Review real-time weld log data  for inconsistencies" .
+
+fd:control_detection_838126b58e a fmea:DetectionControl ;
+    fmea:controlText "Perform dimensional check of slit width and edge straightness after cutting" .
+
+fd:control_detection_8cc24198dd a fmea:DetectionControl ;
+    fmea:controlText "Gas analysis kit; flow/pressure gauge check; cylinder cert verification" .
+
+fd:control_detection_911c9cdfb2 a fmea:DetectionControl ;
+    fmea:controlText "Program verification (verify before run), operator sign-off" .
+
+fd:control_detection_914db30b9d a fmea:DetectionControl ;
+    fmea:controlText "Inline continuity test" .
+
+fd:control_detection_9ae5fe855a a fmea:DetectionControl ;
+    fmea:controlText "Symmetry checks" .
+
+fd:control_detection_9d9cf1d03d a fmea:DetectionControl ;
+    fmea:controlText "Review weld data logs and visual weld seam inspection" .
+
+fd:control_detection_a474c9bd00 a fmea:DetectionControl ;
+    fmea:controlText "Use sensor self-check routines with reference markers for position validation" .
+
+fd:control_detection_a552edb359 a fmea:DetectionControl ;
+    fmea:controlText "Inspect trimmed area visually or via surface scanner for remaining bead" .
+
+fd:control_detection_b58b4a35d9 a fmea:DetectionControl ;
+    fmea:controlText "Inline monitoring" .
+
+fd:control_detection_b6a934aab1 a fmea:DetectionControl ;
+    fmea:controlText "Check bead dimensions and surface finish periodically during production" .
+
+fd:control_detection_b6eed46705 a fmea:DetectionControl ;
+    fmea:controlText "Conduct trial run and measure first-piece quality against standards" .
+
+fd:control_detection_b9937d43c0 a fmea:DetectionControl ;
+    fmea:controlText "Laser power monitoring" .
+
+fd:control_detection_bc8c7822a1 a fmea:DetectionControl ;
+    fmea:controlText "Cross-check inspection reports with automated NDT or statistical analysis" .
+
+fd:control_detection_c28f9a51d7 a fmea:DetectionControl ;
+    fmea:controlText "Inspection of Calibration in every batch." .
+
+fd:control_detection_c6ae9d5596 a fmea:DetectionControl ;
+    fmea:controlText "Conduct periodic maintenance audits and verify timestamps/logs to ensure all scheduled tasks are completed on time" .
+
+fd:control_detection_d85131012e a fmea:DetectionControl ;
+    fmea:controlText "Pre-shift equipment function check; calibration certificate check" .
+
+fd:control_detection_e289de4377 a fmea:DetectionControl ;
+    fmea:controlText "Dual inspection (second inspector review); NCR review board" .
+
+fd:control_detection_e660584552 a fmea:DetectionControl ;
+    fmea:controlText "Purge flow sensors" .
+
+fd:control_detection_e7ef4b6808 a fmea:DetectionControl ;
+    fmea:controlText "Generate automatic deviation reports for supervisory acknowledgment" .
+
+fd:control_detection_ed06b45581 a fmea:DetectionControl ;
+    fmea:controlText "Monitor robot position feedback and compare with programmed coordinates" .
+
+fd:control_detection_f44eb8084d a fmea:DetectionControl ;
+    fmea:controlText "Include automated weld data logging and deviation alarms for out-of-range settings" .
+
+fd:control_detection_f9f40d99c4 a fmea:DetectionControl ;
+    fmea:controlText "Measure pipe diameter and seam alignment during forming" .
+
+fd:control_prevention_05cd0d4a63 a fmea:PreventionControl ;
+    fmea:controlText "Require certified NDT operators; procedure qualification; redundancy of inspection methods" .
+
+fd:control_prevention_0652126262 a fmea:PreventionControl ;
+    fmea:controlText "Scheduled maintainance of the electrode" .
+
+fd:control_prevention_1a1dff7dc3 a fmea:PreventionControl ;
+    fmea:controlText "Conduct periodic NDT refresher training and cross-verification by a second inspector" .
+
+fd:control_prevention_1d7a863562 a fmea:PreventionControl ;
+    fmea:controlText "Define escalation protocol and automated alerts for deviations" .
+
+fd:control_prevention_1d7bc105ea a fmea:PreventionControl ;
+    fmea:controlText "Backing Bars" .
+
+fd:control_prevention_1f633a9244 a fmea:PreventionControl ;
+    fmea:controlText "Install automated electrode positioning and alignment sensors" .
+
+fd:control_prevention_22b076e5fa a fmea:PreventionControl ;
+    fmea:controlText "Procure certified cylinders; install purge flow meters; maintain dew point < −40 °F" .
+
+fd:control_prevention_32dee21516 a fmea:PreventionControl ;
+    fmea:controlText "Use coordinate verification routine at setup" .
+
+fd:control_prevention_3cd5852088 a fmea:PreventionControl ;
+    fmea:controlText "Add deburring station; tool maintenance" .
+
+fd:control_prevention_3d099b0327 a fmea:PreventionControl ;
+    fmea:controlText "Validate weld path using offline simulation and trial runs" .
+
+fd:control_prevention_3d239e93cc a fmea:PreventionControl ;
+    fmea:controlText "Scheduled Calibrations" .
+
+fd:control_prevention_3d41d3244a a fmea:PreventionControl ;
+    fmea:controlText "Define grinding depth and duration standards with operator training" .
+
+fd:control_prevention_3f6e06afdd a fmea:PreventionControl ;
+    fmea:controlText "Written repair/PWHT procedure; interlock to require heat cycle record" .
+
+fd:control_prevention_4458d8d182 a fmea:PreventionControl ;
+    fmea:controlText "Implement setup checklist and operator verification before start" .
+
+fd:control_prevention_445d4e38fb a fmea:PreventionControl ;
+    fmea:controlText "Perform calibration verification before each shift or job setup" .
+
+fd:control_prevention_44e0516c5f a fmea:PreventionControl ;
+    fmea:controlText "Poka-yoke fixtures; torque spec for clamps; regular fixture maintenance" .
+
+fd:control_prevention_482bc1c149 a fmea:PreventionControl ;
+    fmea:controlText "Apply calibration procedure with certified reference fixture" .
+
+fd:control_prevention_4c6ed92ee6 a fmea:PreventionControl ;
+    fmea:controlText "Implement redundant sensors" .
+
+fd:control_prevention_506893fc8d a fmea:PreventionControl ;
+    fmea:controlText "Use pre-validated welding parameter library and supervisor approval" .
+
+fd:control_prevention_56b7f55c21 a fmea:PreventionControl ;
+    fmea:controlText "Use stabilized power source with monitoring and surge protection" .
+
+fd:control_prevention_56fb624efd a fmea:PreventionControl ;
+    fmea:controlText "Specification version control" .
+
+fd:control_prevention_5b30e2c5ec a fmea:PreventionControl ;
+    fmea:controlText "Maintenance" .
+
+fd:control_prevention_5b3bfb4c9e a fmea:PreventionControl ;
+    fmea:controlText "Use laser alignment tools during setup and preventive maintenance" .
+
+fd:control_prevention_5df56e2289 a fmea:PreventionControl ;
+    fmea:controlText "Repair limit rules per WPS; supervisor approval for >1 repair" .
+
+fd:control_prevention_64c64554d9 a fmea:PreventionControl ;
+    fmea:controlText "poka-yoke fixtures" .
+
+fd:control_prevention_6a714d6f46 a fmea:PreventionControl ;
+    fmea:controlText "Provide regular training and validation tests for operators and quality personnel on interpreting weld quality metrics and reports." .
+
+fd:control_prevention_8407c3000c a fmea:PreventionControl ;
+    fmea:controlText "Fixture indexing" .
+
+fd:control_prevention_860e918579 a fmea:PreventionControl ;
+    fmea:controlText "Use approved solvent/abrasive per WPS; establish cleaning SOP; operator training" .
+
+fd:control_prevention_888317ee3a a fmea:PreventionControl ;
+    fmea:controlText "Lock critical parameters with authorization control in the welding program" .
+
+fd:control_prevention_8bc058ac7e a fmea:PreventionControl ;
+    fmea:controlText "Scheduled hydraulic maintenance, valve health monitorin" .
+
+fd:control_prevention_8d30d73963 a fmea:PreventionControl ;
+    fmea:controlText "Establish tool life tracking and replacement schedule" .
+
+fd:control_prevention_9c3672279f a fmea:PreventionControl ;
+    fmea:controlText "cleaning SOPs" .
+
+fd:control_prevention_9da0bc71da a fmea:PreventionControl ;
+    fmea:controlText "Schedule sensor calibration and functional testing" .
+
+fd:control_prevention_a4adb54b34 a fmea:PreventionControl ;
+    fmea:controlText "Clean surfaces; shielding control" .
+
+fd:control_prevention_a77297799a a fmea:PreventionControl ;
+    fmea:controlText "Standardize setup parameters in control system and lock settings" .
+
+fd:control_prevention_aa638c5c13 a fmea:PreventionControl ;
+    fmea:controlText "Conduct periodic training and double verification by senior inspector" .
+
+fd:control_prevention_ae85e82d48 a fmea:PreventionControl ;
+    fmea:controlText "Preventive maintenance; calibration schedule" .
+
+fd:control_prevention_b47904fb7d a fmea:PreventionControl ;
+    fmea:controlText "Usage of soft inserts" .
+
+fd:control_prevention_b83f3bac83 a fmea:PreventionControl ;
+    fmea:controlText "QA acceptance criteria, NDT staff qualification" .
+
+fd:control_prevention_bcef8cc4e8 a fmea:PreventionControl ;
+    fmea:controlText "Calibration routines" .
+
+fd:control_prevention_bee69be0ec a fmea:PreventionControl ;
+    fmea:controlText "Provide alerts for parameter deviation on HMI" .
+
+fd:control_prevention_bfdc9460a7 a fmea:PreventionControl ;
+    fmea:controlText "Implement automatic feed and speed monitoring with alerts" .
+
+fd:control_prevention_c831ba72b2 a fmea:PreventionControl ;
+    fmea:controlText "Lock clamps, vibration dampers" .
+
+fd:control_prevention_cb81a5526a a fmea:PreventionControl ;
+    fmea:controlText "Implement a digital maintenance schedule with automatic reminders" .
+
+fd:control_prevention_ccd53efbc3 a fmea:PreventionControl ;
+    fmea:controlText "Cylinder certificates, gas checks" .
+
+fd:control_prevention_cd9c0e1d36 a fmea:PreventionControl ;
+    fmea:controlText "WPS" .
+
+fd:control_prevention_d0b753bb69 a fmea:PreventionControl ;
+    fmea:controlText "Schedule periodic blade inspection and clearance calibration" .
+
+fd:control_prevention_d89ac16611 a fmea:PreventionControl ;
+    fmea:controlText "Burr control" .
+
+fd:control_prevention_e232d6d741 a fmea:PreventionControl ;
+    fmea:controlText "Better fixture design" .
+
+fd:control_prevention_e4d681dbea a fmea:PreventionControl ;
+    fmea:controlText "Parameter validation" .
+
+fd:control_prevention_e5295e0be1 a fmea:PreventionControl ;
+    fmea:controlText "Calibrate and verify sensors at defined intervals" .
+
+fd:control_prevention_e9ff3e11ac a fmea:PreventionControl ;
+    fmea:controlText "Rework station" .
+
+fd:control_prevention_f3e79922b2 a fmea:PreventionControl ;
+    fmea:controlText "Pre-start warm-up routine, automated health checks" .
+
+fd:control_prevention_f41962eaa9 a fmea:PreventionControl ;
+    fmea:controlText "Implement scheduled fixture maintenance and replacement plan" .
+
+fd:control_prevention_f56daf6696 a fmea:PreventionControl ;
+    fmea:controlText "Schedule periodic sensor calibration and health checks" .
+
+fd:control_prevention_f5a78d195d a fmea:PreventionControl ;
+    fmea:controlText "Use traceable calibration standards and maintain calibration records" .
+
+fd:control_prevention_f73b970287 a fmea:PreventionControl ;
+    fmea:controlText "Set and lock trimming tool depth with digital gauges" .
+
+fd:control_prevention_f78046bd3e a fmea:PreventionControl ;
+    fmea:controlText "Regular refresher training on acceptance standards; standard checklists" .
+
+fd:control_prevention_f99031e3ae a fmea:PreventionControl ;
+    fmea:controlText "Follow documented calibration schedule with traceable reference standards" .
+
+fd:effect_EFF_008 a fmea:Effect ;
+    fmea:effectSeverity 5 ;
+    fmea:effectText "[Welded steel car chasis ] Weak weld strength" ;
+    prov:wasDerivedFrom fd:source_4_8 .
+
+fd:effect_EFF_009 a fmea:Effect ;
+    fmea:effectSeverity 5 ;
+    fmea:effectText "[Welded steel car chasis ] Weak weld strength" ;
+    prov:wasDerivedFrom fd:source_4_9 .
+
+fd:effect_EFF_020 a fmea:Effect ;
+    fmea:effectSeverity 5 ;
+    fmea:effectText "[Welded steel car chasis ] Weak weld strength" ;
+    prov:wasDerivedFrom fd:source_4_34 .
+
+fd:effect_EFF_021 a fmea:Effect ;
+    fmea:effectSeverity 4 ;
+    fmea:effectText "[Welded steel car chasis ] Poor surfacce finish" ;
+    prov:wasDerivedFrom fd:source_4_35 .
+
+fd:effect_EFF_022 a fmea:Effect ;
+    fmea:effectSeverity 5 ;
+    fmea:effectText "[Welded steel car chasis ] Weak weld strength" ;
+    prov:wasDerivedFrom fd:source_4_36 .
+
+fd:effect_EFF_023 a fmea:Effect ;
+    fmea:effectSeverity 9 ;
+    fmea:effectText "[Welded steel car chasis ] Workpiece failure at weld area" ;
+    prov:wasDerivedFrom fd:source_4_37 .
+
+fd:effect_EFF_024 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Bicycle chasis] Weak strength of the weld" ;
+    prov:wasDerivedFrom fd:source_2_8 .
+
+fd:effect_EFF_025 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Bicycle chasis] Weak strength of the weld" ;
+    prov:wasDerivedFrom fd:source_2_9 .
+
+fd:effect_EFF_026 a fmea:Effect ;
+    fmea:effectSeverity 8 ;
+    fmea:effectText "[Welded Bicycle chasis] Wed is misaligned to the joint gap." ;
+    prov:wasDerivedFrom fd:source_2_10 .
+
+fd:effect_EFF_027 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Bicycle chasis] Porosity in weld bead." ;
+    prov:wasDerivedFrom fd:source_2_12 .
+
+fd:effect_EFF_028 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Bicycle chasis] Weak strength of the weld" ;
+    prov:wasDerivedFrom fd:source_2_13 .
+
+fd:effect_EFF_029 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Bicycle chasis] Porosity in weld bead." ;
+    prov:wasDerivedFrom fd:source_2_14 .
+
+fd:effect_EFF_030 a fmea:Effect ;
+    fmea:effectSeverity 8 ;
+    fmea:effectText "[Welded Bicycle chasis] Wed is misaligned to the joint gap." ;
+    prov:wasDerivedFrom fd:source_2_15 .
+
+fd:effect_EFF_031 a fmea:Effect ;
+    fmea:effectSeverity 8 ;
+    fmea:effectText "[Welded Bicycle chasis] Metallurgical Damage to the work piece." ;
+    prov:wasDerivedFrom fd:source_2_16 .
+
+fd:effect_EFF_032 a fmea:Effect ;
+    fmea:effectSeverity 8 ;
+    fmea:effectText "[Welded Bicycle chasis] Metallurgical Damage to the work piece." ;
+    prov:wasDerivedFrom fd:source_2_18 .
+
+fd:effect_EFF_033 a fmea:Effect ;
+    fmea:effectSeverity 8 ;
+    fmea:effectText "[Welded Bicycle chasis] Wed is misaligned to the joint gap." ;
+    prov:wasDerivedFrom fd:source_2_19 .
+
+fd:effect_EFF_034 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Bicycle chasis] Porosity in weld bead." ;
+    prov:wasDerivedFrom fd:source_2_20 .
+
+fd:effect_EFF_035 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Bicycle chasis] Weak strength of the weld" ;
+    prov:wasDerivedFrom fd:source_2_21 .
+
+fd:effect_EFF_036 a fmea:Effect ;
+    fmea:effectSeverity 3 ;
+    fmea:effectText "[Welded Bicycle chasis] Difficulty faced in performing NDT Inspection" ;
+    prov:wasDerivedFrom fd:source_2_23 .
+
+fd:effect_EFF_037 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Bicycle chasis] Weak strength of the weld" ;
+    prov:wasDerivedFrom fd:source_2_24 .
+
+fd:effect_EFF_039 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Aluminium sheets] Reduced strength of the weld joints" ;
+    prov:wasDerivedFrom fd:source_3_8 .
+
+fd:effect_EFF_040 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Aluminium sheets] Reduced strength of the weld joints" ;
+    prov:wasDerivedFrom fd:source_3_9 .
+
+fd:effect_EFF_043 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Aluminium sheets] Matellurgical degredation of the material near the weld joints" ;
+    prov:wasDerivedFrom fd:source_3_13 .
+
+fd:effect_EFF_044 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Aluminium sheets] Porosity in the weld joints" ;
+    prov:wasDerivedFrom fd:source_3_14 .
+
+fd:effect_EFF_049 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Aluminium Airframe] Porosity in the weld joints." ;
+    prov:wasDerivedFrom fd:source_1_8 .
+
+fd:effect_EFF_050 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Aluminium Airframe] Porosity in the weld joints." ;
+    prov:wasDerivedFrom fd:source_1_9 .
+
+fd:effect_EFF_052 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Aluminium Airframe] Reduced strength of the weld joints" ;
+    prov:wasDerivedFrom fd:source_1_13 .
+
+fd:effect_EFF_053 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Aluminium Airframe] Reduced strength of the weld joints" ;
+    prov:wasDerivedFrom fd:source_1_14 .
+
+fd:effect_EFF_056 a fmea:Effect ;
+    fmea:effectSeverity 8 ;
+    fmea:effectText "[Welded Aluminium Airframe] Matellurgical degredation of the material near the weld joints" ;
+    prov:wasDerivedFrom fd:source_1_22 .
+
+fd:effect_EFF_057 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Aluminium Airframe] Reduced strength of the weld joints" ;
+    prov:wasDerivedFrom fd:source_1_23 .
+
+fd:effect_EFF_062 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Blisk] Poor weld strength" ;
+    prov:wasDerivedFrom fd:source_6_13 .
+
+fd:effect_EFF_063 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Blisk] Poor weld strength" ;
+    prov:wasDerivedFrom fd:source_6_16 .
+
+fd:effect_EFF_064 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Blisk] Poor weld strength" ;
+    prov:wasDerivedFrom fd:source_6_18 .
+
+fd:effect_EFF_065 a fmea:Effect ;
+    fmea:effectSeverity 2 ;
+    fmea:effectText "[Welded Blisk] Increased equipment downtime" ;
+    prov:wasDerivedFrom fd:source_6_22 .
+
+fd:effect_EFF_066 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Blisk] Poor weld strength" ;
+    prov:wasDerivedFrom fd:source_6_25 .
+
+fd:effect_EFF_067 a fmea:Effect ;
+    fmea:effectSeverity 2 ;
+    fmea:effectText "[Welded Blisk] Increased equipment downtime" ;
+    prov:wasDerivedFrom fd:source_6_26 .
+
+fd:effect_EFF_068 a fmea:Effect ;
+    fmea:effectSeverity 8 ;
+    fmea:effectText "[Welded Blisk] Product failure during customer usage" ;
+    prov:wasDerivedFrom fd:source_6_28 .
+
+fd:effect_EFF_071 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Blisk] Poor weld strength" ;
+    prov:wasDerivedFrom fd:source_6_35 .
+
+fd:effect_EFF_072 a fmea:Effect ;
+    fmea:effectSeverity 9 ;
+    fmea:effectText "[Hair Pin Stator] Stator short circuits" ;
+    prov:wasDerivedFrom fd:source_10_8 .
+
+fd:effect_EFF_073 a fmea:Effect ;
+    fmea:effectSeverity 9 ;
+    fmea:effectText "[Hair Pin Stator] Open joints (no conductivity)" ;
+    prov:wasDerivedFrom fd:source_10_9 .
+
+fd:effect_EFF_074 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Hair Pin Stator] Misaligned weld" ;
+    prov:wasDerivedFrom fd:source_10_11 .
+
+fd:effect_EFF_075 a fmea:Effect ;
+    fmea:effectSeverity 9 ;
+    fmea:effectText "[Hair Pin Stator] Stator short circuits" ;
+    prov:wasDerivedFrom fd:source_10_12 .
+
+fd:effect_EFF_076 a fmea:Effect ;
+    fmea:effectSeverity 8 ;
+    fmea:effectText "[Hair Pin Stator] Insufficient weld depth" ;
+    prov:wasDerivedFrom fd:source_10_14 .
+
+fd:effect_EFF_077 a fmea:Effect ;
+    fmea:effectSeverity 9 ;
+    fmea:effectText "[Hair Pin Stator] Stator short circuits" ;
+    prov:wasDerivedFrom fd:source_10_15 .
+
+fd:effect_EFF_078 a fmea:Effect ;
+    fmea:effectSeverity 9 ;
+    fmea:effectText "[Hair Pin Stator] Weak weld strength" ;
+    prov:wasDerivedFrom fd:source_10_17 .
+
+fd:effect_EFF_079 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Hair Pin Stator] Misaligned weld" ;
+    prov:wasDerivedFrom fd:source_10_18 .
+
+fd:effect_EFF_080 a fmea:Effect ;
+    fmea:effectSeverity 9 ;
+    fmea:effectText "[Hair Pin Stator] Open joints (no conductivity)" ;
+    prov:wasDerivedFrom fd:source_10_19 .
+
+fd:effect_EFF_081 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Hair Pin Stator] Copper coil insulation damage" ;
+    prov:wasDerivedFrom fd:source_10_21 .
+
+fd:effect_EFF_082 a fmea:Effect ;
+    fmea:effectSeverity 8 ;
+    fmea:effectText "[Hair Pin Stator] Failure during inservice" ;
+    prov:wasDerivedFrom fd:source_10_23 .
+
+fd:failuremode_Actuator_valve_instability a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:prefLabel "Actuator valve instability" .
+
+fd:failuremode_Asymmetric_weld a fmea:Group_500_ImperfectShape ;
+    skos:altLabel "Assymetric weld" ;
+    skos:prefLabel "Asymmetric weld" .
+
+fd:failuremode_Crooked_or_mis_positioned_wire a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Crooked / mis-positioned wire" ;
+    skos:prefLabel "Crooked or mis-positioned wire" .
+
+fd:failuremode_Electrode_tip_misalignment a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Misaligned electrode tips" ;
+    skos:prefLabel "Electrode tip misalignment" .
+
+fd:failuremode_Excess_clamp_pressure_and_sharp_edges a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Excess clamp pressure; sharp edges" ;
+    skos:prefLabel "Excess clamp pressure and sharp edges" .
+
+fd:failuremode_Excessive_rework a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Excessive rework of weld joints" ;
+    skos:prefLabel "Excessive rework" .
+
+fd:failuremode_Excessive_welding_power a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Excessive power" ;
+    skos:prefLabel "Excessive welding power" .
+
+fd:failuremode_Failure_to_act_on_FDI_notification a fmea:InspectionOrMonitoringFailure ;
+    skos:prefLabel "Failure to act on FDI notification" .
+
+fd:failuremode_Faulty_guidance a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Faulty Guidance" ;
+    skos:prefLabel "Faulty guidance" .
+
+fd:failuremode_Faulty_wire_contact a fmea:ProcessSetupOrEquipmentFailure ;
+    fmea:lowConfidenceMapping true ;
+    skos:altLabel "Faulty wire Contact" ;
+    skos:prefLabel "Faulty wire contact" .
+
+fd:failuremode_Improper_cooling_of_workpiece a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:prefLabel "Improper cooling of workpiece" .
+
+fd:failuremode_Improper_electrical_conduction a fmea:ProcessSetupOrEquipmentFailure ;
+    fmea:lowConfidenceMapping true ;
+    skos:altLabel "Improper electric conduction" ;
+    skos:prefLabel "Improper electrical conduction" .
+
+fd:failuremode_Improper_post_weld_heat_treatment a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Improper heat treatment of weld joints" ;
+    skos:prefLabel "Improper post-weld heat treatment" .
+
+fd:failuremode_Missed_spot_weld a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Spot is missed during welding deviating from WPS" ;
+    skos:prefLabel "Missed spot weld" .
+
+fd:failuremode_Poor_electrode_preparation a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Poor Electrode Preperation" ;
+    skos:prefLabel "Poor electrode preparation" .
+
+fd:failuremode_Porosity a fmea:Group_200_Cavities ;
+    skos:altLabel "Weld porosity" ;
+    skos:prefLabel "Porosity" .
+
+fd:failuremode_Process_deviations_cannot_be_analysed a fmea:InspectionOrMonitoringFailure ;
+    skos:altLabel "Prevents Analysis of Process deviations" ;
+    skos:prefLabel "Process deviations cannot be analysed" .
+
+fd:failuremode_Slow_oscillation_frequency_during_hold_time a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Slow frequency oscillation during hold time" ;
+    skos:prefLabel "Slow oscillation frequency during hold time" .
+
+fd:failuremode_Spot_position_deviation a fmea:Group_500_ImperfectShape ;
+    skos:altLabel "Spot  Position not as  per  drawing" ;
+    skos:prefLabel "Spot position deviation" .
+
+fd:failuremode_Unstable_wire_feed a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Instable Wire Feed during welding" ;
+    skos:prefLabel "Unstable wire feed" .
+
+fd:failuremode_Workpiece_surface_contamination a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Residual contamination on the workpiece area" ;
+    skos:prefLabel "Workpiece surface contamination" .
+
+fd:failuremode_Wrong_wire_pair_contacted a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Wrong pair contacted" ;
+    skos:prefLabel "Wrong wire pair contacted" .
+
+fd:material_Copper a fmea:Material ;
+    rdfs:label "Copper" ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q753> .
+
+fd:origin_Cobot_Interface a fmea:Equipment ;
+    skos:prefLabel "Cobot Interface" .
+
+fd:origin_Cooling_Bed a fmea:Equipment ;
+    skos:altLabel "Cooling  Bed" ;
+    skos:prefLabel "Cooling Bed" .
+
+fd:origin_Filler_Material a fmea:InputProduct ;
+    skos:prefLabel "Filler Material" .
+
+fd:origin_Forming_Mill a fmea:Equipment ;
+    skos:prefLabel "Forming Mill" .
+
+fd:origin_Handheld_Teaching_Tool a fmea:Equipment ;
+    fmea:lowConfidenceMapping true ;
+    skos:altLabel "Handheld teaching tool" ;
+    skos:prefLabel "Handheld Teaching Tool" .
+
+fd:origin_High_frequency_Electrodes a fmea:Tooling ;
+    skos:altLabel "High frequency Electrodes" ;
+    skos:prefLabel "High-frequency Electrodes" .
+
+fd:origin_Shearing_Machine a fmea:Equipment ;
+    skos:altLabel "Shearing machine" ;
+    skos:prefLabel "Shearing Machine" .
+
+fd:origin_Shielding_Gas a fmea:InputProduct ;
+    skos:prefLabel "Shielding Gas" .
+
+fd:origin_Tungsten_Electrode a fmea:Tooling ;
+    skos:prefLabel "Tungsten Electrode" .
+
+fd:process_High_Frequency_Electric_Resistance_Welding a fmea:ResistanceWelding ;
+    rdfs:label "High-Frequency Electric Resistance Welding" ;
+    skos:broadMatch <http://www.wikidata.org/entity/Q968702> .
+
+fd:process_Laser_Beam_Welding a fmea:BeamWelding ;
+    rdfs:label "Laser Beam Welding" ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q937468> .
+
+fd:process_Linear_Friction_Welding a fmea:FrictionWelding ;
+    rdfs:label "Linear Friction Welding" ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q104841585> .
+
+fd:process_MIG_Welding a fmea:ArcWelding ;
+    rdfs:label "MIG Welding" ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q1765723> .
+
+fd:process_Resistance_Spot_Welding a fmea:ResistanceWelding ;
+    rdfs:label "Resistance Spot Welding" ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q2327972> .
+
+fd:product_Welded_Aluminium_Airframe a fmea:Product ;
+    rdfs:label "Welded Aluminium Airframe" .
+
+fd:product_Welded_Aluminium_Bicycle_chassis a fmea:Product ;
+    rdfs:label "Welded Aluminium Bicycle chassis" .
+
+fd:product_Welded_Hairpin_Stator a fmea:Product ;
+    rdfs:label "Welded Hairpin Stator" .
+
+fd:product_Welded_Steel_Car_Chassis a fmea:Product ;
+    rdfs:label "Welded Steel Car Chassis" .
+
+fd:product_Welded_Steel_Pipes a fmea:Product ;
+    rdfs:label "Welded Steel Pipes" .
+
+fd:product_Welded_Steel_blade_to_disks a fmea:Product ;
+    rdfs:label "Welded Steel blade to disks" .
+
+fd:product_Welded_aluminium_plates a fmea:Product ;
+    rdfs:label "Welded aluminium plates" .
+
+fd:source_1_11 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 10 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 11 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_17 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 16 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 17 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_18 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 16 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 18 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_20 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 19 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 20 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_26 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 25 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 26 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_27 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 25 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 27 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_28 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 25 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 28 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_29 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 25 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 29 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_27 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 26 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 27 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_14 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 13 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 14 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_17 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 16 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 17 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_20 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 19 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 20 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_21 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 19 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 21 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_22 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 19 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 22 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_23 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 19 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 23 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_26 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 25 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 26 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_27 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 25 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 27 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_12 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 11 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 12 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_13 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 11 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 13 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_15 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 14 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 15 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_17 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 16 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 17 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_20 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 19 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 20 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_22 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 21 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 22 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_23 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 21 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 23 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_25 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 24 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 25 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_26 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 24 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 26 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_28 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 27 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 28 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_29 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 27 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 29 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_32 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 31 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 32 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_35 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 34 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 35 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_37 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 36 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 37 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_12 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 11 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 12 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_15 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 14 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 15 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_16 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 14 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 16 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_18 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 17 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 18 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_21 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 20 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 21 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_22 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 20 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 22 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_25 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 24 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 25 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_9 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 8 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 9 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_26 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 25 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 26 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_33 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 32 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 33 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_34 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 32 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 34 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_9 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 8 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 9 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:step_10_Inspection a fmea:ProcessStep ;
+    rdfs:label "Inspection" .
+
+fd:step_10_Post_weld_Processing a fmea:ProcessStep ;
+    rdfs:label "Post-weld Processing" .
+
+fd:step_6_Visual_Inspection a fmea:ProcessStep ;
+    rdfs:label "Visual Inspection" .
+
+fd:control_detection_0fc4c79662 a fmea:DetectionControl ;
+    fmea:controlText "Scheduled Validation Audits" .
+
+fd:control_detection_2929342bfa a fmea:DetectionControl ;
+    fmea:controlText "Pre-clamp checks" .
+
+fd:control_detection_495f3fb9d9 a fmea:DetectionControl ;
+    fmea:controlText "Verify filler certs vs WPS; visual check for corrosion/oxidation; audit material log" .
+
+fd:control_detection_53afadc868 a fmea:DetectionControl ;
+    fmea:controlText "FDI detection + maintenance ticketing" .
+
+fd:control_detection_60c31a4e1b a fmea:DetectionControl ;
+    fmea:controlText "Clear intervention SOPs," .
+
+fd:control_detection_737bbbc3ef a fmea:DetectionControl ;
+    fmea:controlText "NDT Certification" .
+
+fd:control_detection_83d8d3941e a fmea:DetectionControl ;
+    fmea:controlText "Welder Certification" .
+
+fd:control_detection_a0d2730f27 a fmea:DetectionControl ;
+    fmea:controlText "Check interpass log sheets; inspector verifies before each pass" .
+
+fd:control_detection_bc10f6e15a a fmea:DetectionControl ;
+    fmea:controlText "Fixture verification on CMM" .
+
+fd:control_detection_eb65b4226c a fmea:DetectionControl ;
+    fmea:controlText "In-process monitoring (arc voltage/heat input logs); visual arc monitoring; trial weld coupon check" .
+
+fd:control_detection_faf8a66b10 a fmea:DetectionControl ;
+    fmea:controlText "Cable inspections" .
+
+fd:control_prevention_17423b9f7a a fmea:PreventionControl ;
+    fmea:controlText "Controller diagnostics, closed-loop tuning" .
+
+fd:control_prevention_4c11bc63f5 a fmea:PreventionControl ;
+    fmea:controlText "Use temp sticks/IR pyrometer; enforce cooling intervals" .
+
+fd:control_prevention_7bbf2586f6 a fmea:PreventionControl ;
+    fmea:controlText "Robot teaching as per Process checklist" .
+
+fd:control_prevention_a10ff2bc80 a fmea:PreventionControl ;
+    fmea:controlText "EMI shielding, sensor redundancy, FDI spike filter thresholds" .
+
+fd:control_prevention_a5f3831c4e a fmea:PreventionControl ;
+    fmea:controlText "Color-code filler rods; store in dry cabinet; FIFO usage; material cert check" .
+
+fd:control_prevention_d2fc654d68 a fmea:PreventionControl ;
+    fmea:controlText "Lock parameter ranges in machine; welder certification; pre-job training" .
+
+fd:control_prevention_df2ac9c0b6 a fmea:PreventionControl ;
+    fmea:controlText "Standard prep procedure" .
+
+fd:control_prevention_e261dee6b4 a fmea:PreventionControl ;
+    fmea:controlText "VIM workshops, operator training on FDI" .
+
+fd:effect_EFF_001 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Steel pipe] Weak weld seam of the work piece" ;
+    prov:wasDerivedFrom fd:source_5_8 .
+
+fd:effect_EFF_002 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Steel pipe] Weak weld seam of the work piece" ;
+    prov:wasDerivedFrom fd:source_5_11 .
+
+fd:effect_EFF_003 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Steel pipe] Weak weld seam of the work piece" ;
+    prov:wasDerivedFrom fd:source_5_14 .
+
+fd:effect_EFF_004 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Steel pipe] Reduced Mettalurgical strength" ;
+    prov:wasDerivedFrom fd:source_5_15 .
+
+fd:effect_EFF_005 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Steel pipe] Dimensional Inaccuracy of the workpiece" ;
+    prov:wasDerivedFrom fd:source_5_17 .
+
+fd:effect_EFF_007 a fmea:Effect ;
+    fmea:effectSeverity 8 ;
+    fmea:effectText "[Welded Steel pipe] Potential in-service failure" ;
+    prov:wasDerivedFrom fd:source_5_24 .
+
+fd:effect_EFF_010 a fmea:Effect ;
+    fmea:effectSeverity 9 ;
+    fmea:effectText "[Welded steel car chasis ] Workpiece failure at weld area" ;
+    prov:wasDerivedFrom fd:source_4_11 .
+
+fd:effect_EFF_011 a fmea:Effect ;
+    fmea:effectSeverity 5 ;
+    fmea:effectText "[Welded steel car chasis ] Weak weld strength" ;
+    prov:wasDerivedFrom fd:source_4_13 .
+
+fd:effect_EFF_012 a fmea:Effect ;
+    fmea:effectSeverity 5 ;
+    fmea:effectText "[Welded steel car chasis ] Weak weld strength" ;
+    prov:wasDerivedFrom fd:source_4_14 .
+
+fd:effect_EFF_013 a fmea:Effect ;
+    fmea:effectSeverity 9 ;
+    fmea:effectText "[Welded steel car chasis ] Workpiece failure at weld area" ;
+    prov:wasDerivedFrom fd:source_4_16 .
+
+fd:effect_EFF_014 a fmea:Effect ;
+    fmea:effectSeverity 9 ;
+    fmea:effectText "[Welded steel car chasis ] Workpiece failure at weld area" ;
+    prov:wasDerivedFrom fd:source_4_19 .
+
+fd:effect_EFF_017 a fmea:Effect ;
+    fmea:effectSeverity 9 ;
+    fmea:effectText "[Welded steel car chasis ] Workpiece failure at weld area" ;
+    prov:wasDerivedFrom fd:source_4_27 .
+
+fd:effect_EFF_018 a fmea:Effect ;
+    fmea:effectSeverity 5 ;
+    fmea:effectText "[Welded steel car chasis ] Weak weld strength" ;
+    prov:wasDerivedFrom fd:source_4_29 .
+
+fd:effect_EFF_019 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded steel car chasis ] In-service material failure" ;
+    prov:wasDerivedFrom fd:source_4_31 .
+
+fd:effect_EFF_038 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Bicycle chasis] Material failure during service" ;
+    prov:wasDerivedFrom fd:source_2_26 .
+
+fd:effect_EFF_041 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Aluminium sheets] Reduced strength of the weld joints" ;
+    prov:wasDerivedFrom fd:source_3_11 .
+
+fd:effect_EFF_042 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Aluminium sheets] Porosity in the weld joints" ;
+    prov:wasDerivedFrom fd:source_3_12 .
+
+fd:effect_EFF_045 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Aluminium sheets] Material faliure in service" ;
+    prov:wasDerivedFrom fd:source_3_16 .
+
+fd:effect_EFF_051 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Aluminium Airframe] Reduced strength of the weld joints" ;
+    prov:wasDerivedFrom fd:source_1_10 .
+
+fd:effect_EFF_055 a fmea:Effect ;
+    fmea:effectSeverity 8 ;
+    fmea:effectText "[Welded Aluminium Airframe] Matellurgical degredation of the material near the weld joints" ;
+    prov:wasDerivedFrom fd:source_1_19 .
+
+fd:effect_EFF_061 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Blisk] Weld misaligned to the workpieces" ;
+    prov:wasDerivedFrom fd:source_6_8 .
+
+fd:effect_EFF_069 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Blisk] Poor weld strength" ;
+    prov:wasDerivedFrom fd:source_6_32 .
+
+fd:effect_EFF_070 a fmea:Effect ;
+    fmea:effectSeverity 2 ;
+    fmea:effectText "[Welded Blisk] Increased equipment downtime" ;
+    prov:wasDerivedFrom fd:source_6_33 .
+
+fd:failuremode_Contaminated_shielding_gas a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Contaminated Shielding Gas",
+        "Contamination of shielding gas" ;
+    skos:prefLabel "Contaminated shielding gas" .
+
+fd:failuremode_Inadequate_shielding_gas_coverage a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Improper shielding gas flow during welding",
+        "Poor shielding during the MIG welding" ;
+    skos:prefLabel "Inadequate shielding gas coverage" .
+
+fd:failuremode_Incorrect_joint_gap_dimension a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Incorrect Dimension of Gap of the workpiece" ;
+    skos:prefLabel "Incorrect joint gap dimension" .
+
+fd:failuremode_Incorrect_welding_parameter_setup a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Incorrect parameter setup" ;
+    skos:prefLabel "Incorrect welding parameter setup" .
+
+fd:failuremode_Irregular_weld_surface a fmea:Group_500_ImperfectShape ;
+    skos:altLabel "Improper weld surface",
+        "Poor finish of weld surface on the workpiece" ;
+    skos:prefLabel "Irregular weld surface" .
+
+fd:failuremode_Seam_misalignment_during_forming a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:prefLabel "Seam misalignment during forming" .
+
+fd:failuremode_Spot_not_round a fmea:Group_500_ImperfectShape ;
+    skos:prefLabel "Spot not round" .
+
+fd:failuremode_Uneven_strip_edges_after_shearing a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:prefLabel "Uneven strip edges after shearing" .
+
+fd:failuremode_Welding_electrode_misalignment a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Metal Electrode Misalignment",
+        "Offcentre electrode to the joint gap" ;
+    skos:prefLabel "Welding electrode misalignment" .
+
+fd:failuremode_Workpiece_joint_misalignment a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Misalignment of workpiece joint",
+        "Misalignment of workpiece joints during welding" ;
+    skos:prefLabel "Workpiece joint misalignment" .
+
+fd:failuremode_Wrong_filler_alloy a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Wrong Filler Alloy" ;
+    skos:prefLabel "Wrong filler alloy" .
+
+fd:origin_Jigs_and_Fixtures a fmea:Tooling ;
+    skos:altLabel "Fixtures" ;
+    skos:prefLabel "Jigs and Fixtures" .
+
+fd:origin_Quality_Inspector a fmea:HumanActor ;
+    skos:altLabel "Weld Inspector" ;
+    skos:prefLabel "Quality Inspector" .
+
+fd:origin_Trimming_Tool a fmea:Tooling ;
+    skos:altLabel "Trimming tool" ;
+    skos:prefLabel "Trimming Tool" .
+
+fd:origin_Work_Piece a fmea:InputProduct ;
+    skos:prefLabel "Work Piece" .
+
+fd:process_TIG_Welding a fmea:ArcWelding ;
+    rdfs:label "TIG Welding" ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q1627310> .
+
+fd:source_10_11 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 11 ;
+    fmea:sourceFile "Hair pin stator welding.xlsx" ;
+    fmea:sourceRowNumber 11 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_10_12 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 12 ;
+    fmea:sourceFile "Hair pin stator welding.xlsx" ;
+    fmea:sourceRowNumber 12 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_10_14 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 14 ;
+    fmea:sourceFile "Hair pin stator welding.xlsx" ;
+    fmea:sourceRowNumber 14 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_10_15 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 15 ;
+    fmea:sourceFile "Hair pin stator welding.xlsx" ;
+    fmea:sourceRowNumber 15 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_10_17 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 17 ;
+    fmea:sourceFile "Hair pin stator welding.xlsx" ;
+    fmea:sourceRowNumber 17 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_10_18 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 18 ;
+    fmea:sourceFile "Hair pin stator welding.xlsx" ;
+    fmea:sourceRowNumber 18 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_10_19 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 19 ;
+    fmea:sourceFile "Hair pin stator welding.xlsx" ;
+    fmea:sourceRowNumber 19 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_10_21 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 21 ;
+    fmea:sourceFile "Hair pin stator welding.xlsx" ;
+    fmea:sourceRowNumber 21 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_10_23 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 23 ;
+    fmea:sourceFile "Hair pin stator welding.xlsx" ;
+    fmea:sourceRowNumber 23 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_10_8 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 8 ;
+    fmea:sourceFile "Hair pin stator welding.xlsx" ;
+    fmea:sourceRowNumber 8 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_10_9 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 9 ;
+    fmea:sourceFile "Hair pin stator welding.xlsx" ;
+    fmea:sourceRowNumber 9 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_10 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 10 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 10 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_13 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 13 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 13 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_14 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 14 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 14 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_16 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 16 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 16 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_19 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 19 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 19 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_22 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 22 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 22 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_23 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 23 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 23 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_25 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 25 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 25 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_8 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 8 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 8 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_1_9 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 9 ;
+    fmea:sourceFile "Manual TIG welding of an Aluminium Airframe.xlsx" ;
+    fmea:sourceRowNumber 9 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_10 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 10 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 10 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_12 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 12 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 12 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_13 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 13 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 13 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_14 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 14 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 14 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_15 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 15 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 15 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_16 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 16 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 16 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_18 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 18 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 18 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_19 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 19 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 19 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_20 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 20 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 20 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_21 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 21 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 21 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_23 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 23 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 23 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_24 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 24 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 24 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_26 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 26 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 26 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_8 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 8 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 8 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_2_9 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 9 ;
+    fmea:sourceFile "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" ;
+    fmea:sourceRowNumber 9 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_11 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 11 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 11 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_12 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 11 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 12 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_13 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 13 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 13 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_16 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 16 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 16 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_19 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 19 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 19 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_25 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 25 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 25 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_8 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 8 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 8 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_3_9 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 9 ;
+    fmea:sourceFile "TIG welding of Aluminium sheets assisted by Cobot.xlsx" ;
+    fmea:sourceRowNumber 9 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_11 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 11 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 11 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_14 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 14 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 14 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_16 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 16 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 16 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_19 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 19 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 19 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_21 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 21 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 21 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_24 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 24 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 24 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_27 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 27 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 27 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_31 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 31 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 31 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_34 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 34 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 34 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_36 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 36 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 36 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_8 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 8 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 8 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_4_9 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 9 ;
+    fmea:sourceFile "Spot Welding of steel car chasis conducted by robot.xlsx" ;
+    fmea:sourceRowNumber 9 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_11 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 11 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 11 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_14 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 14 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 14 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_17 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 17 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 17 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_20 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 20 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 20 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_24 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 24 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 24 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_5_8 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 8 ;
+    fmea:sourceFile "Automated electric resistance welding of steel sheet.xlsx" ;
+    fmea:sourceRowNumber 8 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_13 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 13 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 13 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_16 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 16 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 16 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_18 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 18 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 18 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_22 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 22 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 22 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_25 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 25 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 25 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_28 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 28 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 28 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_32 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 32 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 32 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_35 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 35 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 35 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:source_6_8 a fmea:SourceRow ;
+    fmea:failureModeRowNumber 8 ;
+    fmea:sourceFile "Automated Friction welding of Steel blades to disk.xlsx" ;
+    fmea:sourceRowNumber 8 ;
+    fmea:sourceSheet "FMEA Form" .
+
+fd:step_10_Pairing a fmea:ProcessStep ;
+    rdfs:label "Pairing" .
+
+fd:step_10_Positioning a fmea:ProcessStep ;
+    rdfs:label "Positioning" .
+
+fd:step_10_Preperation a fmea:ProcessStep ;
+    rdfs:label "Preperation" .
+
+fd:step_1_Postweld_Treatment a fmea:ProcessStep ;
+    rdfs:label "Postweld Treatment" .
+
+fd:step_1_Welding_Setup a fmea:ProcessStep ;
+    rdfs:label "Welding Setup" .
+
+fd:step_2_Inspection a fmea:ProcessStep ;
+    rdfs:label "Inspection" .
+
+fd:step_2_Post_weld_Processing a fmea:ProcessStep ;
+    rdfs:label "Post-weld Processing" .
+
+fd:step_3_Inspection_for_errors a fmea:ProcessStep ;
+    rdfs:label "Inspection for errors" .
+
+fd:step_3_Joint_preperation a fmea:ProcessStep ;
+    rdfs:label "Joint preperation" .
+
+fd:step_4_Maintenance_and_Quality_Feedback a fmea:ProcessStep ;
+    rdfs:label "Maintenance and Quality Feedback" .
+
+fd:step_4_Post_Weld_Inspection a fmea:ProcessStep ;
+    rdfs:label "Post-Weld Inspection" .
+
+fd:step_4_Welding_Preperation a fmea:ProcessStep ;
+    rdfs:label "Welding Preperation" .
+
+fd:step_5_Steel_strip_Preperation a fmea:ProcessStep ;
+    rdfs:label "Steel strip Preperation" .
+
+fd:step_5_Steel_strip_forming a fmea:ProcessStep ;
+    rdfs:label "Steel strip forming" .
+
+fd:step_5_Weld_Inspection a fmea:ProcessStep ;
+    rdfs:label "Weld Inspection" .
+
+fd:step_6_Fixture_setup a fmea:ProcessStep ;
+    rdfs:label "Fixture setup" .
+
+fd:step_6_Welding_preperation_and_setup a fmea:ProcessStep ;
+    rdfs:label "Welding preperation and setup" .
+
+fd:control_detection_1468fcdbb1 a fmea:DetectionControl ;
+    fmea:controlText "Frequent Calibration" .
+
+fd:control_prevention_2015302826 a fmea:PreventionControl ;
+    fmea:controlText "Tip dressing after 100 spots" .
+
+fd:control_prevention_ecec1f0db8 a fmea:PreventionControl ;
+    fmea:controlText "Operator training" .
+
+fd:effect_EFF_006 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Steel pipe] Dimensional Inaccuracy of the workpiece" ;
+    prov:wasDerivedFrom fd:source_5_20 .
+
+fd:effect_EFF_015 a fmea:Effect ;
+    fmea:effectSeverity 4 ;
+    fmea:effectText "[Welded steel car chasis ] Poor surfacce finish" ;
+    prov:wasDerivedFrom fd:source_4_21 .
+
+fd:effect_EFF_016 a fmea:Effect ;
+    fmea:effectSeverity 4 ;
+    fmea:effectText "[Welded steel car chasis ] Poor surfacce finish" ;
+    prov:wasDerivedFrom fd:source_4_24 .
+
+fd:effect_EFF_048 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Aluminium sheets] Reduced strength of the weld joints" ;
+    prov:wasDerivedFrom fd:source_3_25 .
+
+fd:effect_EFF_054 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Aluminium Airframe] Reduced strength of the weld joints" ;
+    prov:wasDerivedFrom fd:source_1_16 .
+
+fd:effect_EFF_058 a fmea:Effect ;
+    fmea:effectSeverity 8 ;
+    fmea:effectText "[Welded Aluminium Airframe] Matellurgical degredation of the material near the weld joints" ;
+    prov:wasDerivedFrom fd:source_1_25 .
+
+fd:effect_EFF_059 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Aluminium Airframe] Reduced strength of the weld joints" ;
+    prov:wasDerivedFrom fd:source_1_27 .
+
+fd:effect_EFF_060 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Aluminium Airframe] Porosity in the weld joints." ;
+    prov:wasDerivedFrom fd:source_1_29 .
+
+fd:failuremode_Excessive_heat_input_to_workpiece a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Excess heat transfer to workpiece",
+        "Increased Heat transfer to workpiece" ;
+    skos:prefLabel "Excessive heat input to workpiece" .
+
+fd:failuremode_Excessive_spot_penetration a fmea:Group_500_ImperfectShape ;
+    skos:altLabel "Spot penetrated too deep into weld surface" ;
+    skos:prefLabel "Excessive spot penetration" .
+
+fd:failuremode_Incomplete_weld_bead_removal a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:prefLabel "Incomplete weld bead removal" .
+
+fd:failuremode_Random_frequency_spike_during_oscillation a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:prefLabel "Random frequency spike during oscillation" .
+
+fd:failuremode_Workpiece_movement_during_welding a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Movement of workpiece during welding",
+        "Probable instablity of the workpiece during the welding" ;
+    skos:prefLabel "Workpiece movement during welding" .
+
+fd:material_Aluminium a fmea:Material ;
+    rdfs:label "Aluminium" ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q663> .
+
+fd:material_Steel a fmea:Material ;
+    rdfs:label "Steel" ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q11427> .
+
+fd:step_10_Welding a fmea:ProcessStep ;
+    rdfs:label "Welding" .
+
+fd:step_1_Postweld_Inspection a fmea:ProcessStep ;
+    rdfs:label "Postweld Inspection" .
+
+fd:step_2_Workstation_setup a fmea:ProcessStep ;
+    rdfs:label "Workstation setup" .
+
+fd:step_3_Rework a fmea:ProcessStep ;
+    rdfs:label "Rework" .
+
+fd:step_3_Robotic_seam_welding a fmea:ProcessStep ;
+    rdfs:label "Robotic seam welding" .
+
+fd:step_5_Weld_Seam_Smoothing_De_beading a fmea:ProcessStep ;
+    rdfs:label "Weld Seam Smoothing / De-beading" .
+
+fd:step_6_Friction_welding a fmea:ProcessStep ;
+    rdfs:label "Friction welding" .
+
+fd:step_6_Rework a fmea:ProcessStep ;
+    rdfs:label "Rework" .
+
+fd:control_detection_387881c2d2 a fmea:DetectionControl ;
+    fmea:controlText "Carbon  testing" .
+
+fd:control_prevention_99a1383f5b a fmea:PreventionControl ;
+    fmea:controlText "Scheduled Maintanance" .
+
+fd:control_prevention_ee2b24b601 a fmea:PreventionControl ;
+    fmea:controlText "Scheduled Training" .
+
+fd:effect_EFF_046 a fmea:Effect ;
+    fmea:effectSeverity 6 ;
+    fmea:effectText "[Welded Aluminium sheets] Reduced strength of the weld joints" ;
+    prov:wasDerivedFrom fd:source_3_19 .
+
+fd:effect_EFF_047 a fmea:Effect ;
+    fmea:effectSeverity 7 ;
+    fmea:effectText "[Welded Aluminium sheets] Matellurgical degredation of the material near the weld joints" ;
+    prov:wasDerivedFrom fd:source_3_20 .
+
+fd:failuremode_Incorrect_torch_path_trajectory a fmea:ProcessSetupOrEquipmentFailure ;
+    skos:altLabel "Incorrect path trajectory of the welding torch" ;
+    skos:prefLabel "Incorrect torch path trajectory" .
+
+fd:failuremode_Insufficient_spot_weld_strength a fmea:Group_400_LackOfFusion ;
+    fmea:lowConfidenceMapping true ;
+    skos:altLabel "Weak spot strength in weld seam" ;
+    skos:prefLabel "Insufficient spot weld strength" .
+
+fd:failuremode_Spot_burr a fmea:Group_500_ImperfectShape ;
+    skos:altLabel "Spot burr present in welding seam" ;
+    skos:prefLabel "Spot burr" .
+
+fd:origin_Welding_Cobot a fmea:Equipment ;
+    skos:prefLabel "Welding Cobot" .
+
+fd:step_1_Welding_Preperation a fmea:ProcessStep ;
+    rdfs:label "Welding Preperation" .
+
+fd:step_2_Welding a fmea:ProcessStep ;
+    rdfs:label "Welding" .
+
+fd:step_3_Path_correction_improvement a fmea:ProcessStep ;
+    rdfs:label "Path correction/improvement" .
+
+fd:step_5_High_Frequency_Electric_Resistance_Welding a fmea:ProcessStep ;
+    rdfs:label "High-Frequency Electric Resistance Welding" .
+
+fd:control_detection_34b5fab4f2 a fmea:DetectionControl ;
+    fmea:controlText "Visual verification" .
+
+fd:failuremode_Burn_through a fmea:Group_500_ImperfectShape ;
+    skos:altLabel "Burnt spot into the workpiece",
+        "Excessive Burn-Through / Overheating at Seam" ;
+    skos:prefLabel "Burn-through" .
+
+fd:origin_NDT_Equipment a fmea:Equipment ;
+    skos:prefLabel "NDT Equipment" .
+
+fd:origin_Supervisor a fmea:HumanActor ;
+    skos:prefLabel "Supervisor" .
+
+fd:step_1_Welding_Execution a fmea:ProcessStep ;
+    rdfs:label "Welding Execution" .
+
+fd:step_2_Preperation a fmea:ProcessStep ;
+    rdfs:label "Preperation" .
+
+fd:control_detection_90f9b69fcb a fmea:DetectionControl ;
+    fmea:controlText "Inspection" .
+
+fd:failuremode_Weld_bead_profile_deviation a fmea:Group_500_ImperfectShape ;
+    skos:altLabel "Inconsistent thickness of weld bead throughout the welding gap",
+        "Weld bead is deviated from desired bead profile" ;
+    skos:prefLabel "Weld bead profile deviation" .
+
+fd:step_4_Welding_Setup a fmea:ProcessStep ;
+    rdfs:label "Welding Setup" .
+
+fd:failuremode_Incomplete_fusion a fmea:Group_400_LackOfFusion ;
+    skos:altLabel "Incomplete Fusion at Weld Seam",
+        "Incomplete fusion of workpiece to the filler material",
+        "Incomplete material fusion in weld joints",
+        "Lack of Fusion of workpiece to filler material" ;
+    skos:prefLabel "Incomplete fusion" .
+
+fd:control_detection_a9b2857f97 a fmea:DetectionControl ;
+    fmea:controlText "setting of online parameter display" .
+
+fd:step_4_Spot_Welding_Execution a fmea:ProcessStep ;
+    rdfs:label "Spot Welding Execution" .
+
+fd:case_10 a fmea:Case ;
+    rdfs:label "Semi automated stator Hairpin wire welding." ;
+    fmea:jointType "not stated" ;
+    fmea:jointTypeBasis fmea:basis_not_stated ;
+    fmea:materialBasis fmea:basis_inferred ;
+    fmea:moduleName "Hairpin Stator" ;
+    fmea:moduleNameBasis fmea:basis_annotation ;
+    fmea:processBasis fmea:basis_inferred ;
+    fmea:processEvidence "Hair pin stator welding.xlsx A14; J14; M15" ;
+    fmea:producesProduct fd:product_Welded_Hairpin_Stator ;
+    fmea:usesMaterial fd:material_Copper ;
+    fmea:usesProcess fd:process_Laser_Beam_Welding ;
+    dcterms:source "Hair pin stator welding.xlsx" ;
+    skos:note "The docx names no welding method. Laser beam welding is inferred from three cells: A14 (function 'Laser Guidance and Parameterization') and J14 (cause 'Miscalibrated optics in the equipment') and M15 (detection control 'Laser power monitoring')." .
+
+fd:case_6 a fmea:Case ;
+    rdfs:label "Automated Friction Welding of the Steel blade and disk" ;
+    fmea:jointType "not stated" ;
+    fmea:jointTypeBasis fmea:basis_not_stated ;
+    fmea:materialBasis fmea:basis_docx ;
+    fmea:moduleName "Steel Blade-Disk Assembly" ;
+    fmea:moduleNameBasis fmea:basis_annotation ;
+    fmea:processBasis fmea:basis_docx ;
+    fmea:producesProduct fd:product_Welded_Steel_blade_to_disks ;
+    fmea:usesMaterial fd:material_Steel ;
+    fmea:usesProcess fd:process_Linear_Friction_Welding ;
+    dcterms:source "Automated Friction welding of Steel blades to disk.xlsx" .
+
+fd:origin_Robot a fmea:Equipment ;
+    skos:prefLabel "Robot" .
+
+fd:case_5 a fmea:Case ;
+    rdfs:label "Automated Electric Resistance Welding for Steel Pipes" ;
+    fmea:jointType "Longitudinal Seam Joint" ;
+    fmea:jointTypeBasis fmea:basis_docx ;
+    fmea:materialBasis fmea:basis_docx ;
+    fmea:moduleName "Steel Pipe / Sheet Assembly" ;
+    fmea:moduleNameBasis fmea:basis_annotation ;
+    fmea:processBasis fmea:basis_docx ;
+    fmea:producesProduct fd:product_Welded_Steel_Pipes ;
+    fmea:usesMaterial fd:material_Steel ;
+    fmea:usesProcess fd:process_High_Frequency_Electric_Resistance_Welding ;
+    dcterms:source "Automated electric resistance welding of steel sheet.xlsx" .
+
+fd:control_prevention_ba1966ecdf a fmea:PreventionControl ;
+    fmea:controlText "Process qualification Report" .
+
+fd:failuremode_Undetected_weld_defects a fmea:InspectionOrMonitoringFailure ;
+    skos:altLabel "Accepted defects due to incomplete/inaccurate NDT inspection",
+        "Defect present in weld joints overlooked",
+        "Missed detection of weld defect",
+        "Undected defects",
+        "Undetected Defects",
+        "Undetected weld surface defects",
+        "Unidentified Defects" ;
+    skos:prefLabel "Undetected weld defects" .
+
+fd:case_3 a fmea:Case ;
+    rdfs:label "TIG welding of Aluminium sheets assisted by Cobot" ;
+    fmea:jointType "Butt Weld" ;
+    fmea:jointTypeBasis fmea:basis_unverified ;
+    fmea:materialBasis fmea:basis_docx ;
+    fmea:moduleName "Aluminium Sheet Structure" ;
+    fmea:moduleNameBasis fmea:basis_annotation ;
+    fmea:processBasis fmea:basis_docx ;
+    fmea:producesProduct fd:product_Welded_aluminium_plates ;
+    fmea:usesMaterial fd:material_Aluminium ;
+    fmea:usesProcess fd:process_TIG_Welding ;
+    dcterms:source "TIG welding of Aluminium sheets assisted by Cobot.xlsx" .
+
+fd:case_1 a fmea:Case ;
+    rdfs:label "Manual Aluminium airframe TIG welding." ;
+    fmea:jointType "not stated" ;
+    fmea:jointTypeBasis fmea:basis_not_stated ;
+    fmea:materialBasis fmea:basis_docx ;
+    fmea:moduleName "Aluminium Airframe" ;
+    fmea:moduleNameBasis fmea:basis_annotation ;
+    fmea:processBasis fmea:basis_docx ;
+    fmea:producesProduct fd:product_Welded_Aluminium_Airframe ;
+    fmea:usesMaterial fd:material_Aluminium ;
+    fmea:usesProcess fd:process_TIG_Welding ;
+    dcterms:source "Manual TIG welding of an Aluminium Airframe.xlsx" .
+
+fd:case_2 a fmea:Case ;
+    rdfs:label "Semi automatic Aluminium Bicycle chasis MIG welding." ;
+    fmea:jointType "Fillet Weld" ;
+    fmea:jointTypeBasis fmea:basis_unverified ;
+    fmea:materialBasis fmea:basis_docx ;
+    fmea:moduleName "Aluminium Bicycle Frame" ;
+    fmea:moduleNameBasis fmea:basis_annotation ;
+    fmea:processBasis fmea:basis_docx ;
+    fmea:producesProduct fd:product_Welded_Aluminium_Bicycle_chassis ;
+    fmea:usesMaterial fd:material_Aluminium ;
+    fmea:usesProcess fd:process_MIG_Welding ;
+    dcterms:source "Semi Automatic MIG welding of an Aluminium Bicycle.xlsx" .
+
+fd:case_4 a fmea:Case ;
+    rdfs:label "Spot Welding of steel car chasis conducted by robot" ;
+    fmea:jointType "Spot Joint" ;
+    fmea:jointTypeBasis fmea:basis_inferred ;
+    fmea:materialBasis fmea:basis_docx ;
+    fmea:moduleName "Steel Car Chassis" ;
+    fmea:moduleNameBasis fmea:basis_annotation ;
+    fmea:processBasis fmea:basis_inferred ;
+    fmea:producesProduct fd:product_Welded_Steel_Car_Chassis ;
+    fmea:usesMaterial fd:material_Steel ;
+    fmea:usesProcess fd:process_Resistance_Spot_Welding ;
+    dcterms:source "Spot Welding of steel car chasis conducted by robot.xlsx" .
+
+fd:origin_Welding_Equipment a fmea:Equipment ;
+    skos:altLabel "Equipment" ;
+    skos:prefLabel "Welding Equipment" .
+
+fd:origin_Operator a fmea:HumanActor ;
+    skos:prefLabel "Operator" .
+
