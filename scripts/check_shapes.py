@@ -1,13 +1,8 @@
 """Checks for shapes/fmea_shapes.ttl and scripts/validate.py.
 
-  A. The shapes file parses and defines exactly the expected 13 node shapes, each with a target class and a label.
-  B. The saved inferred graph has no violation; the only warnings are the three entries with one kind of control.
-  C. Asserted versus inferred: without reasoning every entry fails the control shape and every case the entry
-     shape (110 violations); with reasoning none.
-  D. data/rdf/shacl_summary.json (and docs/shacl_results.md, if present) equal a fresh validation.
-  E. Mutation tests: for every shape, a deliberately broken copy of the inferred graph must produce the expected
-     result (shape, constraint, focus node). Each mutation is applied to a copy; no project file changes.
-  F. Every shape fired in at least one mutation, so no shape is vacuous.
+The shapes file defines the expected 13 node shapes; the inferred graph has no violation and only the expected warnings;
+without reasoning the same shapes report 110 violations; the saved summary equals a fresh validation; for every shape a
+deliberately broken copy of the graph produces the expected result, so no shape is vacuous.
 
 Run: python -I scripts/check_shapes.py      (exit code 0 only if every check passes)
 """

@@ -1,12 +1,9 @@
 """Build data/external/external_info.json, the external information for each linked individual.
 
 No network access: it combines mappings/external_links.csv with the saved coverage snapshot
-(data/external/kg_coverage_raw.json, including the DBpedia details fetched by `kg_coverage.py --details`).
-The file can therefore be used offline; only a refresh of the snapshot needs the public endpoints.
-
-One item per linked individual (material or process): its links (exactMatch and/or broadMatch) with the
-Wikidata label, description and aliases, and, when the snapshot has them, the DBpedia label, short
-description and categories of the exact match (else of the first link).
+(data/external/kg_coverage_raw.json), so the app can read the result offline. One item per linked material or process,
+with its links (exactMatch and/or broadMatch), the Wikidata label, description and aliases and, when the snapshot has
+them, the DBpedia description and categories.
 
 Usage: python scripts/build_external_info.py [--out JSON]
 """
@@ -35,7 +32,7 @@ def build(links_path=None, snapshot_path=None):
         item["links"].append({"match": r["match"], "qid": r["wikidata_qid"], "uri": WD + r["wikidata_qid"], "label": e["label"],
                               "description": e["description"], "aliases": e["aliases"]})
     for item in items.values():
-        item["links"].sort(key=lambda link: (link["match"] != "exactMatch", link["qid"]))  # the exact match first
+        item["links"].sort(key=lambda link: (link["match"] != "exactMatch", link["qid"]))
         for link in item["links"]:
             d = details.get(link["qid"])
             if d:

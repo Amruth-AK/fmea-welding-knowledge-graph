@@ -1,21 +1,8 @@
-"""Checks for mappings/external_links.csv, the Wikidata links found by scripts/kg_coverage.py, and for the
-offline file with the external information (data/external/external_info.json).
+"""Checks for mappings/external_links.csv, the saved Wikidata snapshot and data/external/external_info.json.
 
-Offline part:
-  A. the file has exactly the expected columns and every cell is filled (a description may be empty when
-     Wikidata itself has none);
-  B. every link names an existing individual of mappings/cases.csv (kind material or process); match is
-     exactMatch or broadMatch; at most one exactMatch per individual; Q-ids are well formed and unique;
-     checked_on is a date;
-  C. every Q-id was a candidate of the coverage check (data/external/kg_coverage_raw.json) and the recorded
-     label and description equal the snapshot. exactMatch: our label equals the Wikidata label or an English
-     alias. broadMatch: our label contains the Wikidata label and is longer (Wikidata's concept is broader);
-  E. data/external/external_info.json equals a fresh build from the links and the snapshot and has an item for
-     every linked individual, so it can be used without network access.
-Live part (skipped with --offline):
-  D. every Q-id is fetched again from Wikidata; it still exists and its English label and description still
-     equal the recorded ones (drift detection), and the label rule of C still holds.
-Then prints the individuals without any link and those with a broadMatch only (informational).
+Offline: the link table is well formed, every Q-id was a candidate of the coverage check, the recorded labels and
+descriptions equal the snapshot, the label rules for exactMatch and broadMatch hold, and external_info.json equals a
+fresh build. Live (skipped with --offline): every Q-id is fetched again from Wikidata to detect drift.
 
 Run: python -I scripts/check_external_links.py [--offline]      (exit 0 all pass, 1 a check failed, 2 live part could not run)
 """
@@ -96,7 +83,6 @@ def main(argv=None):
     record("C. every Q-id comes from the coverage snapshot with the same label and description, and our label satisfies "
            "the exactMatch or broadMatch rule", not problems, "; ".join(problems[:3]) or f"snapshot of {snap['checked_at']}")
 
-    # E. the offline file
     try:
         fresh = bi.build(LINKS, SNAPSHOT)
         on_disk = json.loads(INFO.read_text(encoding="utf-8")) if INFO.is_file() else None

@@ -1,17 +1,8 @@
 """Checks for scripts/apply_mappings.py and the two mapping tables.
 
-  A. fmea_mapped.csv keeps all 103 rows, the fmea_id order and every original column of clean_fmea.csv
-     character for character (original text kept in its own column); only iso_6520_group is gone.
-  B. The file on disk is up to date: re-running the mapping in memory gives exactly the same file.
-  C. Coverage: every exact failure_mode and cause_element text in the data has a table row and every table
-     row is used.
-  D. An independent re-derivation (join on the exact original text, not the collapsed key used by the
-     script) gives the same canonical names, categories, classes and low_confidence flags.
-  E. No empty cell in the new columns, values come from the allowed vocabularies, one category per canonical
-     failure mode and one class per canonical resource, and all rows of one failure-mode block agree.
-  F. Mapping rules: MIG and Spot electrode misalignment stay separate, Undetected weld defects occurs once in
-     each of the 7 cases, and exactly the 4 expected rows carry low_confidence.
-Then prints a before/after report (informational).
+fmea_mapped.csv keeps every row and original column unchanged and is up to date; every text has a table row and every
+row is used; an independent join on the exact text gives the same mapping; vocabularies and failure-mode blocks are
+consistent; the mapping rules for MIG and spot welding, Undetected weld defects and the low-confidence rows hold.
 
 Run: python -I scripts/check_mappings.py      (exit code 0 only if every check passes)
 """
@@ -43,7 +34,6 @@ def main():
         return 1
     mapped = read(am.DEFAULT_OUT)
 
-    # A. nothing lost, original text untouched
     original_cols = [c for c in clean.columns if c != am.KEYWORD_COLUMN]
     same_cols = mapped[original_cols].equals(clean[original_cols])
     record("A. 103 rows, same fmea_id order, all original columns identical to clean_fmea.csv",
@@ -51,7 +41,6 @@ def main():
            and list(mapped.columns) == original_cols + am.NEW_COLUMNS,
            f"{len(original_cols)} original columns + {len(am.NEW_COLUMNS)} new, keyword column {am.KEYWORD_COLUMN} dropped")
 
-    # B. up to date
     try:
         rebuilt, warnings = am.build()
         stale = not rebuilt.equals(mapped)
@@ -60,13 +49,11 @@ def main():
     record("B. fmea_mapped.csv on disk equals a fresh run of the mapping", not stale and not warnings,
            "; ".join(warnings) or "no unused table rows")
 
-    # C. coverage on exact text
     c1 = set(fm_raw.failure_mode_source) == set(clean.failure_mode) and fm_raw.failure_mode_source.is_unique
     c2 = set(rs_raw.cause_element_source) == set(clean.cause_element) and rs_raw.cause_element_source.is_unique
     record("C. every exact failure_mode / cause_element text has exactly one table row and every row is used",
            c1 and c2, f"{clean.failure_mode.nunique()} failure-mode texts, {clean.cause_element.nunique()} cause-element texts")
 
-    # D. independent re-derivation by exact-text join
     exp = (clean[["fmea_id", "failure_mode", "cause_element"]]
            .merge(fm_raw.drop(columns="rationale"), left_on="failure_mode", right_on="failure_mode_source", how="left", validate="m:1")
            .merge(rs_raw.drop(columns="evidence"), left_on="cause_element", right_on="cause_element_source", how="left",
@@ -75,7 +62,6 @@ def main():
     d_ok = all(exp[c].equals(mapped[c]) for c in am.NEW_COLUMNS)
     record("D. independent exact-text join reproduces all 6 new columns", d_ok)
 
-    # E. completeness, vocabulary, consistency
     no_empty = not (mapped[am.NEW_COLUMNS] == "").any().any()
     vocab = set(mapped.failure_category) <= am.FAILURE_CATEGORIES and set(mapped.resource_class) <= am.RESOURCE_CLASSES
     one_cat = (mapped.groupby("canonical_failure_mode").failure_category.nunique() == 1).all()
@@ -84,7 +70,6 @@ def main():
     record("E. no empty cells, allowed vocabularies, one category per canonical failure mode, one class per canonical "
            "resource, one value per failure-mode block", no_empty and vocab and one_cat and one_cls and block)
 
-    # F. mapping rules
     mig = mapped[mapped.failure_mode.isin(["Metal Electrode Misalignment", "Offcentre electrode to the joint gap"])]
     spot = mapped[mapped.failure_mode == "Misaligned electrode tips"]
     mig_names, spot_names = sorted(set(mig.canonical_failure_mode)), sorted(set(spot.canonical_failure_mode))
@@ -102,7 +87,6 @@ def main():
     n_low = int(((mapped.failure_mode_low_confidence == "true") | (mapped.resource_low_confidence == "true")).sum())
     record("F3. low_confidence marks exactly the 4 expected rows of the tables", f3, f"{n_low} of 103 cause rows are affected")
 
-    # informational report
     blocks = mapped.merge(clean[["fmea_id", am.KEYWORD_COLUMN]], on="fmea_id").drop_duplicates(["case_id", "failure_mode_row"])
     print("\nBEFORE / AFTER (informational)")
     print(f"  failure modes: {clean.failure_mode.map(am.collapse).nunique()} source texts -> {mapped.canonical_failure_mode.nunique()} canonical")

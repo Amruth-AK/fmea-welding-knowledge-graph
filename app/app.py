@@ -104,8 +104,6 @@ WHERE {
 """
 
 
-# --- graph and queries --------------------------------------------------------------------------------------------------
-
 def to_py(term):
     if term is None:
         return None
@@ -185,8 +183,6 @@ def run_competency_query(graph, number):
     question = re.match(r"#\s*CQ\d+:\s*(.*)", text).group(1)
     return question, pd.DataFrame(run(graph, text))
 
-
-# --- external information (offline first) -------------------------------------------------------------------------------
 
 def load_external(path=EXTERNAL):
     data = json.loads(path.read_text(encoding="utf-8"))
@@ -284,7 +280,7 @@ def refresh_external(path=EXTERNAL, fetch_wd=fetch_wikidata, fetch_db=fetch_dbpe
     qids = sorted({link["qid"] for item in data["items"] for link in item["links"]})
     try:
         wikidata = fetch_wd(qids)
-    except Exception as error:  # timeouts, HTTP errors, malformed answers
+    except Exception as error:
         return False, f"Refresh failed ({type(error).__name__}). The saved information is unchanged."
     missing = [q for q in qids if q not in wikidata or not wikidata[q][0]]
     if missing:
@@ -318,8 +314,6 @@ def refresh_external(path=EXTERNAL, fetch_wd=fetch_wikidata, fetch_db=fetch_dbpe
         return False, f"The refreshed information could not be saved ({type(error).__name__}). The saved information is unchanged."
     return True, f"External information refreshed from Wikidata on {stamp[:10]}.{note}"
 
-
-# --- screens ------------------------------------------------------------------------------------------------------------
 
 def md(text):
     """Escape characters that Markdown would interpret, so that source wording is shown as written."""

@@ -1,16 +1,9 @@
 """Run the competency questions of queries/*.rq without and with reasoning and save the results.
 
-Each .rq file starts with comment lines (# CQn: question, # Type:, # Needs:, # Expected:) followed by a SPARQL query.
-Every query runs on
-  * the asserted graph (ontology + instance data, no reasoning), and
-  * the saved inferred graph data/rdf/fmea_inferred.ttl (OWL-RL closure, see scripts/reason.py).
-A query whose Needs line mentions the snapshot also sees the saved public-KG snapshot data/external/external_info.json
-(Wikidata labels and descriptions, DBpedia sameAs links and categories), loaded as a second graph, so that the
-result is reproducible offline.
-
-Writes
-  * data/rdf/competency_results.json  every result, with and without reasoning,
-  * docs/competency_results.md        summary table and the results (generated).
+Each .rq file starts with comment lines (# CQn: question, # Type:, # Needs:, # Expected:) followed by a SPARQL query. Every
+query runs on the asserted graph (ontology + instance data) and on the saved inferred graph. A query whose Needs line
+mentions the snapshot also sees the saved Wikidata and DBpedia snapshot (data/external/external_info.json) as a second
+graph, so the result is reproducible offline. Writes data/rdf/competency_results.json and docs/competency_results.md.
 
 Usage: python scripts/run_queries.py [--json JSON] [--doc MD]
 """

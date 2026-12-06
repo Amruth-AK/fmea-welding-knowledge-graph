@@ -1,19 +1,8 @@
-"""Checks for app/app.py (Streamlit), run headless with Streamlit's AppTest.
+"""Checks for app/app.py, run headless with Streamlit's AppTest and without network access.
 
-  A. The three views run without an exception, with the network switched off.
-  B. "Plan a process" equals an independent computation from data/clean/fmea_mapped.csv and mappings/cases.csv with
-     pandas, for every combination of the 3 materials and 6 processes: the failure modes, their closest match level,
-     case and entry counts and highest RPN; and the entries equal the CSV rows (ids and every shown field).
-  C. The failure modes for MIG on aluminium equal the answer of competency question CQ9.
-  D. Provenance: every entry shown carries the source file, sheet and row of its CSV row; the entry cards of the page
-     show one expander per entry of the chosen failure mode.
-  E. The filter messages and fallbacks: exact case, process on another material, family only.
-  F. External information: the app shows the saved Wikidata and DBpedia text without the network (match type,
-     description fallback to Wikidata, broader concept for high-frequency ERW).
-  G. The refresh leaves the saved file byte-identical when Wikidata fails, answers incompletely or the file cannot be
-     written, keeps the DBpedia part when only DBpedia fails, and updates both when both answer.
-  H. Explore and Competency questions: the tables equal the saved query results and summaries.
-  I. requirements.txt lists streamlit and SPARQLWrapper.
+The three views run; "Plan a process" equals an independent pandas computation for every material and process; entries
+carry their source file, sheet and row; the fallback messages, the external panel and the refresh action behave as
+specified; requirements.txt lists the packages of the app.
 
 Run: python -I scripts/check_app.py      (exit code 0 only if every check passes; about 1 minute)
 """
@@ -38,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 APP_PATH = ROOT / "app" / "app.py"
 results = []
 
-CATEGORY_LABELS = {  # failure_category value -> label shown by the app (wording of ISO 6520-1, clause 3, and our two categories)
+CATEGORY_LABELS = {
     "Group_200_Cavities": "Group 200: cavities",
     "Group_400_LackOfFusion": "Group 400: lack of fusion and penetration",
     "Group_500_ImperfectShape": "Group 500: imperfect shape and dimension",
@@ -98,7 +87,6 @@ def main():
     mat_iri = {label: iri for iri, label in materials}
     proc_iri = {label: iri for iri, label, _ in processes}
 
-    # ---- B. Plan a process equals the independent computation, for every combination ----
     wrong_table, wrong_rows, shown = [], [], 0
     for material in sorted(mat_iri):
         for process in sorted(proc_iri):
@@ -121,7 +109,7 @@ def main():
                     ok = False
                     break
                 texts = sorted(t for t, _ in r.effects)
-                block = effects[(effects["case_id"] == c["case_id"]) & (effects["failure_mode_row"] == c["failure_mode_row"])]  # effects belong to the failure mode block
+                block = effects[(effects["case_id"] == c["case_id"]) & (effects["failure_mode_row"] == c["failure_mode_row"])]
                 if texts != sorted(block["effect_text"]) or sorted(s for _, s in r.effects) != sorted(block["effect_severity"]):
                     ok = False
                     break
@@ -131,7 +119,6 @@ def main():
     record("B1. the failure mode table equals the independent computation for all 18 material/process combinations", not wrong_table, ", ".join(wrong_table[:4]))
     record("B2. the entries (ids, texts, ratings, controls, effects, origin) equal the CSV rows for all combinations", not wrong_rows, f"{shown} entry rows checked" if not wrong_rows else ", ".join(wrong_rows[:4]))
 
-    # ---- C. CQ9 ----
     saved = json.loads((ROOT / "data" / "rdf" / "competency_results.json").read_text(encoding="utf-8"))
     cq = {q["id"]: q for q in saved["questions"]}
     cq9 = sorted((r[0], r[1] == "same process", r[3], r[4], r[5]) for r in cq["CQ9"]["with_reasoning"]["rows"])
@@ -144,7 +131,6 @@ def main():
     record("C. MIG on aluminium equals competency question CQ9, sorted by highest RPN or by closest match as chosen",
            mine == cq9 and order_ok, f"{len(mine)} failure modes" + ("" if order_ok else "; wrong sort order"))
 
-    # ---- D and E. the page, headless and offline ----
     problems = []
     got_cards = want_cards = -1
     provenance_ok = False
@@ -155,16 +141,14 @@ def main():
             at = AppTest.from_file(str(APP_PATH), default_timeout=120).run()
             if at.exception:
                 problems.append(f"first run: {at.exception[0].value[:80]}")
-            # D: provenance cards of the chosen failure mode
             chosen = at.selectbox(key="failure_mode").value
             want_cards = len(df[df["failureMode"] == chosen])
             got_cards = len(at.expander)
             card_text = " ".join(m.value for e in at.expander for m in e.markdown)
             sources = [(r.file, r.sheet, r.row) for r in df[df["failureMode"] == chosen].itertuples()]
-            provenance_ok = all(f"{f}, sheet {s}, row {n}" in card_text.replace("\\", "") for f, s, n in sources)  # file, sheet and row, as written
+            provenance_ok = all(f"{f}, sheet {s}, row {n}" in card_text.replace("\\", "") for f, s, n in sources)
             if got_cards != want_cards or not provenance_ok:
                 problems.append(f"cards {got_cards} of {want_cards}, provenance {provenance_ok}")
-            # an entry without a detection control (ROW_037) says so on its card and never shows "nan"
             at.selectbox(key="failure_mode").select(d.loc[d["fmea_id"] == "ROW_037", "canonical_failure_mode"].iloc[0]).run()
             cards = [m.value for e in at.expander for m in e.markdown]
             no_control_ok = (any("**Detection control:** none recorded" in t for t in cards)
@@ -172,7 +156,6 @@ def main():
             if not no_control_ok:
                 problems.append("a missing control is not shown as 'none recorded'")
             at.selectbox(key="failure_mode").select(chosen).run()
-            # E: messages
             def message(material, process):
                 at.selectbox(key="material").select(material)
                 at.selectbox(key="process").select(process).run()
@@ -185,7 +168,6 @@ def main():
             e3 = "No case in the data combines Laser Beam Welding with Steel" in msg and not exc
             msg, exc = message("Copper", "Laser Beam Welding")
             e4 = "occurs in the data" in msg and not exc
-            # sort radio and match filter keep working
             at.radio(key="sort").set_value(app.SORT_MATCH).run()
             e5 = not at.exception and len(at.dataframe[0].value) > 0
             at.multiselect(key="matches").set_value([]).run()
@@ -194,13 +176,12 @@ def main():
                 at.sidebar.radio(key="view").set_value(view).run()
                 if at.exception:
                     problems.append(f"{view}: {at.exception[0].value[:80]}")
-        except Exception as error:  # a crash of the page code is a failed check, not a crash of this script
+        except Exception as error:
             problems.append(f"crash: {type(error).__name__}: {str(error)[:80]}")
     record("A. the three views run without an exception and without the network", not problems, "; ".join(problems))
     record("D. the entry cards of a failure mode show one card per entry with source file, sheet and row", got_cards == want_cards and provenance_ok, f"{got_cards} cards for '{chosen}'")
     record("E. messages and fallbacks: exact case, other material, family only, sort and filter", all([e1, e2, e3, e4, e5, e6]), str([e1, e2, e3, e4, e5, e6]))
 
-    # ---- F. external information ----
     data, info = app.load_external()
     texts = {key: app.external_text(item) for key, item in info.items()}
     f_ok = (len(texts) == 9
@@ -220,7 +201,6 @@ def main():
         f_ok = f_ok and "Neither Wikidata nor DBpedia has a description" in page
     record("F. the external panel shows the saved Wikidata and DBpedia text offline, with the broader-concept note and the fallbacks", f_ok)
 
-    # ---- G. refresh ----
     g1 = g2 = g3 = g4 = g5 = g6 = g7 = False
     crash = ""
     work = Path(tempfile.mkdtemp())
@@ -261,13 +241,11 @@ def main():
               and set(new5) == set(data) and [it["local_label"] for it in new5["items"]] == [it["local_label"] for it in data["items"]]
               and [bool(it.get("dbpedia")) for it in new5["items"]] == [bool(it.get("dbpedia")) for it in data["items"]]
               and all(set(it) == set(o) for it, o in zip(new5["items"], data["items"])))
-        # the button in the page, without the network, leaves the real saved file as it was
         real_before = app.EXTERNAL.read_bytes()
         with no_network():
             at = AppTest.from_file(str(APP_PATH), default_timeout=120).run()
             at.button(key="refresh").click().run()
         g6 = not at.exception and any("Refresh failed" in w.value for w in at.warning) and app.EXTERNAL.read_bytes() == real_before
-        # Wikidata: SPARQL first, the API as fallback, an error when both fail
         import requests
         from unittest import mock
 
@@ -288,14 +266,13 @@ def main():
             except TimeoutError:
                 both_fail = True
         g7 = via_api == {"Q1": ("L", "D")} and api.called and via_sparql == {"Q1": ("S", "T")} and not api2.called and both_fail
-    except Exception as error:  # a crash of the refresh code is a failed check, not a crash of this script
+    except Exception as error:
         crash = f" crash: {type(error).__name__}: {str(error)[:60]}"
     finally:
         shutil.rmtree(work, ignore_errors=True)
     record("G. refresh: unchanged on Wikidata failure, incomplete answer, write failure and offline button; partial and full updates work; SPARQL then API fallback",
            all([g1, g2, g3, g4, g5, g6, g7]), str([g1, g2, g3, g4, g5, g6, g7]) + crash)
 
-    # ---- H. Explore and Competency questions ----
     reasoning = json.loads((ROOT / "data" / "rdf" / "reasoning_summary.json").read_text(encoding="utf-8"))
     shacl = json.loads((ROOT / "data" / "rdf" / "shacl_summary.json").read_text(encoding="utf-8"))
     with no_network():
@@ -329,6 +306,6 @@ def main():
 if __name__ == "__main__":
     try:
         sys.exit(main())
-    except Exception as error:  # a crash in the app code under test is a failed check, reported without a traceback
+    except Exception as error:
         print(f"[FAIL] the checks crashed: {type(error).__name__}: {str(error)[:150]}")
         sys.exit(1)

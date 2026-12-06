@@ -1,20 +1,12 @@
 """Materialise the OWL-RL inferences of ontology + instance data and save the inferred graph.
 
-Reads ontology/fmea.ttl and data/rdf/fmea_data.ttl, closes the union with
-owlrl.DeductiveClosure(OWLRL_Semantics), and writes
-  * data/rdf/fmea_inferred.ttl      the saved graph (asserted triples + the inferred triples worth keeping),
-  * data/rdf/reasoning_summary.json counts of the run,
-  * docs/reasoning.md               the filter rule and the with/without reasoning counts (generated).
+Closes ontology/fmea.ttl and data/rdf/fmea_data.ttl with owlrl and writes data/rdf/fmea_inferred.ttl,
+data/rdf/reasoning_summary.json and docs/reasoning.md. owlrl does not raise on an inconsistency but adds error nodes
+(predicate daml:error): if there are any, the script prints them, exits with 1 and writes nothing.
 
-owlrl does not raise on an inconsistency: it adds error nodes (predicate daml:error) to the graph. This script
-looks for them first; if there is any, it prints them, exits with 1 and writes nothing (an existing
-fmea_inferred.ttl stays as it was).
-
-Filter rule: the saved graph keeps every asserted triple plus every inferred triple whose subject is in our
-namespaces (fmea: or fd:), except reflexive triples (x owl:sameAs x, x rdfs:subClassOf x, ...), subclass
-statements about owl:Thing, and x rdf:type owl:Thing. Dropped are the inferred triples about OWL, RDF and
-XSD vocabulary terms themselves and these trivial ones: they say nothing about our data and are most of the
-new triples.
+Filter rule: the saved graph keeps every asserted triple plus every inferred triple whose subject is in our namespaces
+(fmea: or fd:), except reflexive triples, subclass statements about owl:Thing and x rdf:type owl:Thing. The dropped
+triples are about OWL, RDF and XSD vocabulary terms themselves, say nothing about our data and are most of the new triples.
 
 Usage: python scripts/reason.py [--out TTL] [--summary JSON] [--doc MD]
 """

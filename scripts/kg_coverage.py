@@ -1,14 +1,10 @@
 """Public-KG coverage check: do Wikidata and DBpedia cover our materials and welding processes?
 
-For every material and welding process individual of mappings/cases.csv (plus the process families and the
-root 'welding') it
-  1. searches Wikidata (wbsearchentities, English) with the search terms of SEARCH_TERMS,
-  2. fetches label, description, aliases, instance-of (P31) and subclass-of (P279) of the top candidates,
-  3. fetches all superclasses (wdt:P279*) of those candidates from the Wikidata SPARQL endpoint,
-  4. asks DBpedia (owl:sameAs from Wikidata) for the matching resource,
-and saves everything to data/external/kg_coverage_raw.json with a timestamp. It prints a readable table.
-It never writes mappings/external_links.csv: a person decides which candidate is an exact match, based on this
-output, and records the evidence there. scripts/check_external_links.py then re-verifies those rows live.
+For every material and process individual of mappings/cases.csv (plus the process families and the root 'welding') it
+searches Wikidata, fetches the top candidates with labels, descriptions, instance-of, subclass-of and all superclasses,
+and asks DBpedia (owl:sameAs from Wikidata) for the matching resource. The result is saved with a timestamp to
+data/external/kg_coverage_raw.json and printed as a table. It never writes mappings/external_links.csv: a person decides
+which candidate is an exact match and records the evidence there.
 
 Usage: python scripts/kg_coverage.py [--top N] [--out JSON] [--dbpedia-only | --details]
 """
@@ -206,7 +202,7 @@ def main(argv=None):
         args.out.parent.mkdir(parents=True, exist_ok=True)
         args.out.write_text(json.dumps(snapshot, indent=1, ensure_ascii=False), encoding="utf-8")
 
-    save()  # the Wikidata part is kept even if DBpedia fails
+    save()
     top_ids = sorted({h["id"] for per in searches.values() for hits in per.values() for h in hits[:3]})
     try:
         dbp = snapshot["dbpedia"] = dbpedia(top_ids)

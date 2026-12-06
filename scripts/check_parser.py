@@ -1,15 +1,8 @@
-"""Checks for scripts/parse_fmea.py: the output is compared directly with the raw workbooks.
+"""Checks for scripts/parse_fmea.py by comparing its output directly with the raw workbooks.
 
-  A. every output row traces back to its source cell: the xlsx cell at source_row holds the same cause,
-     controls, O, D and RPN, and the cell at failure_mode_row the failure mode;
-  B. completeness: causes and failure modes counted straight from the raw cells (without the parser's block
-     logic) equal what the parser produced, and nothing was skipped;
-  C. RPN = S x O x D matches the source RPN for every row;
-  D. fmea_id and (source_file, source_row) are unique;
-  E. annotation basis columns are filled from the allowed vocabulary;
-  F. effects table: one row per effect cell, with text and severity equal to its cell;
-  G. per failure-mode block, the effects agree with the joined 'effects' column and the entry severity;
-  H. effect_id is unique, and clean_fmea.csv and fmea_effects.csv on disk equal a fresh parse.
+Every row traces back to its source cell; causes and failure modes counted from the raw cells equal the parser output;
+RPN = S x O x D; ids are unique; annotation columns use the allowed vocabulary; the effects table agrees with the
+entries; the files on disk equal a fresh parse.
 
 Run: python -I scripts/check_parser.py      (exit code 0 only if every check passes)
 """
@@ -65,7 +58,6 @@ def main():
     cases = pf.load_cases(pf.DEFAULT_CASES)
     full, effects, skipped = pf.parse_all(pf.DEFAULT_SRC, cases)
 
-    # A. every row traces back to its source cell
     workbooks, failures = {}, []
     for row in full.itertuples(index=False):
         ws = workbooks.setdefault(row.source_file, openpyxl.load_workbook(
@@ -90,7 +82,6 @@ def main():
     record("A. every row matches its source cell (cause, controls, O, D, RPN, failure mode)",
            not failures, "; ".join(failures[:5]) or f"{len(full)} rows traced to file + sheet + Excel row")
 
-    # B. completeness against counts taken straight from the raw cells
     problems, table = [], []
     for case in cases.to_dict("records"):
         sub = full[full["source_file"] == case["xlsx_filename"]]
@@ -106,16 +97,13 @@ def main():
            not problems and not skipped,
            "; ".join(problems) or f"{len(full)} causes, {n_fm} failure modes, {len(skipped)} skipped")
 
-    # C. RPN
     bad = full[full["rpn_check"].isna() | (full["rpn_check"] != full["rpn_source"])]
     record("C. RPN = S x O x D matches the source RPN for every row", bad.empty, f"{len(bad)} mismatches in {len(full)} rows")
 
-    # D. uniqueness (rows with the same duplicate key are kept and only reported)
     unique = full["fmea_id"].is_unique and not full.duplicated(subset=["source_file", "source_row"]).any()
     record("D. fmea_id and (source_file, source_row) are unique", unique,
            f"{int((full['duplicate_of'] != '').sum())} rows flagged as duplicates (kept in the output)")
 
-    # E. annotation basis columns
     basis_cols = ["joint_type_basis", "material_basis", "process_basis"]
     bad_basis = full[~full[basis_cols].isin(BASIS_VOCABULARY).all(axis=1)]
     bad_module = full[full["module_name_basis"] != "annotation"]
@@ -123,7 +111,6 @@ def main():
            bad_basis.empty and bad_module.empty,
            f"allowed: {sorted(BASIS_VOCABULARY)}; module_name_basis is always 'annotation'")
 
-    # F. effects table (one row per effect cell, with its own source row and severity)
     problems, total_raw = [], 0
     for case in cases.to_dict("records"):
         fname = case["xlsx_filename"]
@@ -144,7 +131,6 @@ def main():
     record("F. effects table: counts equal the raw effect cells; text and severity of every effect equal its cell",
            not problems, "; ".join(problems[:4]) or f"{len(effects)} effects traced to file + sheet + Excel row (raw count {total_raw})")
 
-    # G. effects agree with the entries of their failure-mode block
     joined = effects.groupby(["case_id", "failure_mode_row"], sort=False).effect_text.agg(" | ".join)
     top = effects.groupby(["case_id", "failure_mode_row"], sort=False).effect_severity.max()
     block_problems = []
@@ -158,7 +144,6 @@ def main():
     record("G. per failure-mode block, the effects joined with ' | ' equal the 'effects' column and the highest effect severity equals 'severity'",
            not block_problems, "; ".join(block_problems[:3]) or f"{len(entry_blocks)} blocks, {len(full)} entries")
 
-    # H. the files on disk are up to date
     stale = [p.name for df, p in ((full, pf.DEFAULT_OUT), (effects, pf.DEFAULT_EFFECTS)) if not same_as_file(df, p)]
     record("H. effect_id is unique, and clean_fmea.csv and fmea_effects.csv on disk equal a fresh parse",
            effects.effect_id.is_unique and not stale,

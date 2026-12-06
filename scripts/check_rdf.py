@@ -1,18 +1,8 @@
 """Checks for scripts/convert_to_rdf.py and data/rdf/fmea_data.ttl.
 
-  A. Column map: every column of every input CSV is in COLUMN_MAP (and the other way round), and every
-     'not carried' column has a reason. The converter itself refuses to run otherwise.
-  B. Fresh: the Turtle file on disk holds exactly the triples of a fresh conversion.
-  C. Round trip: the graph is read back with plain rdflib navigation (not the converter's code) and every
-     'carried' column of every row of every CSV is compared with it; the set of columns compared must equal
-     the set of 'carried' columns of COLUMN_MAP, so a carried column that is never compared fails.
-  D. Shape: counts of entries, causes, effects; each entry has exactly one failure mode, cause, case, rating
-     set and source row, at least one effect and at least one control; every class and property used in the
-     data is declared in ontology/fmea.ttl.
-  E. Links: skos:exactMatch triples are exactly those listed in mappings/external_links.csv.
-  F. Reasoning: ontology + data are closed with owlrl (OWL-RL), which reports no inconsistency; counts that
-     need inference (entries per failure category, per cause origin class, per process family, entries with
-     any control) match the CSVs, and are 0 without the closure.
+Every CSV column is accounted for in COLUMN_MAP; the Turtle file equals a fresh conversion; every carried column of every
+row is read back from the graph with plain rdflib and compared; the graph has the expected shape and links; the counts
+that need inference match the CSV tables after OWL-RL reasoning and are 0 without it.
 
 Run: python -I scripts/check_rdf.py      (exit code 0 only if every check passes)
 """
@@ -49,7 +39,6 @@ def local(uri):
 
 
 def main():
-    # ---- A. column map ----
     try:
         tables = cv.read_tables()
         reasons = [(n, c) for n, cols in cv.COLUMN_MAP.items() for c, tr, why in cols if tr == cv.N and not why.strip()]
@@ -65,7 +54,6 @@ def main():
     onto = Graph()
     onto.parse(DEFAULT_ONTOLOGY, format="turtle")
 
-    # ---- B. fresh ----
     try:
         fresh, stats = cv.build()
         record("B. fmea_data.ttl on disk equals a fresh conversion of the CSVs", set(g) == set(fresh),
@@ -73,7 +61,6 @@ def main():
     except cv.ConversionError as e:
         record("B. fmea_data.ttl on disk equals a fresh conversion of the CSVs", False, str(e)[:300])
 
-    # ---- C. round trip ----
     verified = {name: set() for name in cv.COLUMN_MAP}
     problems = []
 
@@ -235,7 +222,6 @@ def main():
            not gaps and not extra, f"carried but never compared: {gaps}; compared but not carried: {extra}" if gaps or extra else
            f"{sum(len(v) for v in carried.values())} carried columns, {sum(len(c) for c in cv.COLUMN_MAP.values()) - sum(len(v) for v in carried.values())} not carried")
 
-    # ---- D. shape ----
     entries = list(g.subjects(RDF.type, FMEA.FMEAEntry))
     exactly_one = [FMEA.forCase, FMEA.hasFailureMode, FMEA.hasCause, FMEA.severity, FMEA.occurrence, FMEA.detection,
                    FMEA.rpn, FMEA.inProcessStep, FMEA.processFunction, PROV.wasDerivedFrom, FMEA.failureModeText]
@@ -258,14 +244,12 @@ def main():
     record("D2. every fmea: class and property used in the data is declared in ontology/fmea.ttl", not undeclared,
            f"undeclared: {undeclared}" if undeclared else f"{len(used_preds)} properties and {len(used_types)} classes used")
 
-    # ---- E. links ----
     found = {(name, str(s), str(o)) for name, prop in cv.LINK_PROPERTIES.items() for s, _, o in g.triples((None, prop, None))}
     wanted = {(r["match"], str(label_index.get((r["kind"], r["local_label"]))), cv.WD + r["wikidata_qid"]) for r in links}
     n_exact = sum(1 for r in links if r["match"] == "exactMatch")
     record("E. skos:exactMatch and skos:broadMatch triples are exactly the rows of mappings/external_links.csv",
            found == wanted and len(found) == len(links), f"{n_exact} exactMatch, {len(links) - n_exact} broadMatch")
 
-    # ---- F. reasoning ----
     both = Graph()
     both += onto
     both += g

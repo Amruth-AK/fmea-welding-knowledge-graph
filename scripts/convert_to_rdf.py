@@ -1,15 +1,11 @@
-"""Convert the CSV tables to RDF instance data.
+"""Convert the CSV tables to RDF instance data in data/rdf/fmea_data.ttl.
 
-Reads mappings/cases.csv, failure_modes.csv, resources.csv, external_links.csv (optional) and
-data/clean/fmea_mapped.csv, fmea_effects.csv; writes data/rdf/fmea_data.ttl (instance data only, the schema is
-ontology/fmea.ttl) and docs/column_map.md.
+Reads mappings/cases.csv, failure_modes.csv, resources.csv, external_links.csv (optional) and data/clean/fmea_mapped.csv,
+fmea_effects.csv. The schema is ontology/fmea.ttl. A column summary is also written to docs/column_map.md.
 
-No column is dropped silently:
-  * COLUMN_MAP below lists every column of every input CSV as 'carried' or 'not carried' with a reason. The
-    converter stops when a CSV has a column that is not in the map, or the map names a column the CSV lacks;
-  * values that have no place in the graph stop the run (non-empty duplicate_of, RPN that differs from
-    S x O x D, empty ratings, control wordings that would be merged with different text);
-  * scripts/check_rdf.py reads the graph back and compares every 'carried' column with the CSVs.
+No column is dropped silently: COLUMN_MAP lists every input column as carried or not carried, with a reason, and the run
+stops when a CSV and the map disagree. Values that have no place in the graph also stop the run (duplicates, an RPN that
+differs from S x O x D, empty ratings, control wordings that would be merged with different text).
 
 Usage: python scripts/convert_to_rdf.py [--out TTL] [--column-map MD]
 """
@@ -214,7 +210,6 @@ def build(paths=None):
                        ("dcterms", DCTERMS), ("xsd", XSD)):
         g.bind(prefix, ns)
 
-    # ---- cases, materials, processes, products ----
     case_rows, process_family, individuals = {}, {}, {"material": {}, "process": {}}
     for r in t["cases.csv"].to_dict("records"):
         cid = r["case_id"]
@@ -250,7 +245,6 @@ def build(paths=None):
         if r["notes"]:
             g.add((case, SKOS.note, Literal(r["notes"])))
 
-    # ---- canonical failure modes and cause origins ----
     fm_table, res_table = t["failure_modes.csv"], t["resources.csv"]
     canon_fm = canonical_individuals(g, fm_table, "failure_mode_source", "canonical_failure_mode", "failure_category",
                                      "low_confidence", "failuremode", "canonical failure mode")
@@ -259,7 +253,6 @@ def build(paths=None):
     fm_category = dict(zip(fm_table.canonical_failure_mode, fm_table.failure_category))
     origin_class = dict(zip(res_table.canonical_resource, res_table.resource_class))
 
-    # ---- source rows (shared by entries and effects) ----
     source_rows = {}
 
     def source_row(case_id, file, sheet, row, fm_row):
@@ -274,7 +267,6 @@ def build(paths=None):
         g.add((iri, FMEA.failureModeRowNumber, to_int(fm_row, f"{iri} failure mode row")))
         return iri
 
-    # ---- effects ----
     blocks = {}
     for r in t["fmea_effects.csv"].to_dict("records"):
         iri = FD[f"effect_{r['effect_id']}"]
@@ -284,7 +276,6 @@ def build(paths=None):
         g.add((iri, PROV.wasDerivedFrom, source_row(r["case_id"], r["source_file"], r["source_sheet"], r["effect_row"], r["failure_mode_row"])))
         blocks.setdefault((r["case_id"], r["failure_mode_row"]), []).append(iri)
 
-    # ---- entries ----
     steps, controls, entry_blocks = {}, {}, set()
 
     def control(kind, text):
@@ -356,7 +347,6 @@ def build(paths=None):
     if orphans:
         raise ConversionError(f"effects of failure-mode blocks without entries: {orphans}")
 
-    # ---- Wikidata links from the coverage check ----
     linked = set()
     for r in t["external_links.csv"].to_dict("records"):
         kind, label = r["kind"], r["local_label"]

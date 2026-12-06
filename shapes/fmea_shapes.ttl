@@ -1,11 +1,4 @@
-# =====================================================================================
-# FMEA knowledge graph for welding: SHACL shapes (shapes/fmea_shapes.ttl)
-#
-# Validated by scripts/validate.py on data/rdf/fmea_inferred.ttl (the OWL-RL closure). Several
-# shapes need the inferred graph: hasControl (inferred from hasPreventionControl and
-# hasDetectionControl) and hasEntry (inferred as inverse of forCase). Each shape is shown to fire
-# by a mutation test in scripts/check_shapes.py.
-# =====================================================================================
+# SHACL shapes, validated on data/rdf/fmea_inferred.ttl: hasControl and hasEntry exist only after reasoning.
 
 @prefix sh:      <http://www.w3.org/ns/shacl#> .
 @prefix fmea:    <http://example.org/fmea#> .
@@ -28,9 +21,7 @@
                [ sh:prefix "dcterms" ; sh:namespace "http://purl.org/dc/terms/"^^xsd:anyURI ] .
 
 
-# ------------------------------------------------------------------------------------
 # FMEA entry: required links, rating ranges, RPN, controls
-# ------------------------------------------------------------------------------------
 
 fshape:FMEAEntryShape a sh:NodeShape ;
     sh:targetClass fmea:FMEAEntry ;
@@ -111,9 +102,7 @@ fshape:EntryBothControlsShape a sh:NodeShape ;
                   sh:message "The entry has no detection control." ] .
 
 
-# ------------------------------------------------------------------------------------
 # Cause, effect, control, source row
-# ------------------------------------------------------------------------------------
 
 fshape:CauseShape a sh:NodeShape ;
     sh:targetClass fmea:Cause ;
@@ -168,9 +157,7 @@ fshape:SourceRowShape a sh:NodeShape ;
     ] .
 
 
-# ------------------------------------------------------------------------------------
 # Canonical terms
-# ------------------------------------------------------------------------------------
 
 fshape:FailureModeShape a sh:NodeShape ;
     sh:targetClass fmea:FailureMode ;
@@ -191,9 +178,7 @@ fshape:CauseOriginShape a sh:NodeShape ;
     sh:message "A cause origin must be exactly one of Resource or InputProduct." .
 
 
-# ------------------------------------------------------------------------------------
 # Case, material, process, product, step
-# ------------------------------------------------------------------------------------
 
 fshape:CaseShape a sh:NodeShape ;
     sh:targetClass fmea:Case ;

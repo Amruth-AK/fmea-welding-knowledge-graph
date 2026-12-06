@@ -1,14 +1,8 @@
 """Checks for the competency questions in queries/*.rq and scripts/run_queries.py.
 
-  A. The question set: 12 to 15 queries numbered CQ1.., each with question, type, needs and expected text; some need
-     reasoning and some need the Wikidata/DBpedia snapshot.
-  B. Every query only uses classes, properties and individuals that exist in the ontology or the instance data.
-  C. Each header says what the query needs and the results agree: a query that needs reasoning returns no rows on the
-     asserted graph and rows on the inferred graph; every other query returns the same rows on both.
-  D. Every query returns at least one row on the inferred graph.
-  E. Each result equals the answer computed independently from data/clean/fmea_mapped.csv, mappings/cases.csv,
-     mappings/external_links.csv and data/external/external_info.json with pandas (no SPARQL, no RDF).
-  F. The saved results (data/rdf/competency_results.json and, if present, docs/competency_results.md) equal a fresh run.
+The question set is complete and each header agrees with the results: a query that needs reasoning returns nothing on
+the asserted graph and rows on the inferred graph, every other query returns the same rows on both. Every result equals
+an independent pandas computation from the CSV tables and the saved snapshot, and the saved results equal a fresh run.
 
 Run: python -I scripts/check_queries.py      (exit code 0 only if every check passes)
 """
@@ -39,8 +33,6 @@ def record(name, ok, detail=""):
 def half_up(x):
     return int(math.floor(x + 0.5))
 
-
-# --- independent expectations (pandas only) -------------------------------------------------------------------------
 
 def expectations():
     d = pd.read_csv(ROOT / "data" / "clean" / "fmea_mapped.csv")
@@ -74,7 +66,7 @@ def expectations():
     x["CQ7"] = ("set", [(k, int(v)) for k, v in kind.dropna().value_counts().items()])
     x["CQ8"] = ("set", [(k, int(v)) for k, v in d.groupby("case").size().items()])
 
-    arc = d[d["process_family"] == "ArcWelding"]  # family of the selected process, MIG Welding
+    arc = d[d["process_family"] == "ArcWelding"]
     x["CQ9"] = ("set", [(fm, "same process" if (g["welding_process"] == "MIG Welding").any() else "same family",
                          "yes" if (g["material"] == "Aluminium").any() else "no", int(g["case_id"].nunique()), len(g), int(g["rpn"].max()))
                         for fm, g in arc.groupby("canonical_failure_mode")])
@@ -125,8 +117,6 @@ def compare(kind, got, want):
         return sorted(map(plain, got)) == sorted(map(plain, want))
     return list(map(plain, got)) == list(map(plain, want))
 
-
-# --- checks ---------------------------------------------------------------------------------------------------------
 
 def main():
     queries = [run_queries.parse_query(p) for p in sorted(run_queries.QUERIES.glob("cq*.rq"))]

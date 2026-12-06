@@ -1,15 +1,9 @@
-"""Apply the hand-made mapping tables to data/clean/clean_fmea.csv.
+"""Apply the mapping tables to data/clean/clean_fmea.csv and write data/clean/fmea_mapped.csv.
 
-Writes data/clean/fmea_mapped.csv:
-  * every column of clean_fmea.csv unchanged, so the original failure_mode and cause_element text stay in
-    their own columns, except the keyword column iso_6520_group, which is dropped here because the
-    mapping table replaces it (clean_fmea.csv itself is not touched);
-  * plus canonical_failure_mode, failure_category, failure_mode_low_confidence,
-    canonical_resource, resource_class, resource_low_confidence.
-
-Rows are never dropped, added or reordered. A failure_mode or cause_element without a table row stops the run
-with an error that lists the unmapped texts. Texts are matched with whitespace collapsed (the source has
-double spaces); the tables keep the exact original text.
+Every source column is kept unchanged, except the keyword column iso_6520_group, which the mapping tables replace.
+Added are canonical_failure_mode, failure_category, canonical_resource, resource_class and a low-confidence flag for
+each mapping. Rows are never dropped, added or reordered. A text without a table row stops the run and is listed.
+Texts are matched with whitespace collapsed.
 
 Usage: python scripts/apply_mappings.py [--clean CSV] [--failure-modes CSV] [--resources CSV] [--out CSV]
 """
@@ -26,8 +20,6 @@ DEFAULT_RES = ROOT / "mappings" / "resources.csv"
 DEFAULT_OUT = ROOT / "data" / "clean" / "fmea_mapped.csv"
 
 KEYWORD_COLUMN = "iso_6520_group"
-# Allowed values. Extend FAILURE_CATEGORIES when a mapping row needs another ISO 6520-1 group
-# (the six groups are defined in ontology/fmea.ttl).
 FAILURE_CATEGORIES = {"Group_200_Cavities", "Group_400_LackOfFusion", "Group_500_ImperfectShape",
                       "InspectionOrMonitoringFailure", "ProcessSetupOrEquipmentFailure"}
 RESOURCE_CLASSES = {"HumanActor", "Equipment", "Tooling", "InputProduct"}

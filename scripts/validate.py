@@ -1,12 +1,8 @@
 """Validate the FMEA graph with the SHACL shapes of shapes/fmea_shapes.ttl (pyshacl).
 
-Validates data/rdf/fmea_inferred.ttl (the saved OWL-RL closure) and, for the comparison in the report, the
-asserted graph (ontology + instance data) without reasoning. Writes
-  * data/rdf/shacl_report.ttl      the SHACL validation report of the inferred graph,
-  * data/rdf/shacl_summary.json    counts and every result,
-  * docs/shacl_results.md          shapes, result, and the asserted-versus-inferred table (generated).
-
-Exit code 1 when the inferred graph has a violation (warnings do not fail the run).
+Validates data/rdf/fmea_inferred.ttl (the saved OWL-RL closure) and, for the comparison, the asserted graph without
+reasoning. Writes data/rdf/shacl_report.ttl, data/rdf/shacl_summary.json and docs/shacl_results.md. Exit code 1 when the
+inferred graph has a violation; warnings do not fail the run.
 
 Usage: python scripts/validate.py [--data TTL] [--shapes TTL] [--report TTL] [--summary JSON] [--doc MD]
 """

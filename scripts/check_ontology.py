@@ -1,22 +1,8 @@
 """Checks for ontology/fmea.ttl.
 
-  A. The file parses as Turtle and declares exactly one owl:Ontology, with the CC BY 4.0 license and two
-     dcterms:creator values.
-  B. Terms: the declared classes, object properties and datatype properties are exactly the expected set,
-     every term has an English label and comment, every property has a domain and range, naming conventions
-     hold, and no fmea: IRI is used without being declared.
-  C. Axioms: the subclass edges, the two disjointWith pairs, the two subPropertyOf edges, the inverseOf pair
-     and the five annotation-basis individuals are exactly as designed; the six ISO group classes carry the
-     group names and numbers of ISO 6520-1, clause 3; the two reused classes prov:Entity and skos:Concept
-     (the only external superclasses) are declared as classes with a label and a comment.
-  D. Agreement with the data: every failure_category, resource_class, process_family and annotation basis
-     used in mappings/*.csv is defined in the ontology at the right place of the hierarchy.
-  E. Reasoning on the real vocabulary: one individual per canonical failure mode, canonical resource and
-     welding process (typed with the class the tables give) is closed with owlrl (OWL-RL) and the expected
-     parent classes appear, and unwanted ones do not.
-  F. Reasoning on the property axioms (domain, range, subPropertyOf, inverseOf) with a small example entry.
-  G. owlrl reports disjointWith violations (as error nodes in the graph, it does not raise): a violating
-     graph yields errors, the real vocabulary yields none.
+The file parses with one owl:Ontology; the declared terms, labels, comments, domains, ranges and axioms are exactly the
+expected ones; the vocabularies of mappings/*.csv are defined in the right place of the hierarchy; OWL-RL reasoning on
+the real vocabulary and on the property axioms gives the expected entailments; disjointness violations are detected.
 
 Run: python -I scripts/check_ontology.py      (exit code 0 only if every check passes)
 """
@@ -117,7 +103,6 @@ def slug(text):
 
 
 def main():
-    # ---- A. parse ----
     g = Graph()
     try:
         g.parse(DEFAULT_ONTOLOGY, format="turtle")
@@ -131,7 +116,6 @@ def main():
            parsed and len(onts) == 1 and (onts[0], DCTERMS.license, LICENSE) in g and len(creators) == 2 and all(creators),
            f"{len(g)} triples; creators: {creators}")
 
-    # ---- B. terms ----
     classes = {local(s) for s in g.subjects(RDF.type, OWL.Class) if is_fmea(s)}
     oprops = {local(s) for s in g.subjects(RDF.type, OWL.ObjectProperty) if is_fmea(s)}
     dprops = {local(s) for s in g.subjects(RDF.type, OWL.DatatypeProperty) if is_fmea(s)}
@@ -164,7 +148,6 @@ def main():
     record("B4. naming conventions hold and no fmea: IRI is used without a declaration", names_ok and not undeclared,
            f"undeclared: {undeclared}" if undeclared else "")
 
-    # ---- C. axioms ----
     edges = {(local(s), local(o)) for s, o in g.subject_objects(RDFS.subClassOf) if is_fmea(s) and is_fmea(o)}
     ext = {(local(s), o) for s, o in g.subject_objects(RDFS.subClassOf) if is_fmea(s) and not is_fmea(o)}
     record("C1. direct subclass edges between fmea classes are exactly the design", edges == EXPECTED_EDGES and ext == EXPECTED_EXTERNAL_EDGES,
@@ -191,7 +174,6 @@ def main():
     record("C4. the reused classes (prov:Entity, skos:Concept) are declared as owl:Class with a label and a comment",
            not reused and superclasses == {PROV.Entity, SKOS.Concept}, f"incomplete: {reused}; used as superclass: {sorted(map(str, superclasses))}" if reused or superclasses != {PROV.Entity, SKOS.Concept} else "")
 
-    # ---- D. agreement with the CSV tables ----
     fm = pd.read_csv(DEFAULT_FM, dtype=str, keep_default_na=False)
     rs = pd.read_csv(DEFAULT_RES, dtype=str, keep_default_na=False)
     cs = pd.read_csv(DEFAULT_CASES, dtype=str, keep_default_na=False)
@@ -210,7 +192,6 @@ def main():
            cat_ok and cls_ok and fam_ok and basis_ok,
            f"categories {sorted(set(fm.failure_category))}; classes {sorted(set(rs.resource_class))}; families {sorted(set(cs.process_family))}")
 
-    # ---- E. reasoning on the real vocabulary ----
     data = Graph()
     data += g
     for name, cat in fm[["canonical_failure_mode", "failure_category"]].drop_duplicates().itertuples(index=False):
@@ -244,7 +225,6 @@ def main():
     record("E. OWL-RL closure gives the expected parent classes for every canonical failure mode, resource and process, and no unwanted ones",
            not bad, f"{n_fm} failure modes, {n_rs} resources, {n_pr} processes; wrong: {bad[:5]}" if bad else f"{n_fm} failure modes, {n_rs} resources, {n_pr} processes")
 
-    # ---- F. reasoning on the property axioms ----
     ex = Graph()
     ex += g
     e1, case1, k1, k2, r1, c2, fmx, p2 = (FD[n] for n in ("entry1", "case1", "ctl1", "ctl2", "origin1", "cause2", "fm_untyped", "process2"))
@@ -274,7 +254,6 @@ def main():
     record("F. domain, range, subPropertyOf, inverseOf and subClassOf entail what they should and nothing more",
            not wrong and not owlrl_errors(closed_f), "; ".join(wrong) or f"{len(expect)} entailments present, {len(not_expected)} non-entailments absent")
 
-    # ---- G. disjointness is detected, not raised ----
     clash = Graph()
     clash += g
     clash.add((FD.clash1, RDF.type, FMEA.Group_500_ImperfectShape))

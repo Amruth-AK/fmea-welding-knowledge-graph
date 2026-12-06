@@ -1,16 +1,8 @@
 """Checks for scripts/reason.py and data/rdf/fmea_inferred.ttl.
 
-  A. Fresh: the saved graph and reasoning_summary.json (and docs/reasoning.md, if present) equal a fresh run.
-  B. owlrl reports no inconsistency (no error nodes) for the real data, in the closure and in the saved graph.
-  C. The saved graph contains every asserted triple (ontology + instance data).
-  D. The filter rule holds, tested independently of reason.py: every kept inferred triple has a subject in our
-     namespaces and is neither x rdf:type owl:Thing nor reflexive, and every such inferred triple of the closure
-     is kept.
-  E. Entailments that queries and the SHACL shapes rely on are in the saved graph and equal the counts from the CSVs;
-     the ones that need reasoning are 0 on the asserted graph.
-  F. An inconsistent graph (an individual that is both a weld imperfection and an inspection failure) makes
-     reason.py exit with 1 and write nothing; an existing saved file stays as it was.
-  G. The saved graph is stable: closing it again and filtering adds nothing to it.
+The saved graph equals a fresh run and contains every asserted triple; owlrl reports no inconsistency; the filter rule is
+verified independently; the entailments that queries and shapes rely on equal the CSV counts; an inconsistent graph makes
+reason.py exit with 1 and write nothing; closing the saved graph again adds nothing.
 
 Run: python -I scripts/check_reasoning.py      (exit code 0 only if every check passes)
 """
