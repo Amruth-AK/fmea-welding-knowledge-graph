@@ -27,7 +27,7 @@ DEFAULT_OUT = ROOT / "data" / "clean" / "fmea_mapped.csv"
 
 KEYWORD_COLUMN = "iso_6520_group"
 # Allowed values. Extend FAILURE_CATEGORIES when a mapping row needs another ISO 6520-1 group
-# (the group names still have to be verified against the standard).
+# (the six groups are defined in ontology/fmea.ttl).
 FAILURE_CATEGORIES = {"Group_200_Cavities", "Group_400_LackOfFusion", "Group_500_ImperfectShape",
                       "InspectionOrMonitoringFailure", "ProcessSetupOrEquipmentFailure"}
 RESOURCE_CLASSES = {"HumanActor", "Equipment", "Tooling", "InputProduct"}

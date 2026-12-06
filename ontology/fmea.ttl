@@ -25,6 +25,19 @@
 
 
 # ------------------------------------------------------------------------------------
+# Reused classes (defined by PROV-O and SKOS; declared here so that they are typed as classes)
+# ------------------------------------------------------------------------------------
+
+prov:Entity a owl:Class ;
+    rdfs:label "Entity"@en ;
+    rdfs:comment "PROV-O class for things with provenance. Reused as the superclass of the FMEA entries, effects and source rows."@en .
+
+skos:Concept a owl:Class ;
+    rdfs:label "Concept"@en ;
+    rdfs:comment "SKOS class for a unit of thought in a controlled vocabulary. Reused as the superclass of the annotation bases."@en .
+
+
+# ------------------------------------------------------------------------------------
 # Core classes
 # ------------------------------------------------------------------------------------
 
@@ -73,37 +86,37 @@ fmea:WeldImperfection a owl:Class ;
     rdfs:subClassOf fmea:FailureMode ;
     owl:disjointWith fmea:ProcessOrInspectionFailure ;
     rdfs:label "Weld imperfection"@en ;
-    rdfs:comment "A failure mode that is itself an imperfection of the weld, classified by an ISO 6520-1 group. Disjoint from ProcessOrInspectionFailure."@en .
+    rdfs:comment "A failure mode that is itself an imperfection of the weld, classified by one of the six groups of ISO 6520-1 (clause 3). The group names are those printed in the 1998 edition of the standard. Disjoint from ProcessOrInspectionFailure."@en .
 
 fmea:Group_100_Cracks a owl:Class ;
     rdfs:subClassOf fmea:WeldImperfection ;
     rdfs:label "Group 100: cracks"@en ;
-    rdfs:comment "ISO 6520-1 imperfection group 100 (cracks). Name to be verified against the standard."@en .
+    rdfs:comment "ISO 6520-1, clause 3, group 1: cracks. The class name uses the reference number 100 of table 1."@en .
 
 fmea:Group_200_Cavities a owl:Class ;
     rdfs:subClassOf fmea:WeldImperfection ;
     rdfs:label "Group 200: cavities"@en ;
-    rdfs:comment "ISO 6520-1 imperfection group 200 (cavities, for example porosity). Name to be verified against the standard."@en .
+    rdfs:comment "ISO 6520-1, clause 3, group 2: cavities, for example porosity. The class name uses the reference number 200 of table 1."@en .
 
 fmea:Group_300_SolidInclusions a owl:Class ;
     rdfs:subClassOf fmea:WeldImperfection ;
     rdfs:label "Group 300: solid inclusions"@en ;
-    rdfs:comment "ISO 6520-1 imperfection group 300 (solid inclusions). Name to be verified against the standard."@en .
+    rdfs:comment "ISO 6520-1, clause 3, group 3: solid inclusions. The class name uses the reference number 300 of table 1."@en .
 
 fmea:Group_400_LackOfFusion a owl:Class ;
     rdfs:subClassOf fmea:WeldImperfection ;
-    rdfs:label "Group 400: lack of fusion"@en ;
-    rdfs:comment "ISO 6520-1 imperfection group 400 (lack of fusion and penetration). Name to be verified against the standard."@en .
+    rdfs:label "Group 400: lack of fusion and penetration"@en ;
+    rdfs:comment "ISO 6520-1, clause 3, group 4: lack of fusion and penetration. The class name uses the reference number 400 of table 1 and shortens the group name."@en .
 
 fmea:Group_500_ImperfectShape a owl:Class ;
     rdfs:subClassOf fmea:WeldImperfection ;
-    rdfs:label "Group 500: imperfect shape"@en ;
-    rdfs:comment "ISO 6520-1 imperfection group 500 (imperfect shape and dimension). Name to be verified against the standard."@en .
+    rdfs:label "Group 500: imperfect shape and dimension"@en ;
+    rdfs:comment "ISO 6520-1, clause 3, group 5: imperfect shape and dimension. The class name uses the reference number 500 of table 1 and shortens the group name."@en .
 
 fmea:Group_600_Miscellaneous a owl:Class ;
     rdfs:subClassOf fmea:WeldImperfection ;
     rdfs:label "Group 600: miscellaneous imperfections"@en ;
-    rdfs:comment "ISO 6520-1 imperfection group 600 (miscellaneous imperfections). Name to be verified against the standard."@en .
+    rdfs:comment "ISO 6520-1, clause 3, group 6: miscellaneous imperfections. The class name uses the reference number 600 of table 1 and shortens the group name."@en .
 
 fmea:ProcessOrInspectionFailure a owl:Class ;
     rdfs:subClassOf fmea:FailureMode ;

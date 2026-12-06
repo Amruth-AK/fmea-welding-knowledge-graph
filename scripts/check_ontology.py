@@ -6,8 +6,9 @@
      every term has an English label and comment, every property has a domain and range, naming conventions
      hold, and no fmea: IRI is used without being declared.
   C. Axioms: the subclass edges, the two disjointWith pairs, the two subPropertyOf edges, the inverseOf pair
-     and the five annotation-basis individuals are exactly as designed; all six ISO group classes carry the
-     comment 'name to be verified'.
+     and the five annotation-basis individuals are exactly as designed; the six ISO group classes carry the
+     group names and numbers of ISO 6520-1, clause 3; the two reused classes prov:Entity and skos:Concept
+     (the only external superclasses) are declared as classes with a label and a comment.
   D. Agreement with the data: every failure_category, resource_class, process_family and annotation basis
      used in mappings/*.csv is defined in the ontology at the right place of the hierarchy.
   E. Reasoning on the real vocabulary: one individual per canonical failure mode, canonical resource and
@@ -41,8 +42,16 @@ FMEA = Namespace(NS)
 FD = Namespace("http://example.org/fmea/data/")
 DAML_ERROR = URIRef("http://www.daml.org/2002/03/agents/agent-ont#error")
 
-ISO_GROUPS = ["Group_100_Cracks", "Group_200_Cavities", "Group_300_SolidInclusions",
-              "Group_400_LackOfFusion", "Group_500_ImperfectShape", "Group_600_Miscellaneous"]
+# The six groups of ISO 6520-1, clause 3, with the names as printed there (checked against the published text of the 1998 edition).
+ISO_GROUP_NAMES = {
+    "Group_100_Cracks": "cracks",
+    "Group_200_Cavities": "cavities",
+    "Group_300_SolidInclusions": "solid inclusions",
+    "Group_400_LackOfFusion": "lack of fusion and penetration",
+    "Group_500_ImperfectShape": "imperfect shape and dimension",
+    "Group_600_Miscellaneous": "miscellaneous imperfections",
+}
+ISO_GROUPS = list(ISO_GROUP_NAMES)
 # child -> parent, direct rdfs:subClassOf edges between fmea classes (the expected hierarchy)
 EXPECTED_EDGES = {
     ("FailureMode", "CanonicalTerm"), ("CauseOrigin", "CanonicalTerm"),
@@ -168,9 +177,19 @@ def main():
            disjoint == EXPECTED_DISJOINT and subprops == EXPECTED_SUBPROPERTY and inverse == {frozenset({"forCase", "hasEntry"})}
            and basis == EXPECTED_BASIS,
            f"disjoint {sorted(map(sorted, disjoint))}, subproperty {sorted(subprops)}, basis {sorted(basis)}")
-    unverified = [gname for gname in ISO_GROUPS
-                  if not any("name to be verified" in str(o).lower() for o in g.objects(FMEA[gname], RDFS.comment))]
-    record("C3. all six ISO group classes carry the comment 'name to be verified'", not unverified, ", ".join(unverified))
+    wrong = []
+    for number, (gname, standard_name) in enumerate(ISO_GROUP_NAMES.items(), 1):
+        label = " ".join(str(o).lower() for o in g.objects(FMEA[gname], RDFS.label))
+        comment = " ".join(str(o).lower() for o in g.objects(FMEA[gname], RDFS.comment))
+        reference = f"clause 3, group {number}: {standard_name}"
+        if not (label.endswith(standard_name) and reference in comment and "iso 6520-1" in comment and "to be verified" not in comment):
+            wrong.append(gname)
+    record("C3. the six ISO group classes carry the group names of ISO 6520-1, clause 3", not wrong, ", ".join(wrong))
+    reused = [str(c).rsplit("/", 1)[-1] for c in (PROV.Entity, SKOS.Concept)
+              if not (g.value(c, RDF.type) == OWL.Class and english(c, RDFS.label) and english(c, RDFS.comment))]
+    superclasses = {o for s, o in g.subject_objects(RDFS.subClassOf) if is_fmea(s) and not is_fmea(o)}
+    record("C4. the reused classes (prov:Entity, skos:Concept) are declared as owl:Class with a label and a comment",
+           not reused and superclasses == {PROV.Entity, SKOS.Concept}, f"incomplete: {reused}; used as superclass: {sorted(map(str, superclasses))}" if reused or superclasses != {PROV.Entity, SKOS.Concept} else "")
 
     # ---- D. agreement with the CSV tables ----
     fm = pd.read_csv(DEFAULT_FM, dtype=str, keep_default_na=False)

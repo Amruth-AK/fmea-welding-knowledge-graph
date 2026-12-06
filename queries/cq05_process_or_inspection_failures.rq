@@ -1,0 +1,19 @@
+# CQ5: Which entries have a process or inspection failure as failure mode?
+# Type: needs reasoning (rdfs:subClassOf)
+# Needs: reasoning. Failure modes are typed with InspectionOrMonitoringFailure or ProcessSetupOrEquipmentFailure only.
+# Expected: without reasoning no rows; with reasoning one row per subclass in use, with the number of entries.
+PREFIX fmea: <http://example.org/fmea#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?failureKind (COUNT(DISTINCT ?entry) AS ?entries)
+WHERE {
+  ?entry a fmea:FMEAEntry ;
+         fmea:hasFailureMode ?fm .
+  ?fm a fmea:ProcessOrInspectionFailure ;
+      a ?kindClass .
+  ?kindClass rdfs:subClassOf fmea:ProcessOrInspectionFailure .
+  FILTER(?kindClass != fmea:ProcessOrInspectionFailure)
+  BIND(STRAFTER(STR(?kindClass), "#") AS ?failureKind)
+}
+GROUP BY ?failureKind
+ORDER BY DESC(?entries) ?failureKind

@@ -1,0 +1,22 @@
+# CQ2: Which cases use aluminium, and with which welding process?
+# Type: plain lookup
+# Needs: none (asserted data only)
+# Expected: one row per case that uses aluminium, with its welding process, process family and product.
+PREFIX fmea: <http://example.org/fmea#>
+PREFIX fd:   <http://example.org/fmea/data/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?case ?process ?family ?product
+WHERE {
+  ?c a fmea:Case ;
+     rdfs:label ?case ;
+     fmea:usesMaterial fd:material_Aluminium ;
+     fmea:usesProcess  ?p ;
+     fmea:producesProduct/rdfs:label ?product .
+  ?p rdfs:label ?process ;
+     a ?familyClass .
+  ?familyClass rdfs:subClassOf fmea:WeldingProcess .
+  FILTER(?familyClass != fmea:WeldingProcess)
+  BIND(STRAFTER(STR(?familyClass), "#") AS ?family)
+}
+ORDER BY ?case

@@ -1,0 +1,27 @@
+# CQ1: Which failure modes, causes and RPNs were recorded for TIG welding of aluminium?
+# Type: plain lookup
+# Needs: none (asserted data only)
+# Expected: one row per FMEA entry of the cases that use aluminium and TIG welding, highest RPN first.
+PREFIX fmea:    <http://example.org/fmea#>
+PREFIX fd:      <http://example.org/fmea/data/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT ?id ?case ?step ?failureMode ?cause ?severity ?occurrence ?detection ?rpn
+WHERE {
+  ?c fmea:usesMaterial fd:material_Aluminium ;
+     fmea:usesProcess  fd:process_TIG_Welding ;
+     rdfs:label        ?case .
+  ?entry a fmea:FMEAEntry ;
+         dcterms:identifier ?id ;
+         fmea:forCase       ?c ;
+         fmea:inProcessStep/rdfs:label ?step ;
+         fmea:hasFailureMode/skos:prefLabel ?failureMode ;
+         fmea:hasCause/fmea:causeText ?cause ;
+         fmea:severity ?severity ;
+         fmea:occurrence ?occurrence ;
+         fmea:detection ?detection ;
+         fmea:rpn ?rpn .
+}
+ORDER BY DESC(?rpn) ?id

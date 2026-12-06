@@ -1,0 +1,26 @@
+# CQ3: From which workbook, sheet and row does a given entry come?
+# Type: provenance
+# Needs: none (asserted data only)
+# Parameter: the entry in VALUES (here ROW_086, one of the two entries with the highest RPN).
+# Expected: one row naming the source workbook, sheet, the Excel row of the cause and the first row of its failure mode block.
+PREFIX fmea:    <http://example.org/fmea#>
+PREFIX fd:      <http://example.org/fmea/data/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT ?id ?case ?failureMode ?cause ?rpn ?file ?sheet ?row ?failureModeBlockStart
+WHERE {
+  VALUES ?entry { fd:entry_ROW_086 }
+  ?entry dcterms:identifier ?id ;
+         fmea:forCase/rdfs:label ?case ;
+         fmea:hasFailureMode/skos:prefLabel ?failureMode ;
+         fmea:hasCause/fmea:causeText ?cause ;
+         fmea:rpn ?rpn ;
+         prov:wasDerivedFrom ?source .
+  ?source fmea:sourceFile ?file ;
+          fmea:sourceSheet ?sheet ;
+          fmea:sourceRowNumber ?row ;
+          fmea:failureModeRowNumber ?failureModeBlockStart .
+}

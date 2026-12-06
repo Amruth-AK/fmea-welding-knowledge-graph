@@ -1,0 +1,17 @@
+# CQ7: Which entries have at least one control, and which have only one kind of control?
+# Type: needs reasoning (rdfs:subPropertyOf)
+# Needs: reasoning. Entries carry hasPreventionControl and hasDetectionControl; hasControl is their superproperty.
+# Expected: without reasoning no rows; with reasoning the entries split into those with both kinds, prevention only and detection only.
+PREFIX fmea: <http://example.org/fmea#>
+
+SELECT ?kindOfControl (COUNT(DISTINCT ?entry) AS ?entries)
+WHERE {
+  ?entry a fmea:FMEAEntry ;
+         fmea:hasControl ?anyControl .
+  OPTIONAL { ?entry fmea:hasPreventionControl ?prevention }
+  OPTIONAL { ?entry fmea:hasDetectionControl  ?detection }
+  BIND(IF(BOUND(?prevention) && BOUND(?detection), "prevention and detection",
+          IF(BOUND(?prevention), "prevention only", "detection only")) AS ?kindOfControl)
+}
+GROUP BY ?kindOfControl
+ORDER BY DESC(?entries)

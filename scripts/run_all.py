@@ -1,9 +1,9 @@
 """Run the whole pipeline from the raw workbooks to the validated inferred graph, then every check.
 
 Build steps (each rewrites its outputs):
-  parse_fmea -> apply_mappings -> build_external_info -> convert_to_rdf -> reason -> validate
+  parse_fmea -> apply_mappings -> build_external_info -> convert_to_rdf -> reason -> validate -> run_queries
 Check steps (read-only):
-  check_parser, check_mappings, check_ontology, check_rdf, check_reasoning, check_shapes,
+  check_parser, check_mappings, check_ontology, check_rdf, check_reasoning, check_shapes, check_queries,
   check_external_links (offline; with --live it also compares the links with live Wikidata)
 
 The run stops at the first step that fails and prints that step's output. It needs no network by default.
@@ -29,6 +29,7 @@ BUILD = [
     ("convert to RDF", "convert_to_rdf.py", []),
     ("reason (OWL-RL)", "reason.py", []),
     ("validate (SHACL)", "validate.py", []),
+    ("run the competency questions", "run_queries.py", []),
 ]
 CHECKS = [
     ("check parser output", "check_parser.py", []),
@@ -37,6 +38,7 @@ CHECKS = [
     ("check RDF conversion", "check_rdf.py", []),
     ("check reasoning", "check_reasoning.py", []),
     ("check SHACL shapes", "check_shapes.py", []),
+    ("check competency questions", "check_queries.py", []),
 ]
 
 

@@ -18,21 +18,21 @@
 
 fmea:Group_100_Cracks a owl:Class ;
     rdfs:label "Group 100: cracks"@en ;
-    rdfs:comment "ISO 6520-1 imperfection group 100 (cracks). Name to be verified against the standard."@en ;
+    rdfs:comment "ISO 6520-1, clause 3, group 1: cracks. The class name uses the reference number 100 of table 1."@en ;
     rdfs:subClassOf fmea:CanonicalTerm,
         fmea:FailureMode,
         fmea:WeldImperfection .
 
 fmea:Group_300_SolidInclusions a owl:Class ;
     rdfs:label "Group 300: solid inclusions"@en ;
-    rdfs:comment "ISO 6520-1 imperfection group 300 (solid inclusions). Name to be verified against the standard."@en ;
+    rdfs:comment "ISO 6520-1, clause 3, group 3: solid inclusions. The class name uses the reference number 300 of table 1."@en ;
     rdfs:subClassOf fmea:CanonicalTerm,
         fmea:FailureMode,
         fmea:WeldImperfection .
 
 fmea:Group_600_Miscellaneous a owl:Class ;
     rdfs:label "Group 600: miscellaneous imperfections"@en ;
-    rdfs:comment "ISO 6520-1 imperfection group 600 (miscellaneous imperfections). Name to be verified against the standard."@en ;
+    rdfs:comment "ISO 6520-1, clause 3, group 6: miscellaneous imperfections. The class name uses the reference number 600 of table 1 and shortens the group name."@en ;
     rdfs:subClassOf fmea:CanonicalTerm,
         fmea:FailureMode,
         fmea:WeldImperfection .
@@ -45,6 +45,11 @@ fmea:attributedTo a owl:ObjectProperty ;
     rdfs:range fmea:CanonicalTerm,
         fmea:CauseOrigin,
         owl:Thing .
+
+fmea:basis_unverified a fmea:AnnotationBasis,
+        skos:Concept ;
+    skos:definition "Carried over from earlier work without evidence found in the sources."@en ;
+    skos:prefLabel "unverified"@en .
 
 fmea:causeElementText a owl:DatatypeProperty ;
     rdfs:label "cause element text"@en ;
@@ -333,7 +338,7 @@ fmea:FrictionWelding a owl:Class ;
 
 fmea:Group_200_Cavities a owl:Class ;
     rdfs:label "Group 200: cavities"@en ;
-    rdfs:comment "ISO 6520-1 imperfection group 200 (cavities, for example porosity). Name to be verified against the standard."@en ;
+    rdfs:comment "ISO 6520-1, clause 3, group 2: cavities, for example porosity. The class name uses the reference number 200 of table 1."@en ;
     rdfs:subClassOf fmea:CanonicalTerm,
         fmea:FailureMode,
         fmea:WeldImperfection .
@@ -3810,8 +3815,8 @@ fmea:ArcWelding a owl:Class ;
     rdfs:subClassOf fmea:WeldingProcess .
 
 fmea:Group_400_LackOfFusion a owl:Class ;
-    rdfs:label "Group 400: lack of fusion"@en ;
-    rdfs:comment "ISO 6520-1 imperfection group 400 (lack of fusion and penetration). Name to be verified against the standard."@en ;
+    rdfs:label "Group 400: lack of fusion and penetration"@en ;
+    rdfs:comment "ISO 6520-1, clause 3, group 4: lack of fusion and penetration. The class name uses the reference number 400 of table 1 and shortens the group name."@en ;
     rdfs:subClassOf fmea:CanonicalTerm,
         fmea:FailureMode,
         fmea:WeldImperfection .
@@ -3820,11 +3825,6 @@ fmea:ResistanceWelding a owl:Class ;
     rdfs:label "Resistance welding"@en ;
     rdfs:comment "Process family: resistance welding, for example resistance spot welding and high-frequency electric resistance welding."@en ;
     rdfs:subClassOf fmea:WeldingProcess .
-
-fmea:basis_unverified a fmea:AnnotationBasis,
-        skos:Concept ;
-    skos:definition "Carried over from earlier work without evidence found in the sources."@en ;
-    skos:prefLabel "unverified"@en .
 
 fmea:hasControl a owl:ObjectProperty ;
     rdfs:label "has control"@en ;
@@ -5089,11 +5089,6 @@ fmea:InspectionOrMonitoringFailure a owl:Class ;
         fmea:FailureMode,
         fmea:ProcessOrInspectionFailure .
 
-fmea:basis_not_stated a fmea:AnnotationBasis,
-        skos:Concept ;
-    skos:definition "Not stated in any source."@en ;
-    skos:prefLabel "not stated"@en .
-
 fd:effect_EFF_006 a fmea:Effect,
         prov:Entity ;
     fmea:effectSeverity 7 ;
@@ -5359,6 +5354,11 @@ fd:step_3_Path_correction_improvement a fmea:ProcessStep ;
 fd:step_5_High_Frequency_Electric_Resistance_Welding a fmea:ProcessStep ;
     rdfs:label "High-Frequency Electric Resistance Welding" .
 
+fmea:basis_not_stated a fmea:AnnotationBasis,
+        skos:Concept ;
+    skos:definition "Not stated in any source."@en ;
+    skos:prefLabel "not stated"@en .
+
 fd:failuremode_Burn_through a fmea:CanonicalTerm,
         fmea:FailureMode,
         fmea:Group_500_ImperfectShape,
@@ -5414,8 +5414,8 @@ fmea:basis_annotation a fmea:AnnotationBasis,
     skos:prefLabel "annotation"@en .
 
 fmea:Group_500_ImperfectShape a owl:Class ;
-    rdfs:label "Group 500: imperfect shape"@en ;
-    rdfs:comment "ISO 6520-1 imperfection group 500 (imperfect shape and dimension). Name to be verified against the standard."@en ;
+    rdfs:label "Group 500: imperfect shape and dimension"@en ;
+    rdfs:comment "ISO 6520-1, clause 3, group 5: imperfect shape and dimension. The class name uses the reference number 500 of table 1 and shortens the group name."@en ;
     rdfs:subClassOf fmea:CanonicalTerm,
         fmea:FailureMode,
         fmea:WeldImperfection .
@@ -5464,6 +5464,10 @@ fd:control_detection_34b5fab4f2 a fmea:Control,
 
 fd:step_4_Spot_Welding_Execution a fmea:ProcessStep ;
     rdfs:label "Spot Welding Execution" .
+
+skos:Concept a owl:Class ;
+    rdfs:label "Concept"@en ;
+    rdfs:comment "SKOS class for a unit of thought in a controlled vocabulary. Reused as the superclass of the annotation bases."@en .
 
 fmea:WeldingProcess a owl:Class ;
     rdfs:label "Welding process"@en ;
@@ -5589,8 +5593,8 @@ fd:case_3 a fmea:Case ;
         fd:entry_ROW_063,
         fd:entry_ROW_064,
         fd:entry_ROW_065 ;
-    fmea:jointType "Butt Weld" ;
-    fmea:jointTypeBasis fmea:basis_unverified ;
+    fmea:jointType "not stated" ;
+    fmea:jointTypeBasis fmea:basis_not_stated ;
     fmea:materialBasis fmea:basis_docx ;
     fmea:moduleName "Aluminium Sheet Structure" ;
     fmea:moduleNameBasis fmea:basis_annotation ;
@@ -5647,8 +5651,8 @@ fd:case_2 a fmea:Case ;
         fd:entry_ROW_049,
         fd:entry_ROW_050,
         fd:entry_ROW_051 ;
-    fmea:jointType "Fillet Weld" ;
-    fmea:jointTypeBasis fmea:basis_unverified ;
+    fmea:jointType "not stated" ;
+    fmea:jointTypeBasis fmea:basis_not_stated ;
     fmea:materialBasis fmea:basis_docx ;
     fmea:moduleName "Aluminium Bicycle Frame" ;
     fmea:moduleNameBasis fmea:basis_annotation ;
@@ -5660,7 +5664,7 @@ fd:case_2 a fmea:Case ;
 
 fmea:WeldImperfection a owl:Class ;
     rdfs:label "Weld imperfection"@en ;
-    rdfs:comment "A failure mode that is itself an imperfection of the weld, classified by an ISO 6520-1 group. Disjoint from ProcessOrInspectionFailure."@en ;
+    rdfs:comment "A failure mode that is itself an imperfection of the weld, classified by one of the six groups of ISO 6520-1 (clause 3). The group names are those printed in the 1998 edition of the standard. Disjoint from ProcessOrInspectionFailure."@en ;
     rdfs:subClassOf fmea:CanonicalTerm,
         fmea:FailureMode ;
     owl:disjointWith fmea:ProcessOrInspectionFailure .
@@ -5795,4 +5799,8 @@ fmea:SourceRow a owl:Class ;
 fmea:Control a owl:Class ;
     rdfs:label "Control"@en ;
     rdfs:comment "A current control listed for a cause in the source."@en .
+
+prov:Entity a owl:Class ;
+    rdfs:label "Entity"@en ;
+    rdfs:comment "PROV-O class for things with provenance. Reused as the superclass of the FMEA entries, effects and source rows."@en .
 

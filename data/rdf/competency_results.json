@@ -1,0 +1,2236 @@
+{
+ "snapshot_date": "2026-11-24",
+ "questions": [
+  {
+   "id": "CQ1",
+   "file": "cq01_tig_aluminium_failure_modes.rq",
+   "question": "Which failure modes, causes and RPNs were recorded for TIG welding of aluminium?",
+   "type": "plain lookup",
+   "needs": "none (asserted data only)",
+   "expected": "one row per FMEA entry of the cases that use aluminium and TIG welding, highest RPN first.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "id",
+     "case",
+     "step",
+     "failureMode",
+     "cause",
+     "severity",
+     "occurrence",
+     "detection",
+     "rpn"
+    ],
+    "rows": [
+     [
+      "ROW_056",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Robotic seam welding",
+      "Incomplete fusion",
+      "Supervisor oversees incorrect welding parameters",
+      7,
+      5,
+      7,
+      245
+     ],
+     [
+      "ROW_057",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Inspection for errors",
+      "Undetected weld defects",
+      "Supervisor misinterprets indications during the NDT inspection",
+      6,
+      6,
+      5,
+      180
+     ],
+     [
+      "ROW_060",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Path correction/improvement",
+      "Incorrect torch path trajectory",
+      "Operator overlooking incorrect welding parameters",
+      7,
+      4,
+      6,
+      168
+     ],
+     [
+      "ROW_076",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Execution",
+      "Excessive heat input to workpiece",
+      "Incorrect current and voltage setup",
+      8,
+      4,
+      5,
+      160
+     ],
+     [
+      "ROW_077",
+      "Manual Aluminium airframe TIG welding.",
+      "Postweld Treatment",
+      "Improper post-weld heat treatment",
+      "Heat Treatment cycle not followed as per WPS",
+      8,
+      4,
+      5,
+      160
+     ],
+     [
+      "ROW_053",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Joint preperation",
+      "Incorrect joint gap dimension",
+      "Excessive grind during edge preperation",
+      6,
+      4,
+      6,
+      144
+     ],
+     [
+      "ROW_065",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Rework",
+      "Weld bead profile deviation",
+      "Supervisor fails to intervene during process deviation",
+      6,
+      4,
+      6,
+      144
+     ],
+     [
+      "ROW_080",
+      "Manual Aluminium airframe TIG welding.",
+      "Postweld Inspection",
+      "Undetected weld defects",
+      "Improper acceptance criteria considered during Inspection",
+      8,
+      6,
+      3,
+      144
+     ],
+     [
+      "ROW_054",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Robotic seam welding",
+      "Weld bead profile deviation",
+      "Incorrect path programming of the welding Cobot",
+      7,
+      5,
+      4,
+      140
+     ],
+     [
+      "ROW_059",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Path correction/improvement",
+      "Incorrect torch path trajectory",
+      "Incorrect data capture from operator movement due to sensor calibration error",
+      7,
+      5,
+      4,
+      140
+     ],
+     [
+      "ROW_061",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Path correction/improvement",
+      "Incorrect torch path trajectory",
+      "Operator overlooking incorrect coordinate values",
+      7,
+      4,
+      5,
+      140
+     ],
+     [
+      "ROW_067",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Preperation",
+      "Contaminated shielding gas",
+      "Moisture/contamination in gas lines",
+      7,
+      3,
+      6,
+      126
+     ],
+     [
+      "ROW_058",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Inspection for errors",
+      "Undetected weld defects",
+      "Inaccurate calibiration of the equipment during the inspection procedure",
+      6,
+      5,
+      4,
+      120
+     ],
+     [
+      "ROW_068",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Preperation",
+      "Wrong filler alloy",
+      "Incorrect filler material selection",
+      6,
+      5,
+      4,
+      120
+     ],
+     [
+      "ROW_069",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Preperation",
+      "Wrong filler alloy",
+      "Incorrect filler material selection",
+      6,
+      5,
+      4,
+      120
+     ],
+     [
+      "ROW_073",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Execution",
+      "Incomplete fusion",
+      "Incorrect current and voltage setup",
+      6,
+      4,
+      5,
+      120
+     ],
+     [
+      "ROW_075",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Execution",
+      "Excessive heat input to workpiece",
+      "Incorrect current and voltage setup",
+      8,
+      5,
+      3,
+      120
+     ],
+     [
+      "ROW_078",
+      "Manual Aluminium airframe TIG welding.",
+      "Postweld Treatment",
+      "Excessive rework",
+      "Multiple repair attempts beyond allowed WPS/PQR limits",
+      6,
+      5,
+      4,
+      120
+     ],
+     [
+      "ROW_055",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Robotic seam welding",
+      "Weld bead profile deviation",
+      "Sensor malfunction of the Welding cobot during welding",
+      7,
+      4,
+      4,
+      112
+     ],
+     [
+      "ROW_062",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Path correction/improvement",
+      "Incorrect torch path trajectory",
+      "Incorrect calibration of tool positioning",
+      7,
+      4,
+      4,
+      112
+     ],
+     [
+      "ROW_063",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Rework",
+      "Weld bead profile deviation",
+      "Sensor malfunction of the Welding cobot during welding",
+      6,
+      4,
+      4,
+      96
+     ],
+     [
+      "ROW_070",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Setup",
+      "Workpiece joint misalignment",
+      "Improper fixture of workpiece",
+      6,
+      5,
+      3,
+      90
+     ],
+     [
+      "ROW_072",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Execution",
+      "Incomplete fusion",
+      "Incorrect current and voltage setup",
+      6,
+      5,
+      3,
+      90
+     ],
+     [
+      "ROW_052",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Joint preperation",
+      "Incorrect joint gap dimension",
+      "Work piece slip due to worn fastners fixture",
+      6,
+      3,
+      4,
+      72
+     ],
+     [
+      "ROW_064",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Rework",
+      "Weld bead profile deviation",
+      "Calibration error of the sensor  of welding cobot",
+      6,
+      3,
+      4,
+      72
+     ],
+     [
+      "ROW_081",
+      "Manual Aluminium airframe TIG welding.",
+      "Postweld Inspection",
+      "Undetected weld defects",
+      "Improper calibration of the NDT Equipment.",
+      8,
+      4,
+      2,
+      64
+     ],
+     [
+      "ROW_066",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Preperation",
+      "Workpiece surface contamination",
+      "Inadequate workpiece surface cleaning",
+      7,
+      3,
+      3,
+      63
+     ],
+     [
+      "ROW_071",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Setup",
+      "Incomplete fusion",
+      "Incorrect current parameters selected  for welding",
+      6,
+      3,
+      3,
+      54
+     ],
+     [
+      "ROW_074",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Execution",
+      "Incomplete fusion",
+      "Electrode is worn due to wear.",
+      6,
+      3,
+      2,
+      36
+     ],
+     [
+      "ROW_079",
+      "Manual Aluminium airframe TIG welding.",
+      "Postweld Inspection",
+      "Undetected weld defects",
+      "Unqualified inspector",
+      8,
+      2,
+      2,
+      32
+     ]
+    ]
+   },
+   "with_reasoning": {
+    "variables": [
+     "id",
+     "case",
+     "step",
+     "failureMode",
+     "cause",
+     "severity",
+     "occurrence",
+     "detection",
+     "rpn"
+    ],
+    "rows": [
+     [
+      "ROW_056",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Robotic seam welding",
+      "Incomplete fusion",
+      "Supervisor oversees incorrect welding parameters",
+      7,
+      5,
+      7,
+      245
+     ],
+     [
+      "ROW_057",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Inspection for errors",
+      "Undetected weld defects",
+      "Supervisor misinterprets indications during the NDT inspection",
+      6,
+      6,
+      5,
+      180
+     ],
+     [
+      "ROW_060",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Path correction/improvement",
+      "Incorrect torch path trajectory",
+      "Operator overlooking incorrect welding parameters",
+      7,
+      4,
+      6,
+      168
+     ],
+     [
+      "ROW_076",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Execution",
+      "Excessive heat input to workpiece",
+      "Incorrect current and voltage setup",
+      8,
+      4,
+      5,
+      160
+     ],
+     [
+      "ROW_077",
+      "Manual Aluminium airframe TIG welding.",
+      "Postweld Treatment",
+      "Improper post-weld heat treatment",
+      "Heat Treatment cycle not followed as per WPS",
+      8,
+      4,
+      5,
+      160
+     ],
+     [
+      "ROW_053",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Joint preperation",
+      "Incorrect joint gap dimension",
+      "Excessive grind during edge preperation",
+      6,
+      4,
+      6,
+      144
+     ],
+     [
+      "ROW_065",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Rework",
+      "Weld bead profile deviation",
+      "Supervisor fails to intervene during process deviation",
+      6,
+      4,
+      6,
+      144
+     ],
+     [
+      "ROW_080",
+      "Manual Aluminium airframe TIG welding.",
+      "Postweld Inspection",
+      "Undetected weld defects",
+      "Improper acceptance criteria considered during Inspection",
+      8,
+      6,
+      3,
+      144
+     ],
+     [
+      "ROW_054",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Robotic seam welding",
+      "Weld bead profile deviation",
+      "Incorrect path programming of the welding Cobot",
+      7,
+      5,
+      4,
+      140
+     ],
+     [
+      "ROW_059",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Path correction/improvement",
+      "Incorrect torch path trajectory",
+      "Incorrect data capture from operator movement due to sensor calibration error",
+      7,
+      5,
+      4,
+      140
+     ],
+     [
+      "ROW_061",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Path correction/improvement",
+      "Incorrect torch path trajectory",
+      "Operator overlooking incorrect coordinate values",
+      7,
+      4,
+      5,
+      140
+     ],
+     [
+      "ROW_067",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Preperation",
+      "Contaminated shielding gas",
+      "Moisture/contamination in gas lines",
+      7,
+      3,
+      6,
+      126
+     ],
+     [
+      "ROW_058",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Inspection for errors",
+      "Undetected weld defects",
+      "Inaccurate calibiration of the equipment during the inspection procedure",
+      6,
+      5,
+      4,
+      120
+     ],
+     [
+      "ROW_068",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Preperation",
+      "Wrong filler alloy",
+      "Incorrect filler material selection",
+      6,
+      5,
+      4,
+      120
+     ],
+     [
+      "ROW_069",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Preperation",
+      "Wrong filler alloy",
+      "Incorrect filler material selection",
+      6,
+      5,
+      4,
+      120
+     ],
+     [
+      "ROW_073",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Execution",
+      "Incomplete fusion",
+      "Incorrect current and voltage setup",
+      6,
+      4,
+      5,
+      120
+     ],
+     [
+      "ROW_075",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Execution",
+      "Excessive heat input to workpiece",
+      "Incorrect current and voltage setup",
+      8,
+      5,
+      3,
+      120
+     ],
+     [
+      "ROW_078",
+      "Manual Aluminium airframe TIG welding.",
+      "Postweld Treatment",
+      "Excessive rework",
+      "Multiple repair attempts beyond allowed WPS/PQR limits",
+      6,
+      5,
+      4,
+      120
+     ],
+     [
+      "ROW_055",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Robotic seam welding",
+      "Weld bead profile deviation",
+      "Sensor malfunction of the Welding cobot during welding",
+      7,
+      4,
+      4,
+      112
+     ],
+     [
+      "ROW_062",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Path correction/improvement",
+      "Incorrect torch path trajectory",
+      "Incorrect calibration of tool positioning",
+      7,
+      4,
+      4,
+      112
+     ],
+     [
+      "ROW_063",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Rework",
+      "Weld bead profile deviation",
+      "Sensor malfunction of the Welding cobot during welding",
+      6,
+      4,
+      4,
+      96
+     ],
+     [
+      "ROW_070",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Setup",
+      "Workpiece joint misalignment",
+      "Improper fixture of workpiece",
+      6,
+      5,
+      3,
+      90
+     ],
+     [
+      "ROW_072",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Execution",
+      "Incomplete fusion",
+      "Incorrect current and voltage setup",
+      6,
+      5,
+      3,
+      90
+     ],
+     [
+      "ROW_052",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Joint preperation",
+      "Incorrect joint gap dimension",
+      "Work piece slip due to worn fastners fixture",
+      6,
+      3,
+      4,
+      72
+     ],
+     [
+      "ROW_064",
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "Rework",
+      "Weld bead profile deviation",
+      "Calibration error of the sensor  of welding cobot",
+      6,
+      3,
+      4,
+      72
+     ],
+     [
+      "ROW_081",
+      "Manual Aluminium airframe TIG welding.",
+      "Postweld Inspection",
+      "Undetected weld defects",
+      "Improper calibration of the NDT Equipment.",
+      8,
+      4,
+      2,
+      64
+     ],
+     [
+      "ROW_066",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Preperation",
+      "Workpiece surface contamination",
+      "Inadequate workpiece surface cleaning",
+      7,
+      3,
+      3,
+      63
+     ],
+     [
+      "ROW_071",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Setup",
+      "Incomplete fusion",
+      "Incorrect current parameters selected  for welding",
+      6,
+      3,
+      3,
+      54
+     ],
+     [
+      "ROW_074",
+      "Manual Aluminium airframe TIG welding.",
+      "Welding Execution",
+      "Incomplete fusion",
+      "Electrode is worn due to wear.",
+      6,
+      3,
+      2,
+      36
+     ],
+     [
+      "ROW_079",
+      "Manual Aluminium airframe TIG welding.",
+      "Postweld Inspection",
+      "Undetected weld defects",
+      "Unqualified inspector",
+      8,
+      2,
+      2,
+      32
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ2",
+   "file": "cq02_aluminium_cases.rq",
+   "question": "Which cases use aluminium, and with which welding process?",
+   "type": "plain lookup",
+   "needs": "none (asserted data only)",
+   "expected": "one row per case that uses aluminium, with its welding process, process family and product.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "case",
+     "process",
+     "family",
+     "product"
+    ],
+    "rows": [
+     [
+      "Manual Aluminium airframe TIG welding.",
+      "TIG Welding",
+      "ArcWelding",
+      "Welded Aluminium Airframe"
+     ],
+     [
+      "Semi automatic Aluminium Bicycle chasis MIG welding.",
+      "MIG Welding",
+      "ArcWelding",
+      "Welded Aluminium Bicycle chassis"
+     ],
+     [
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "TIG Welding",
+      "ArcWelding",
+      "Welded aluminium plates"
+     ]
+    ]
+   },
+   "with_reasoning": {
+    "variables": [
+     "case",
+     "process",
+     "family",
+     "product"
+    ],
+    "rows": [
+     [
+      "Manual Aluminium airframe TIG welding.",
+      "TIG Welding",
+      "ArcWelding",
+      "Welded Aluminium Airframe"
+     ],
+     [
+      "Semi automatic Aluminium Bicycle chasis MIG welding.",
+      "MIG Welding",
+      "ArcWelding",
+      "Welded Aluminium Bicycle chassis"
+     ],
+     [
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "TIG Welding",
+      "ArcWelding",
+      "Welded aluminium plates"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ3",
+   "file": "cq03_provenance_of_an_entry.rq",
+   "question": "From which workbook, sheet and row does a given entry come?",
+   "type": "provenance",
+   "needs": "none (asserted data only)",
+   "expected": "one row naming the source workbook, sheet, the Excel row of the cause and the first row of its failure mode block.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "id",
+     "case",
+     "failureMode",
+     "cause",
+     "rpn",
+     "file",
+     "sheet",
+     "row",
+     "failureModeBlockStart"
+    ],
+    "rows": [
+     [
+      "ROW_086",
+      "Automated Friction Welding of the Steel blade and disk",
+      "Slow oscillation frequency during hold time",
+      "Electronic controller failure during welding",
+      294,
+      "Automated Friction welding of Steel blades to disk.xlsx",
+      "FMEA Form",
+      18,
+      18
+     ]
+    ]
+   },
+   "with_reasoning": {
+    "variables": [
+     "id",
+     "case",
+     "failureMode",
+     "cause",
+     "rpn",
+     "file",
+     "sheet",
+     "row",
+     "failureModeBlockStart"
+    ],
+    "rows": [
+     [
+      "ROW_086",
+      "Automated Friction Welding of the Steel blade and disk",
+      "Slow oscillation frequency during hold time",
+      "Electronic controller failure during welding",
+      294,
+      "Automated Friction welding of Steel blades to disk.xlsx",
+      "FMEA Form",
+      18,
+      18
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ4",
+   "file": "cq04_weld_imperfection_entries.rq",
+   "question": "Which entries have a weld imperfection as failure mode?",
+   "type": "needs reasoning (rdfs:subClassOf)",
+   "needs": "reasoning. Failure modes are typed with their ISO 6520-1 group only; that every group is a WeldImperfection is a subclass statement.",
+   "expected": "without reasoning no rows; with reasoning one row per ISO group in use, with the number of entries.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "isoGroup",
+     "entries"
+    ],
+    "rows": []
+   },
+   "with_reasoning": {
+    "variables": [
+     "isoGroup",
+     "entries"
+    ],
+    "rows": [
+     [
+      "Group_500_ImperfectShape",
+      24
+     ],
+     [
+      "Group_400_LackOfFusion",
+      12
+     ],
+     [
+      "Group_200_Cavities",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ5",
+   "file": "cq05_process_or_inspection_failures.rq",
+   "question": "Which entries have a process or inspection failure as failure mode?",
+   "type": "needs reasoning (rdfs:subClassOf)",
+   "needs": "reasoning. Failure modes are typed with InspectionOrMonitoringFailure or ProcessSetupOrEquipmentFailure only.",
+   "expected": "without reasoning no rows; with reasoning one row per subclass in use, with the number of entries.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "failureKind",
+     "entries"
+    ],
+    "rows": []
+   },
+   "with_reasoning": {
+    "variables": [
+     "failureKind",
+     "entries"
+    ],
+    "rows": [
+     [
+      "ProcessSetupOrEquipmentFailure",
+      51
+     ],
+     [
+      "InspectionOrMonitoringFailure",
+      15
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ6",
+   "file": "cq06_causes_attributed_to_resources.rq",
+   "question": "Which causes are attributed to a resource (equipment, tooling or human)?",
+   "type": "needs reasoning (rdfs:subClassOf)",
+   "needs": "reasoning. Cause origins are typed with Equipment, Tooling or HumanActor only; that each of them is a Resource is a subclass statement.",
+   "expected": "without reasoning no rows; with reasoning one row per resource class, with the number of entries.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "resourceClass",
+     "entries"
+    ],
+    "rows": []
+   },
+   "with_reasoning": {
+    "variables": [
+     "resourceClass",
+     "entries"
+    ],
+    "rows": [
+     [
+      "Equipment",
+      47
+     ],
+     [
+      "HumanActor",
+      46
+     ],
+     [
+      "Tooling",
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ7",
+   "file": "cq07_entries_by_kind_of_control.rq",
+   "question": "Which entries have at least one control, and which have only one kind of control?",
+   "type": "needs reasoning (rdfs:subPropertyOf)",
+   "needs": "reasoning. Entries carry hasPreventionControl and hasDetectionControl; hasControl is their superproperty.",
+   "expected": "without reasoning no rows; with reasoning the entries split into those with both kinds, prevention only and detection only.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "kindOfControl",
+     "entries"
+    ],
+    "rows": []
+   },
+   "with_reasoning": {
+    "variables": [
+     "kindOfControl",
+     "entries"
+    ],
+    "rows": [
+     [
+      "prevention and detection",
+      100
+     ],
+     [
+      "prevention only",
+      2
+     ],
+     [
+      "detection only",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ8",
+   "file": "cq08_entries_per_case.rq",
+   "question": "Which entries does each case have?",
+   "type": "needs reasoning (owl:inverseOf)",
+   "needs": "reasoning. The data states forCase (entry to case); hasEntry (case to entry) is its inverse.",
+   "expected": "without reasoning no rows; with reasoning one row per case, with its number of entries.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "case",
+     "entries"
+    ],
+    "rows": []
+   },
+   "with_reasoning": {
+    "variables": [
+     "case",
+     "entries"
+    ],
+    "rows": [
+     [
+      "Spot Welding of steel car chasis conducted by robot",
+      22
+     ],
+     [
+      "Manual Aluminium airframe TIG welding.",
+      16
+     ],
+     [
+      "Semi automatic Aluminium Bicycle chasis MIG welding.",
+      16
+     ],
+     [
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      14
+     ],
+     [
+      "Automated Electric Resistance Welding for Steel Pipes",
+      13
+     ],
+     [
+      "Automated Friction Welding of the Steel blade and disk",
+      11
+     ],
+     [
+      "Semi automated stator Hairpin wire welding.",
+      11
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ9",
+   "file": "cq09_related_failure_modes_for_a_process.rq",
+   "question": "For MIG welding of aluminium, which failure modes appeared in any arc welding case?",
+   "type": "process hierarchy (comparable processes at a more general level)",
+   "needs": "none (the process family is a type of the process individual) Parameters: the selected process and material in VALUES. This is the query behind \"Plan a process\" in the app.",
+   "expected": "one row per failure mode seen in a case whose process is in the same family as the selected process (arc welding), marked as seen in the selected process itself or only in the family, and whether the selected material was involved.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "failureMode",
+     "closestMatch",
+     "selectedMaterialInvolved",
+     "cases",
+     "entries",
+     "maxRpn"
+    ],
+    "rows": [
+     [
+      "Incomplete fusion",
+      "same process",
+      "yes",
+      3,
+      6,
+      245
+     ],
+     [
+      "Undetected weld defects",
+      "same process",
+      "yes",
+      3,
+      7,
+      180
+     ],
+     [
+      "Incorrect torch path trajectory",
+      "same family",
+      "yes",
+      1,
+      4,
+      168
+     ],
+     [
+      "Excessive heat input to workpiece",
+      "same process",
+      "yes",
+      2,
+      3,
+      160
+     ],
+     [
+      "Improper post-weld heat treatment",
+      "same family",
+      "yes",
+      1,
+      1,
+      160
+     ],
+     [
+      "Incorrect joint gap dimension",
+      "same family",
+      "yes",
+      1,
+      2,
+      144
+     ],
+     [
+      "Weld bead profile deviation",
+      "same process",
+      "yes",
+      2,
+      6,
+      144
+     ],
+     [
+      "Contaminated shielding gas",
+      "same process",
+      "yes",
+      2,
+      2,
+      126
+     ],
+     [
+      "Inadequate shielding gas coverage",
+      "same process",
+      "yes",
+      1,
+      2,
+      126
+     ],
+     [
+      "Excessive rework",
+      "same family",
+      "yes",
+      1,
+      1,
+      120
+     ],
+     [
+      "Wrong filler alloy",
+      "same family",
+      "yes",
+      1,
+      2,
+      120
+     ],
+     [
+      "Welding electrode misalignment",
+      "same process",
+      "yes",
+      1,
+      2,
+      96
+     ],
+     [
+      "Workpiece joint misalignment",
+      "same process",
+      "yes",
+      2,
+      2,
+      90
+     ],
+     [
+      "Irregular weld surface",
+      "same process",
+      "yes",
+      1,
+      1,
+      75
+     ],
+     [
+      "Poor electrode preparation",
+      "same process",
+      "yes",
+      1,
+      1,
+      72
+     ],
+     [
+      "Workpiece surface contamination",
+      "same family",
+      "yes",
+      1,
+      1,
+      63
+     ],
+     [
+      "Unstable wire feed",
+      "same process",
+      "yes",
+      1,
+      1,
+      56
+     ],
+     [
+      "Workpiece movement during welding",
+      "same process",
+      "yes",
+      1,
+      1,
+      48
+     ],
+     [
+      "Improper cooling of workpiece",
+      "same process",
+      "yes",
+      1,
+      1,
+      36
+     ]
+    ]
+   },
+   "with_reasoning": {
+    "variables": [
+     "failureMode",
+     "closestMatch",
+     "selectedMaterialInvolved",
+     "cases",
+     "entries",
+     "maxRpn"
+    ],
+    "rows": [
+     [
+      "Incomplete fusion",
+      "same process",
+      "yes",
+      3,
+      6,
+      245
+     ],
+     [
+      "Undetected weld defects",
+      "same process",
+      "yes",
+      3,
+      7,
+      180
+     ],
+     [
+      "Incorrect torch path trajectory",
+      "same family",
+      "yes",
+      1,
+      4,
+      168
+     ],
+     [
+      "Excessive heat input to workpiece",
+      "same process",
+      "yes",
+      2,
+      3,
+      160
+     ],
+     [
+      "Improper post-weld heat treatment",
+      "same family",
+      "yes",
+      1,
+      1,
+      160
+     ],
+     [
+      "Incorrect joint gap dimension",
+      "same family",
+      "yes",
+      1,
+      2,
+      144
+     ],
+     [
+      "Weld bead profile deviation",
+      "same process",
+      "yes",
+      2,
+      6,
+      144
+     ],
+     [
+      "Contaminated shielding gas",
+      "same process",
+      "yes",
+      2,
+      2,
+      126
+     ],
+     [
+      "Inadequate shielding gas coverage",
+      "same process",
+      "yes",
+      1,
+      2,
+      126
+     ],
+     [
+      "Excessive rework",
+      "same family",
+      "yes",
+      1,
+      1,
+      120
+     ],
+     [
+      "Wrong filler alloy",
+      "same family",
+      "yes",
+      1,
+      2,
+      120
+     ],
+     [
+      "Welding electrode misalignment",
+      "same process",
+      "yes",
+      1,
+      2,
+      96
+     ],
+     [
+      "Workpiece joint misalignment",
+      "same process",
+      "yes",
+      2,
+      2,
+      90
+     ],
+     [
+      "Irregular weld surface",
+      "same process",
+      "yes",
+      1,
+      1,
+      75
+     ],
+     [
+      "Poor electrode preparation",
+      "same process",
+      "yes",
+      1,
+      1,
+      72
+     ],
+     [
+      "Workpiece surface contamination",
+      "same family",
+      "yes",
+      1,
+      1,
+      63
+     ],
+     [
+      "Unstable wire feed",
+      "same process",
+      "yes",
+      1,
+      1,
+      56
+     ],
+     [
+      "Workpiece movement during welding",
+      "same process",
+      "yes",
+      1,
+      1,
+      48
+     ],
+     [
+      "Improper cooling of workpiece",
+      "same process",
+      "yes",
+      1,
+      1,
+      36
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ10",
+   "file": "cq10_recurring_failure_modes.rq",
+   "question": "Which failure modes recur in more than one case?",
+   "type": "aggregation",
+   "needs": "none (asserted data only)",
+   "expected": "one row per canonical failure mode that appears in at least two cases, most cases first.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "failureMode",
+     "cases",
+     "entries",
+     "caseList"
+    ],
+    "rows": [
+     [
+      "Undetected weld defects",
+      7,
+      13,
+      "case_1, case_10, case_2, case_3, case_4, case_5, case_6"
+     ],
+     [
+      "Incomplete fusion",
+      4,
+      8,
+      "case_1, case_2, case_3, case_5"
+     ],
+     [
+      "Weld bead profile deviation",
+      2,
+      6,
+      "case_2, case_3"
+     ],
+     [
+      "Burn-through",
+      2,
+      5,
+      "case_4, case_5"
+     ],
+     [
+      "Excessive heat input to workpiece",
+      2,
+      3,
+      "case_1, case_2"
+     ],
+     [
+      "Workpiece movement during welding",
+      2,
+      3,
+      "case_2, case_6"
+     ],
+     [
+      "Contaminated shielding gas",
+      2,
+      2,
+      "case_1, case_2"
+     ],
+     [
+      "Irregular weld surface",
+      2,
+      2,
+      "case_10, case_2"
+     ],
+     [
+      "Workpiece joint misalignment",
+      2,
+      2,
+      "case_1, case_2"
+     ]
+    ]
+   },
+   "with_reasoning": {
+    "variables": [
+     "failureMode",
+     "cases",
+     "entries",
+     "caseList"
+    ],
+    "rows": [
+     [
+      "Undetected weld defects",
+      7,
+      13,
+      "case_1, case_10, case_2, case_3, case_4, case_5, case_6"
+     ],
+     [
+      "Incomplete fusion",
+      4,
+      8,
+      "case_1, case_2, case_3, case_5"
+     ],
+     [
+      "Weld bead profile deviation",
+      2,
+      6,
+      "case_2, case_3"
+     ],
+     [
+      "Burn-through",
+      2,
+      5,
+      "case_4, case_5"
+     ],
+     [
+      "Excessive heat input to workpiece",
+      2,
+      3,
+      "case_1, case_2"
+     ],
+     [
+      "Workpiece movement during welding",
+      2,
+      3,
+      "case_2, case_6"
+     ],
+     [
+      "Contaminated shielding gas",
+      2,
+      2,
+      "case_1, case_2"
+     ],
+     [
+      "Irregular weld surface",
+      2,
+      2,
+      "case_10, case_2"
+     ],
+     [
+      "Workpiece joint misalignment",
+      2,
+      2,
+      "case_1, case_2"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ11",
+   "file": "cq11_top_rpn_entries.rq",
+   "question": "What are the five highest-RPN entries, with case, process and step?",
+   "type": "aggregation (ranking by the recorded RPN; no prediction)",
+   "needs": "none (asserted data only)",
+   "expected": "five rows, highest RPN first, each with its source workbook and row.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "id",
+     "rpn",
+     "case",
+     "process",
+     "step",
+     "failureMode",
+     "cause",
+     "file",
+     "row"
+    ],
+    "rows": [
+     [
+      "ROW_086",
+      294,
+      "Automated Friction Welding of the Steel blade and disk",
+      "Linear Friction Welding",
+      "Friction welding",
+      "Slow oscillation frequency during hold time",
+      "Electronic controller failure during welding",
+      "Automated Friction welding of Steel blades to disk.xlsx",
+      18
+     ],
+     [
+      "ROW_091",
+      294,
+      "Automated Friction Welding of the Steel blade and disk",
+      "Linear Friction Welding",
+      "Rework",
+      "Random frequency spike during oscillation",
+      "Electronic controller failure",
+      "Automated Friction welding of Steel blades to disk.xlsx",
+      34
+     ],
+     [
+      "ROW_099",
+      270,
+      "Semi automated stator Hairpin wire welding.",
+      "Laser Beam Welding",
+      "Welding",
+      "Porosity",
+      "Contamination/Residue",
+      "Hair pin stator welding.xlsx",
+      17
+     ],
+     [
+      "ROW_090",
+      252,
+      "Automated Friction Welding of the Steel blade and disk",
+      "Linear Friction Welding",
+      "Rework",
+      "Random frequency spike during oscillation",
+      "Wiring/connective faults",
+      "Automated Friction welding of Steel blades to disk.xlsx",
+      32
+     ],
+     [
+      "ROW_056",
+      245,
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "TIG Welding",
+      "Robotic seam welding",
+      "Incomplete fusion",
+      "Supervisor oversees incorrect welding parameters",
+      "TIG welding of Aluminium sheets assisted by Cobot.xlsx",
+      13
+     ]
+    ]
+   },
+   "with_reasoning": {
+    "variables": [
+     "id",
+     "rpn",
+     "case",
+     "process",
+     "step",
+     "failureMode",
+     "cause",
+     "file",
+     "row"
+    ],
+    "rows": [
+     [
+      "ROW_086",
+      294,
+      "Automated Friction Welding of the Steel blade and disk",
+      "Linear Friction Welding",
+      "Friction welding",
+      "Slow oscillation frequency during hold time",
+      "Electronic controller failure during welding",
+      "Automated Friction welding of Steel blades to disk.xlsx",
+      18
+     ],
+     [
+      "ROW_091",
+      294,
+      "Automated Friction Welding of the Steel blade and disk",
+      "Linear Friction Welding",
+      "Rework",
+      "Random frequency spike during oscillation",
+      "Electronic controller failure",
+      "Automated Friction welding of Steel blades to disk.xlsx",
+      34
+     ],
+     [
+      "ROW_099",
+      270,
+      "Semi automated stator Hairpin wire welding.",
+      "Laser Beam Welding",
+      "Welding",
+      "Porosity",
+      "Contamination/Residue",
+      "Hair pin stator welding.xlsx",
+      17
+     ],
+     [
+      "ROW_090",
+      252,
+      "Automated Friction Welding of the Steel blade and disk",
+      "Linear Friction Welding",
+      "Rework",
+      "Random frequency spike during oscillation",
+      "Wiring/connective faults",
+      "Automated Friction welding of Steel blades to disk.xlsx",
+      32
+     ],
+     [
+      "ROW_056",
+      245,
+      "TIG welding of Aluminium sheets assisted by Cobot",
+      "TIG Welding",
+      "Robotic seam welding",
+      "Incomplete fusion",
+      "Supervisor oversees incorrect welding parameters",
+      "TIG welding of Aluminium sheets assisted by Cobot.xlsx",
+      13
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ12",
+   "file": "cq12_rpn_per_cause_origin_type.rq",
+   "question": "Which type of cause origin is behind the most entries, and what is its highest RPN?",
+   "type": "aggregation",
+   "needs": "none (the leaf class of the cause origin is asserted)",
+   "expected": "one row per cause origin type (HumanActor, Equipment, Tooling, InputProduct), most entries first.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "originType",
+     "entries",
+     "maxRpn",
+     "avgRpn"
+    ],
+    "rows": [
+     [
+      "Equipment",
+      47,
+      294,
+      111
+     ],
+     [
+      "HumanActor",
+      46,
+      245,
+      111
+     ],
+     [
+      "Tooling",
+      6,
+      126,
+      84
+     ],
+     [
+      "InputProduct",
+      4,
+      126,
+      95
+     ]
+    ]
+   },
+   "with_reasoning": {
+    "variables": [
+     "originType",
+     "entries",
+     "maxRpn",
+     "avgRpn"
+    ],
+    "rows": [
+     [
+      "Equipment",
+      47,
+      294,
+      111
+     ],
+     [
+      "HumanActor",
+      46,
+      245,
+      111
+     ],
+     [
+      "Tooling",
+      6,
+      126,
+      84
+     ],
+     [
+      "InputProduct",
+      4,
+      126,
+      95
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ13",
+   "file": "cq13_common_controls_per_failure_category.rq",
+   "question": "Which controls are used for several entries within the same failure category?",
+   "type": "aggregation",
+   "needs": "none (the leaf category of the failure mode is asserted)",
+   "expected": "one row per failure category and control used by at least two entries of that category, most entries first.",
+   "uses_snapshot": false,
+   "without_reasoning": {
+    "variables": [
+     "category",
+     "kindOfControl",
+     "control",
+     "entries"
+    ],
+    "rows": [
+     [
+      "Group_500_ImperfectShape",
+      "prevention",
+      "Process qualification Report",
+      10
+     ],
+     [
+      "Group_500_ImperfectShape",
+      "detection",
+      "setting of online parameter display",
+      7
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "detection",
+      "Inspection",
+      5
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "detection",
+      "Visual verification",
+      4
+     ],
+     [
+      "Group_400_LackOfFusion",
+      "prevention",
+      "Process qualification Report",
+      3
+     ],
+     [
+      "Group_500_ImperfectShape",
+      "detection",
+      "Carbon  testing",
+      3
+     ],
+     [
+      "Group_400_LackOfFusion",
+      "detection",
+      "setting of online parameter display",
+      2
+     ],
+     [
+      "Group_500_ImperfectShape",
+      "detection",
+      "Welder Certification",
+      2
+     ],
+     [
+      "Group_500_ImperfectShape",
+      "prevention",
+      "Scheduled Training",
+      2
+     ],
+     [
+      "Group_500_ImperfectShape",
+      "prevention",
+      "Tip dressing after 100 spots",
+      2
+     ],
+     [
+      "InspectionOrMonitoringFailure",
+      "detection",
+      "Frequent Calibration",
+      2
+     ],
+     [
+      "InspectionOrMonitoringFailure",
+      "detection",
+      "NDT Certification",
+      2
+     ],
+     [
+      "InspectionOrMonitoringFailure",
+      "prevention",
+      "Scheduled Maintanance",
+      2
+     ],
+     [
+      "InspectionOrMonitoringFailure",
+      "prevention",
+      "Scheduled Training",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "detection",
+      "Cable inspections",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "detection",
+      "FDI detection + maintenance ticketing",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "detection",
+      "Pre-clamp checks",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "detection",
+      "Verify filler certs vs WPS; visual check for corrosion/oxidation; audit material log",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "prevention",
+      "Color-code filler rods; store in dry cabinet; FIFO usage; material cert check",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "prevention",
+      "Controller diagnostics, closed-loop tuning",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "prevention",
+      "EMI shielding, sensor redundancy, FDI spike filter thresholds",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "prevention",
+      "Operator training",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "prevention",
+      "Scheduled Maintanance",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "prevention",
+      "Standard prep procedure",
+      2
+     ]
+    ]
+   },
+   "with_reasoning": {
+    "variables": [
+     "category",
+     "kindOfControl",
+     "control",
+     "entries"
+    ],
+    "rows": [
+     [
+      "Group_500_ImperfectShape",
+      "prevention",
+      "Process qualification Report",
+      10
+     ],
+     [
+      "Group_500_ImperfectShape",
+      "detection",
+      "setting of online parameter display",
+      7
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "detection",
+      "Inspection",
+      5
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "detection",
+      "Visual verification",
+      4
+     ],
+     [
+      "Group_400_LackOfFusion",
+      "prevention",
+      "Process qualification Report",
+      3
+     ],
+     [
+      "Group_500_ImperfectShape",
+      "detection",
+      "Carbon  testing",
+      3
+     ],
+     [
+      "Group_400_LackOfFusion",
+      "detection",
+      "setting of online parameter display",
+      2
+     ],
+     [
+      "Group_500_ImperfectShape",
+      "detection",
+      "Welder Certification",
+      2
+     ],
+     [
+      "Group_500_ImperfectShape",
+      "prevention",
+      "Scheduled Training",
+      2
+     ],
+     [
+      "Group_500_ImperfectShape",
+      "prevention",
+      "Tip dressing after 100 spots",
+      2
+     ],
+     [
+      "InspectionOrMonitoringFailure",
+      "detection",
+      "Frequent Calibration",
+      2
+     ],
+     [
+      "InspectionOrMonitoringFailure",
+      "detection",
+      "NDT Certification",
+      2
+     ],
+     [
+      "InspectionOrMonitoringFailure",
+      "prevention",
+      "Scheduled Maintanance",
+      2
+     ],
+     [
+      "InspectionOrMonitoringFailure",
+      "prevention",
+      "Scheduled Training",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "detection",
+      "Cable inspections",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "detection",
+      "FDI detection + maintenance ticketing",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "detection",
+      "Pre-clamp checks",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "detection",
+      "Verify filler certs vs WPS; visual check for corrosion/oxidation; audit material log",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "prevention",
+      "Color-code filler rods; store in dry cabinet; FIFO usage; material cert check",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "prevention",
+      "Controller diagnostics, closed-loop tuning",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "prevention",
+      "EMI shielding, sensor redundancy, FDI spike filter thresholds",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "prevention",
+      "Operator training",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "prevention",
+      "Scheduled Maintanance",
+      2
+     ],
+     [
+      "ProcessSetupOrEquipmentFailure",
+      "prevention",
+      "Standard prep procedure",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CQ14",
+   "file": "cq14_external_links_and_descriptions.rq",
+   "question": "For each material and welding process we use, what are its Wikidata concept, its description and its match type?",
+   "type": "needs Wikidata and DBpedia",
+   "needs": "the saved snapshot data/external/external_info.json (Wikidata labels and descriptions, DBpedia sameAs links and categories), loaded next to our graph as a second graph by scripts/run_queries.py, so that the result is reproducible offline.",
+   "expected": "one row per linked material or process; skos:exactMatch for the same concept, skos:broadMatch where Wikidata only has a broader concept (high-frequency electric resistance welding is linked to electric resistance welding); the DBpedia categories are counted where the snapshot has them, and a missing Wikidata description stays an empty cell.",
+   "uses_snapshot": true,
+   "without_reasoning": {
+    "variables": [
+     "kind",
+     "localLabel",
+     "matchType",
+     "wikidata",
+     "wikidataLabel",
+     "description",
+     "dbpediaCategories"
+    ],
+    "rows": [
+     [
+      "material",
+      "Aluminium",
+      "exactMatch",
+      "Q663",
+      "aluminium",
+      "metallic chemical element of silvery appearance with symbol Al and atomic number 13",
+      11
+     ],
+     [
+      "material",
+      "Copper",
+      "exactMatch",
+      "Q753",
+      "copper",
+      "chemical element with symbol Cu and atomic number 29",
+      11
+     ],
+     [
+      "material",
+      "Steel",
+      "exactMatch",
+      "Q11427",
+      "steel",
+      "alloy made by combining iron and other elements",
+      4
+     ],
+     [
+      "welding process",
+      "High-Frequency Electric Resistance Welding",
+      "broadMatch",
+      "Q968702",
+      "electric resistance welding",
+      "welding using electric current to melt together metal parts at the joint",
+      1
+     ],
+     [
+      "welding process",
+      "Laser Beam Welding",
+      "exactMatch",
+      "Q937468",
+      "laser beam welding",
+      "welding technique",
+      4
+     ],
+     [
+      "welding process",
+      "Linear Friction Welding",
+      "exactMatch",
+      "Q104841585",
+      "Linear friction welding",
+      null,
+      0
+     ],
+     [
+      "welding process",
+      "MIG Welding",
+      "exactMatch",
+      "Q1765723",
+      "gas metal arc welding",
+      "welding process in which an electric arc forms between a consumable wire electrode and the workpieces, which heat up, melt and join; a gas feeds through the welding gun, shielding the process from contaminants in air",
+      3
+     ],
+     [
+      "welding process",
+      "Resistance Spot Welding",
+      "exactMatch",
+      "Q2327972",
+      "spot welding",
+      "electrical resistance welding process that applies current across two points on a sheet metal surface",
+      1
+     ],
+     [
+      "welding process",
+      "TIG Welding",
+      "exactMatch",
+      "Q1627310",
+      "gas tungsten arc welding",
+      "welding process that uses a non-consumable tungsten electrode",
+      2
+     ]
+    ]
+   },
+   "with_reasoning": {
+    "variables": [
+     "kind",
+     "localLabel",
+     "matchType",
+     "wikidata",
+     "wikidataLabel",
+     "description",
+     "dbpediaCategories"
+    ],
+    "rows": [
+     [
+      "material",
+      "Aluminium",
+      "exactMatch",
+      "Q663",
+      "aluminium",
+      "metallic chemical element of silvery appearance with symbol Al and atomic number 13",
+      11
+     ],
+     [
+      "material",
+      "Copper",
+      "exactMatch",
+      "Q753",
+      "copper",
+      "chemical element with symbol Cu and atomic number 29",
+      11
+     ],
+     [
+      "material",
+      "Steel",
+      "exactMatch",
+      "Q11427",
+      "steel",
+      "alloy made by combining iron and other elements",
+      4
+     ],
+     [
+      "welding process",
+      "High-Frequency Electric Resistance Welding",
+      "broadMatch",
+      "Q968702",
+      "electric resistance welding",
+      "welding using electric current to melt together metal parts at the joint",
+      1
+     ],
+     [
+      "welding process",
+      "Laser Beam Welding",
+      "exactMatch",
+      "Q937468",
+      "laser beam welding",
+      "welding technique",
+      4
+     ],
+     [
+      "welding process",
+      "Linear Friction Welding",
+      "exactMatch",
+      "Q104841585",
+      "Linear friction welding",
+      null,
+      0
+     ],
+     [
+      "welding process",
+      "MIG Welding",
+      "exactMatch",
+      "Q1765723",
+      "gas metal arc welding",
+      "welding process in which an electric arc forms between a consumable wire electrode and the workpieces, which heat up, melt and join; a gas feeds through the welding gun, shielding the process from contaminants in air",
+      3
+     ],
+     [
+      "welding process",
+      "Resistance Spot Welding",
+      "exactMatch",
+      "Q2327972",
+      "spot welding",
+      "electrical resistance welding process that applies current across two points on a sheet metal surface",
+      1
+     ],
+     [
+      "welding process",
+      "TIG Welding",
+      "exactMatch",
+      "Q1627310",
+      "gas tungsten arc welding",
+      "welding process that uses a non-consumable tungsten electrode",
+      2
+     ]
+    ]
+   }
+  }
+ ]
+}

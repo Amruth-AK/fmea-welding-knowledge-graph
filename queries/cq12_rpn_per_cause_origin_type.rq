@@ -1,0 +1,20 @@
+# CQ12: Which type of cause origin is behind the most entries, and what is its highest RPN?
+# Type: aggregation
+# Needs: none (the leaf class of the cause origin is asserted)
+# Expected: one row per cause origin type (HumanActor, Equipment, Tooling, InputProduct), most entries first.
+PREFIX fmea: <http://example.org/fmea#>
+
+SELECT ?originType
+       (COUNT(DISTINCT ?entry) AS ?entries)
+       (MAX(?rpn) AS ?maxRpn)
+       (ROUND(AVG(?rpn)) AS ?avgRpn)
+WHERE {
+  ?entry a fmea:FMEAEntry ;
+         fmea:rpn ?rpn ;
+         fmea:hasCause/fmea:attributedTo ?origin .
+  ?origin a ?type .
+  FILTER(?type IN (fmea:HumanActor, fmea:Equipment, fmea:Tooling, fmea:InputProduct))
+  BIND(STRAFTER(STR(?type), "#") AS ?originType)
+}
+GROUP BY ?originType
+ORDER BY DESC(?entries) ?originType

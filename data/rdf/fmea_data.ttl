@@ -4267,8 +4267,8 @@ fd:failuremode_Undetected_weld_defects a fmea:InspectionOrMonitoringFailure ;
 
 fd:case_3 a fmea:Case ;
     rdfs:label "TIG welding of Aluminium sheets assisted by Cobot" ;
-    fmea:jointType "Butt Weld" ;
-    fmea:jointTypeBasis fmea:basis_unverified ;
+    fmea:jointType "not stated" ;
+    fmea:jointTypeBasis fmea:basis_not_stated ;
     fmea:materialBasis fmea:basis_docx ;
     fmea:moduleName "Aluminium Sheet Structure" ;
     fmea:moduleNameBasis fmea:basis_annotation ;
@@ -4293,8 +4293,8 @@ fd:case_1 a fmea:Case ;
 
 fd:case_2 a fmea:Case ;
     rdfs:label "Semi automatic Aluminium Bicycle chasis MIG welding." ;
-    fmea:jointType "Fillet Weld" ;
-    fmea:jointTypeBasis fmea:basis_unverified ;
+    fmea:jointType "not stated" ;
+    fmea:jointTypeBasis fmea:basis_not_stated ;
     fmea:materialBasis fmea:basis_docx ;
     fmea:moduleName "Aluminium Bicycle Frame" ;
     fmea:moduleNameBasis fmea:basis_annotation ;

@@ -1,0 +1,21 @@
+# CQ13: Which controls are used for several entries within the same failure category?
+# Type: aggregation
+# Needs: none (the leaf category of the failure mode is asserted)
+# Expected: one row per failure category and control used by at least two entries of that category, most entries first.
+PREFIX fmea: <http://example.org/fmea#>
+
+SELECT ?category ?kindOfControl ?control (COUNT(DISTINCT ?entry) AS ?entries)
+WHERE {
+  ?entry a fmea:FMEAEntry ;
+         fmea:hasFailureMode/a ?categoryClass ;
+         (fmea:hasPreventionControl|fmea:hasDetectionControl) ?ctl .
+  FILTER(?categoryClass NOT IN (fmea:FailureMode, fmea:CanonicalTerm, fmea:WeldImperfection, fmea:ProcessOrInspectionFailure))
+  ?ctl fmea:controlText ?control ;
+       a ?controlClass .
+  FILTER(?controlClass IN (fmea:PreventionControl, fmea:DetectionControl))
+  BIND(STRAFTER(STR(?categoryClass), "#") AS ?category)
+  BIND(IF(?controlClass = fmea:PreventionControl, "prevention", "detection") AS ?kindOfControl)
+}
+GROUP BY ?category ?kindOfControl ?control
+HAVING (COUNT(DISTINCT ?entry) >= 2)
+ORDER BY DESC(?entries) ?category ?kindOfControl ?control

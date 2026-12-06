@@ -1,0 +1,27 @@
+# CQ11: What are the five highest-RPN entries, with case, process and step?
+# Type: aggregation (ranking by the recorded RPN; no prediction)
+# Needs: none (asserted data only)
+# Expected: five rows, highest RPN first, each with its source workbook and row.
+PREFIX fmea:    <http://example.org/fmea#>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT ?id ?rpn ?case ?process ?step ?failureMode ?cause ?file ?row
+WHERE {
+  ?entry a fmea:FMEAEntry ;
+         dcterms:identifier ?id ;
+         fmea:rpn ?rpn ;
+         fmea:forCase ?c ;
+         fmea:inProcessStep/rdfs:label ?step ;
+         fmea:hasFailureMode/skos:prefLabel ?failureMode ;
+         fmea:hasCause/fmea:causeText ?cause ;
+         prov:wasDerivedFrom ?source .
+  ?c rdfs:label ?case ;
+     fmea:usesProcess/rdfs:label ?process .
+  ?source fmea:sourceFile ?file ;
+          fmea:sourceRowNumber ?row .
+}
+ORDER BY DESC(?rpn) ?id
+LIMIT 5

@@ -1,0 +1,19 @@
+# CQ6: Which causes are attributed to a resource (equipment, tooling or human)?
+# Type: needs reasoning (rdfs:subClassOf)
+# Needs: reasoning. Cause origins are typed with Equipment, Tooling or HumanActor only; that each of them is a Resource is a subclass statement.
+# Expected: without reasoning no rows; with reasoning one row per resource class, with the number of entries.
+PREFIX fmea: <http://example.org/fmea#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?resourceClass (COUNT(DISTINCT ?entry) AS ?entries)
+WHERE {
+  ?entry a fmea:FMEAEntry ;
+         fmea:hasCause/fmea:attributedTo ?origin .
+  ?origin a fmea:Resource ;
+          a ?class .
+  ?class rdfs:subClassOf fmea:Resource .
+  FILTER(?class != fmea:Resource)
+  BIND(STRAFTER(STR(?class), "#") AS ?resourceClass)
+}
+GROUP BY ?resourceClass
+ORDER BY DESC(?entries) ?resourceClass

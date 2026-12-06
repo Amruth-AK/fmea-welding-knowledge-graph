@@ -1,0 +1,15 @@
+# CQ8: Which entries does each case have?
+# Type: needs reasoning (owl:inverseOf)
+# Needs: reasoning. The data states forCase (entry to case); hasEntry (case to entry) is its inverse.
+# Expected: without reasoning no rows; with reasoning one row per case, with its number of entries.
+PREFIX fmea: <http://example.org/fmea#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?case (COUNT(?entry) AS ?entries)
+WHERE {
+  ?c a fmea:Case ;
+     rdfs:label ?case ;
+     fmea:hasEntry ?entry .
+}
+GROUP BY ?case
+ORDER BY DESC(?entries) ?case

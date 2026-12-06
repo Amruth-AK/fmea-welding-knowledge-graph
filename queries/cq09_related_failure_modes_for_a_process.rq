@@ -1,0 +1,33 @@
+# CQ9: For MIG welding of aluminium, which failure modes appeared in any arc welding case?
+# Type: process hierarchy (comparable processes at a more general level)
+# Needs: none (the process family is a type of the process individual)
+# Parameters: the selected process and material in VALUES. This is the query behind "Plan a process" in the app.
+# Expected: one row per failure mode seen in a case whose process is in the same family as the selected process (arc welding),
+#           marked as seen in the selected process itself or only in the family, and whether the selected material was involved.
+PREFIX fmea: <http://example.org/fmea#>
+PREFIX fd:   <http://example.org/fmea/data/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?failureMode
+       (IF(MAX(?sameProcess) = 1, "same process", "same family") AS ?closestMatch)
+       (IF(MAX(?sameMaterial) = 1, "yes", "no") AS ?selectedMaterialInvolved)
+       (COUNT(DISTINCT ?c) AS ?cases)
+       (COUNT(DISTINCT ?entry) AS ?entries)
+       (MAX(?rpn) AS ?maxRpn)
+WHERE {
+  VALUES (?selectedProcess ?selectedMaterial) { (fd:process_MIG_Welding fd:material_Aluminium) }
+  ?selectedProcess a ?familyClass .
+  ?familyClass rdfs:subClassOf fmea:WeldingProcess .
+  FILTER(?familyClass != fmea:WeldingProcess)
+  ?c fmea:usesProcess ?p ;
+     fmea:usesMaterial ?m .
+  ?p a ?familyClass .
+  ?entry fmea:forCase ?c ;
+         fmea:hasFailureMode/skos:prefLabel ?failureMode ;
+         fmea:rpn ?rpn .
+  BIND(IF(?p = ?selectedProcess, 1, 0) AS ?sameProcess)
+  BIND(IF(?m = ?selectedMaterial, 1, 0) AS ?sameMaterial)
+}
+GROUP BY ?failureMode
+ORDER BY DESC(?maxRpn) ?failureMode

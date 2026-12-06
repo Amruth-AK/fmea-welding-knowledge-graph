@@ -1,0 +1,19 @@
+# CQ4: Which entries have a weld imperfection as failure mode?
+# Type: needs reasoning (rdfs:subClassOf)
+# Needs: reasoning. Failure modes are typed with their ISO 6520-1 group only; that every group is a WeldImperfection is a subclass statement.
+# Expected: without reasoning no rows; with reasoning one row per ISO group in use, with the number of entries.
+PREFIX fmea: <http://example.org/fmea#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?isoGroup (COUNT(DISTINCT ?entry) AS ?entries)
+WHERE {
+  ?entry a fmea:FMEAEntry ;
+         fmea:hasFailureMode ?fm .
+  ?fm a fmea:WeldImperfection ;
+      a ?groupClass .
+  ?groupClass rdfs:subClassOf fmea:WeldImperfection .
+  FILTER(?groupClass != fmea:WeldImperfection)
+  BIND(STRAFTER(STR(?groupClass), "#") AS ?isoGroup)
+}
+GROUP BY ?isoGroup
+ORDER BY DESC(?entries) ?isoGroup

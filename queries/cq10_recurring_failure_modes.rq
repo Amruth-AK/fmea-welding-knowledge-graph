@@ -1,0 +1,28 @@
+# CQ10: Which failure modes recur in more than one case?
+# Type: aggregation
+# Needs: none (asserted data only)
+# Expected: one row per canonical failure mode that appears in at least two cases, most cases first.
+PREFIX fmea: <http://example.org/fmea#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?failureMode
+       (COUNT(DISTINCT ?c) AS ?cases)
+       (SUM(?entriesInCase) AS ?entries)
+       (GROUP_CONCAT(?caseId; separator=", ") AS ?caseList)
+WHERE {
+  {
+    SELECT ?fm ?failureMode ?c ?caseId (COUNT(?entry) AS ?entriesInCase)
+    WHERE {
+      ?entry a fmea:FMEAEntry ;
+             fmea:forCase ?c ;
+             fmea:hasFailureMode ?fm .
+      ?fm skos:prefLabel ?failureMode .
+      BIND(STRAFTER(STR(?c), "data/") AS ?caseId)
+    }
+    GROUP BY ?fm ?failureMode ?c ?caseId
+    ORDER BY ?caseId
+  }
+}
+GROUP BY ?fm ?failureMode
+HAVING (COUNT(DISTINCT ?c) > 1)
+ORDER BY DESC(?cases) DESC(?entries) ?failureMode

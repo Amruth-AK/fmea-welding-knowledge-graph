@@ -1,0 +1,31 @@
+# CQ14: For each material and welding process we use, what are its Wikidata concept, its description and its match type?
+# Type: needs Wikidata and DBpedia
+# Needs: the saved snapshot data/external/external_info.json (Wikidata labels and descriptions, DBpedia sameAs links and categories),
+#        loaded next to our graph as a second graph by scripts/run_queries.py, so that the result is reproducible offline.
+# Expected: one row per linked material or process; skos:exactMatch for the same concept, skos:broadMatch where Wikidata only has a
+#           broader concept (high-frequency electric resistance welding is linked to electric resistance welding); the DBpedia
+#           categories are counted where the snapshot has them, and a missing Wikidata description stays an empty cell.
+PREFIX fmea:   <http://example.org/fmea#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX schema: <http://schema.org/>
+
+SELECT ?kind ?localLabel ?matchType ?wikidata ?wikidataLabel ?description (COUNT(DISTINCT ?category) AS ?dbpediaCategories)
+WHERE {
+  ?local rdfs:label ?localLabel ;
+         ?matchProperty ?wd .
+  FILTER(?matchProperty IN (skos:exactMatch, skos:broadMatch))
+  ?wd rdfs:label ?wikidataLabel .
+  OPTIONAL { ?wd schema:description ?description }
+  BIND(STRAFTER(STR(?matchProperty), "core#") AS ?matchType)
+  BIND(STRAFTER(STR(?wd), "entity/") AS ?wikidata)
+  BIND(IF(EXISTS { ?local a fmea:Material }, "material", "welding process") AS ?kind)
+  OPTIONAL {
+    ?dbpediaResource owl:sameAs ?wd ;
+                     dct:subject ?category .
+  }
+}
+GROUP BY ?kind ?localLabel ?matchType ?wikidata ?wikidataLabel ?description
+ORDER BY ?kind ?localLabel

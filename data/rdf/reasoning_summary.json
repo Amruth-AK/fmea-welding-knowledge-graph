@@ -1,14 +1,14 @@
 {
- "asserted_triples": 3993,
- "closure_triples": 8186,
- "inferred_triples": 4193,
+ "asserted_triples": 3999,
+ "closure_triples": 8198,
+ "inferred_triples": 4199,
  "kept_inferred": 1054,
  "dropped": {
-  "reflexive or trivial triple": 1840,
-  "subject outside our namespaces": 629,
+  "reflexive or trivial triple": 1848,
+  "subject outside our namespaces": 627,
   "x rdf:type owl:Thing": 670
  },
- "saved_triples": 5047,
+ "saved_triples": 5053,
  "kept_by_kind": {
   "rdf:type": 639,
   "hasControl": 203,
