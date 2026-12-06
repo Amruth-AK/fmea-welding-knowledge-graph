@@ -4,3 +4,5 @@ rdflib
 owlrl
 pyshacl
 requests
+streamlit
+SPARQLWrapper

@@ -3,7 +3,7 @@
 Build steps (each rewrites its outputs):
   parse_fmea -> apply_mappings -> build_external_info -> convert_to_rdf -> reason -> validate -> run_queries
 Check steps (read-only):
-  check_parser, check_mappings, check_ontology, check_rdf, check_reasoning, check_shapes, check_queries,
+  check_parser, check_mappings, check_ontology, check_rdf, check_reasoning, check_shapes, check_queries, check_app,
   check_external_links (offline; with --live it also compares the links with live Wikidata)
 
 The run stops at the first step that fails and prints that step's output. It needs no network by default.
@@ -39,6 +39,7 @@ CHECKS = [
     ("check reasoning", "check_reasoning.py", []),
     ("check SHACL shapes", "check_shapes.py", []),
     ("check competency questions", "check_queries.py", []),
+    ("check the app", "check_app.py", []),
 ]
 
 
